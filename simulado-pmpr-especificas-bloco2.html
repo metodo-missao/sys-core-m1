@@ -1,0 +1,1965 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1º Mini Simulado PMPR | Conhecimentos Específicos • Bloco 2: Legislação Extravagante e Institucional PMPR (Questões Inéditas • Padrão FGV) | Método Missão</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* ==========================================================================
+           PROTEÇÃO CONTRA IMPRESSÃO E IDENTIDADE VISUAL MÉTODO MISSÃO
+           ========================================================================== */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        :root {
+            --mm-navy: #02112e;
+            --mm-navy-card: #031842;
+            --mm-gold: #ffca28;
+            --mm-cyan: #38bdf8;
+            --mm-green: #22c55e;
+            --mm-red: #ef4444;
+
+            /* Paleta Padrão da Folha A4: Azul do Método Missão */
+            --folha-fundo: linear-gradient(165deg, #051c4a 0%, #031336 100%);
+            --folha-borda: rgba(56, 189, 248, 0.32);
+            --folha-sombra: 0 20px 44px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            --folha-texto: #f1f5f9;
+            --folha-texto-sec: #cbd5e1;
+            --folha-muted: #94a3b8;
+            --folha-titulo: #ffffff;
+            --folha-destaque: #ffca28;
+            --folha-divisor-questao: rgba(148, 163, 184, 0.28);
+            --folha-traco-coluna: rgba(255, 202, 40, 0.85);
+            --folha-traco-topo: rgba(255, 202, 40, 0.55);
+            --folha-traco-disciplina: #ffca28;
+            --folha-caixa-bg: rgba(2, 12, 34, 0.78);
+            --folha-caixa-borda: rgba(255, 202, 40, 0.34);
+            --folha-caixa-esq: #ffca28;
+            --folha-anuncio-bg: rgba(4, 22, 58, 0.72);
+            --folha-anuncio-borda: rgba(255, 202, 40, 0.45);
+            --folha-selo-bg: #ffca28;
+            --folha-selo-txt: #02112e;
+            --folha-hover: rgba(56, 189, 248, 0.1);
+            --folha-hover-borda: rgba(56, 189, 248, 0.35);
+            --folha-sel-bg: rgba(255, 202, 40, 0.16);
+            --folha-sel-borda: #ffca28;
+            --folha-bolinha-borda: #94a3b8;
+            --folha-bolinha-sel-bg: #ffca28;
+            --folha-bolinha-sel-txt: #02112e;
+            --folha-ok-bg: rgba(22, 163, 74, 0.2);
+            --folha-ok-borda: #22c55e;
+            --folha-err-bg: rgba(220, 38, 38, 0.2);
+            --folha-err-borda: #ef4444;
+            --folha-com-bg: rgba(2, 12, 34, 0.9);
+            --folha-com-borda: #ffca28;
+            --folha-rodape-borda: rgba(255, 202, 40, 0.28);
+            --folha-rodape-marca: rgba(255, 255, 255, 0.86);
+            --folha-rodape-num: #ffca28;
+            --badge-ok-bg: rgba(22, 163, 74, 0.2);
+            --badge-ok-txt: #86efac;
+            --badge-err-bg: rgba(220, 38, 38, 0.2);
+            --badge-err-txt: #fca5a5;
+            --badge-br-bg: rgba(148, 163, 184, 0.18);
+            --badge-br-txt: #cbd5e1;
+        }
+
+        /* Paleta Alternativa: Folha Branca (Padrão Caderno de Prova Real A4) */
+        .caderno-paginas.modo-papel {
+            --folha-fundo: #ffffff;
+            --folha-borda: #cbd5e1;
+            --folha-sombra: 0 18px 42px rgba(0, 0, 0, 0.58);
+            --folha-texto: #111827;
+            --folha-texto-sec: #334155;
+            --folha-muted: #64748b;
+            --folha-titulo: #0f172a;
+            --folha-destaque: #0f172a;
+            --folha-divisor-questao: #e2e8f0;
+            --folha-traco-coluna: #111827;
+            --folha-traco-topo: #111827;
+            --folha-traco-disciplina: #111827;
+            --folha-caixa-bg: #f8fafc;
+            --folha-caixa-borda: #cbd5e1;
+            --folha-caixa-esq: #111827;
+            --folha-anuncio-bg: #ffffff;
+            --folha-anuncio-borda: #334155;
+            --folha-selo-bg: #111827;
+            --folha-selo-txt: #ffffff;
+            --folha-hover: #f1f5f9;
+            --folha-hover-borda: #94a3b8;
+            --folha-sel-bg: #eff6ff;
+            --folha-sel-borda: #02112e;
+            --folha-bolinha-borda: #334155;
+            --folha-bolinha-sel-bg: #02112e;
+            --folha-bolinha-sel-txt: #ffffff;
+            --folha-ok-bg: #dcfce7;
+            --folha-ok-borda: #16a34a;
+            --folha-err-bg: #fee2e2;
+            --folha-err-borda: #dc2626;
+            --folha-com-bg: #f8fafc;
+            --folha-com-borda: #02112e;
+            --folha-rodape-borda: #cbd5e1;
+            --folha-rodape-marca: #111827;
+            --folha-rodape-num: #111827;
+            --badge-ok-bg: #dcfce7;
+            --badge-ok-txt: #166534;
+            --badge-err-bg: #fee2e2;
+            --badge-err-txt: #991b1b;
+            --badge-br-bg: #f1f5f9;
+            --badge-br-txt: #475569;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--mm-navy);
+            color: #f1f5f9;
+            min-height: 100vh;
+            padding-bottom: 50px;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='220'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 230 110)' fill='rgba(255,202,40,0.045)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='13px'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 SIMULADO PMPR%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        /* Largura calibrada para proporção real de folha A4 */
+        #simulador-container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 880px;
+            margin: 0 auto;
+            padding: 0 14px;
+            transition: filter 0.2s ease;
+        }
+
+        /* ==========================================================================
+           BARRA SUPERIOR E PAINEL FIXO DE CONTROLE
+           ========================================================================== */
+        .hud-topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 16px 0 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hud-marca {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .hud-marca i {
+            color: var(--mm-gold);
+            font-size: 16px;
+        }
+
+        .hud-marca span {
+            color: var(--mm-gold);
+        }
+
+        .hud-acoes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .btn-hud {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 13px;
+            border-radius: 9px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-hud:hover {
+            border-color: var(--mm-gold);
+            color: var(--mm-gold);
+            background: rgba(255, 202, 40, 0.08);
+        }
+
+        .btn-folha-branca {
+            border-color: rgba(255, 202, 40, 0.55);
+            background: rgba(255, 202, 40, 0.1);
+            color: var(--mm-gold);
+        }
+
+        .btn-folha-branca.ativo {
+            background: #ffffff;
+            color: #02112e;
+            border-color: #ffffff;
+        }
+
+        .btn-folha-branca.ativo:hover {
+            background: #f1f5f9;
+            color: #02112e;
+            border-color: var(--mm-gold);
+        }
+
+        /* Barra fixa com contador de questões e cronômetro */
+        .barra-status {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            margin: 14px 0 22px;
+            padding: 11px 16px;
+            border-radius: 12px;
+            background: rgba(3, 20, 56, 0.96);
+            border: 1px solid rgba(255, 202, 40, 0.4);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .status-esquerda {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .pilula-info {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #e2e8f0;
+        }
+
+        .pilula-info i {
+            color: var(--mm-gold);
+        }
+
+        .pilula-info strong {
+            color: var(--mm-gold);
+        }
+
+        .barra-progresso-wrap {
+            width: 115px;
+            height: 7px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+
+        .barra-progresso-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #ffca28, #22c55e);
+            transition: width 0.25s ease;
+        }
+
+        .btn-atalho-finalizar {
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(134, 239, 172, 0.45);
+            background: linear-gradient(135deg, #22c55e, #15803d);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, filter 0.15s ease;
+        }
+
+        .btn-atalho-finalizar:hover {
+            filter: brightness(1.08);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           BOLETIM DE DESEMPENHO (APARECE SOMENTE APÓS FINALIZAR)
+           ========================================================================== */
+        #painel-resultado {
+            display: none;
+            margin-bottom: 24px;
+            padding: 22px;
+            border-radius: 14px;
+            background: linear-gradient(155deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.55);
+            box-shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+        }
+
+        .res-cabecalho {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .res-titulo {
+            font-size: 17px;
+            font-weight: 900;
+            color: var(--mm-gold);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .res-sub {
+            font-size: 13px;
+            color: #cbd5e1;
+            margin-top: 4px;
+        }
+
+        .res-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+            gap: 12px;
+            margin: 18px 0;
+        }
+
+        .res-card {
+            background: rgba(2, 12, 34, 0.72);
+            border: 1px solid rgba(56, 189, 248, 0.22);
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+        }
+
+        .res-card-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .res-card-valor {
+            font-size: 25px;
+            font-weight: 900;
+            color: #ffffff;
+            margin-top: 4px;
+        }
+
+        .res-card-valor.aprovado {
+            color: #4ade80;
+        }
+
+        .res-card-valor.atencao {
+            color: #f87171;
+        }
+
+        .gabarito-mini-titulo {
+            font-size: 12px;
+            font-weight: 800;
+            color: #cbd5e1;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 10px;
+        }
+
+        .gabarito-mini-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .gab-pill {
+            width: 56px;
+            padding: 7px 4px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: transform 0.15s ease;
+        }
+
+        .gab-pill:hover {
+            transform: translateY(-2px);
+        }
+
+        .gab-pill.ok {
+            background: rgba(34, 197, 94, 0.18);
+            border-color: #22c55e;
+            color: #86efac;
+        }
+
+        .gab-pill.err {
+            background: rgba(239, 68, 68, 0.18);
+            border-color: #ef4444;
+            color: #fca5a5;
+        }
+
+        .gab-pill.branco {
+            background: rgba(148, 163, 184, 0.16);
+            border-color: #94a3b8;
+            color: #cbd5e1;
+        }
+
+        .res-acoes {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+
+        /* ==========================================================================
+           PILHA DE FOLHAS A4 COM QUEBRA DE PÁGINA REAL E PADRÃO DE PROVA OFICIAL
+           ========================================================================== */
+        .caderno-paginas {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .folha-a4 {
+            background: var(--folha-fundo);
+            color: var(--folha-texto);
+            border: 1.5px solid var(--folha-borda);
+            border-radius: 4px;
+            box-shadow: var(--folha-sombra);
+            padding: 24px 20px 22px;
+            display: flex;
+            flex-direction: column;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .topo-pagina {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+        }
+
+        .topo-pagina-linha {
+            flex: 1;
+            height: 1px;
+            background: var(--folha-traco-topo);
+        }
+
+        .topo-pagina-dir {
+            color: var(--folha-texto);
+            letter-spacing: 0.3px;
+            text-transform: none;
+            font-weight: 700;
+            font-size: 11.5px;
+        }
+
+        .cabecalho-prova {
+            border: 1.5px solid var(--folha-caixa-borda);
+            border-radius: 5px;
+            padding: 13px 16px;
+            margin-bottom: 18px;
+            background: var(--folha-caixa-bg);
+        }
+
+        .cabecalho-prova-linha1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            padding-bottom: 7px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
+        }
+
+        .cabecalho-prova h1 {
+            font-size: 16.5px;
+            font-weight: 900;
+            letter-spacing: 0.3px;
+            margin-top: 9px;
+            color: var(--folha-titulo);
+            text-transform: uppercase;
+        }
+
+        .cabecalho-prova-meta {
+            margin-top: 5px;
+            font-size: 12.5px;
+            color: var(--folha-texto-sec);
+            line-height: 1.46;
+        }
+
+        .faixa-disciplina {
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            border-bottom: 2px solid var(--folha-traco-disciplina);
+            padding: 0 0 6px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .faixa-disciplina-sub {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--folha-texto-sec);
+            letter-spacing: 0.4px;
+        }
+
+        .faixa-coluna {
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            border-bottom: 2px solid var(--folha-traco-disciplina);
+            padding: 0 0 5px;
+            margin-bottom: 4px;
+        }
+
+        .grade-colunas {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            position: relative;
+        }
+
+        .coluna-prova {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            min-width: 0;
+        }
+
+        @media (min-width: 800px) {
+            .folha-a4 {
+                padding: 32px 40px 26px;
+            }
+
+            .grade-colunas {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 0 38px;
+                align-items: stretch;
+            }
+
+            .grade-colunas::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 50%;
+                width: 1.5px;
+                background: var(--folha-traco-coluna);
+                transform: translateX(-0.75px);
+                pointer-events: none;
+            }
+
+            .coluna-prova .questao-item:last-child {
+                border-bottom: none;
+                padding-bottom: 2px;
+            }
+        }
+
+        .rodape-pagina {
+            margin-top: 28px;
+            padding-top: 14px;
+            border-top: 1px solid var(--folha-rodape-borda);
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+        }
+
+        .rodape-pagina-marca {
+            grid-column: 2;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 12.5px;
+            font-weight: 900;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: var(--folha-rodape-marca);
+        }
+
+        .rodape-pagina-marca i {
+            color: var(--folha-destaque);
+            font-size: 14px;
+        }
+
+        .rodape-pagina-num {
+            grid-column: 3;
+            justify-self: end;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--folha-rodape-num);
+        }
+
+        .questao-item {
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
+            scroll-margin-top: 86px;
+        }
+
+        .questao-topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .questao-num {
+            font-size: 13px;
+            font-weight: 900;
+            color: var(--folha-destaque);
+            letter-spacing: 0.3px;
+        }
+
+        .questao-tag-materia {
+            font-size: 10px;
+            font-weight: 800;
+            color: var(--folha-muted);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .questao-status-badge {
+            display: none;
+            font-size: 10.5px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 99px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .questao-status-badge.ok {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-ok-bg);
+            color: var(--badge-ok-txt);
+            border: 1px solid #22c55e;
+        }
+
+        .questao-status-badge.err {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-err-bg);
+            color: var(--badge-err-txt);
+            border: 1px solid #ef4444;
+        }
+
+        .questao-status-badge.branco {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-br-bg);
+            color: var(--badge-br-txt);
+            border: 1px solid #94a3b8;
+        }
+
+        .questao-enunciado {
+            font-size: 13.2px;
+            line-height: 1.54;
+            color: var(--folha-texto);
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .questao-citacao {
+            margin: 8px 0 10px;
+            padding: 8px 11px;
+            border-left: 3px solid var(--folha-caixa-esq);
+            background: var(--folha-caixa-bg);
+            font-size: 12.6px;
+            line-height: 1.52;
+            color: var(--folha-texto-sec);
+        }
+
+        .questao-citacao div + div {
+            margin-top: 6px;
+        }
+
+        .alternativas-lista {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .alternativa-btn {
+            width: 100%;
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 7px 9px;
+            border-radius: 6px;
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--folha-texto);
+            text-align: left;
+            font-size: 13px;
+            line-height: 1.46;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .alternativa-btn:hover:not(:disabled) {
+            background: var(--folha-hover);
+            border-color: var(--folha-hover-borda);
+        }
+
+        .alternativa-btn:disabled {
+            cursor: default;
+        }
+
+        .alt-letra {
+            flex-shrink: 0;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            border: 1.5px solid var(--folha-bolinha-borda);
+            background: transparent;
+            color: var(--folha-texto);
+            font-size: 11px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+            transition: all 0.15s ease;
+        }
+
+        .alt-texto {
+            flex: 1;
+            text-align: justify;
+        }
+
+        .alternativa-btn.selecionada {
+            background: var(--folha-sel-bg);
+            border-color: var(--folha-sel-borda);
+        }
+
+        .alternativa-btn.selecionada .alt-letra {
+            background: var(--folha-bolinha-sel-bg);
+            border-color: var(--folha-bolinha-sel-bg);
+            color: var(--folha-bolinha-sel-txt);
+        }
+
+        .alternativa-btn.correta {
+            background: var(--folha-ok-bg) !important;
+            border-color: var(--folha-ok-borda) !important;
+        }
+
+        .alternativa-btn.correta .alt-letra {
+            background: #16a34a !important;
+            border-color: #16a34a !important;
+            color: #ffffff !important;
+        }
+
+        .alternativa-btn.incorreta {
+            background: var(--folha-err-bg) !important;
+            border-color: var(--folha-err-borda) !important;
+        }
+
+        .alternativa-btn.incorreta .alt-letra {
+            background: #dc2626 !important;
+            border-color: #dc2626 !important;
+            color: #ffffff !important;
+        }
+
+        .comentario-box {
+            display: none;
+            margin-top: 11px;
+            padding: 12px 13px;
+            border-radius: 6px;
+            background: var(--folha-com-bg);
+            border: 1px solid var(--folha-divisor-questao);
+            border-left: 4px solid var(--folha-com-borda);
+            font-size: 12.5px;
+            line-height: 1.54;
+            color: var(--folha-texto-sec);
+            text-align: justify;
+        }
+
+        .comentario-box.visivel {
+            display: block;
+        }
+
+        .comentario-titulo {
+            font-size: 11.2px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--folha-destaque);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .comentario-box p + p {
+            margin-top: 6px;
+        }
+
+        .rodape-finalizacao {
+            margin-top: 28px;
+            padding: 24px 20px;
+            border-radius: 12px;
+            background: linear-gradient(155deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.42);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48);
+            text-align: center;
+        }
+
+        .aviso-incompleto {
+            display: none;
+            max-width: 560px;
+            margin: 0 auto 14px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            background: rgba(245, 158, 11, 0.16);
+            border: 1px solid #f59e0b;
+            color: #f1f5f9;
+            font-size: 13.5px;
+            line-height: 1.5;
+        }
+
+        .aviso-incompleto-acoes {
+            margin-top: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn-finalizar-prova {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 15px 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(134, 239, 172, 0.5);
+            background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 0 10px 26px rgba(22, 163, 74, 0.34);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+        }
+
+        .btn-finalizar-prova:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+            box-shadow: 0 14px 32px rgba(22, 163, 74, 0.48);
+        }
+
+        .btn-secundario {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 11px 18px;
+            border-radius: 10px;
+            border: 1px solid rgba(148, 163, 184, 0.35);
+            background: rgba(2, 12, 34, 0.78);
+            color: #f1f5f9;
+            font-size: 13px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .btn-secundario:hover {
+            border-color: var(--mm-gold);
+        }
+
+        .btn-ouro {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 11px 18px;
+            border-radius: 10px;
+            border: none;
+            background: linear-gradient(135deg, #ffd54f, #f59e0b);
+            color: #02112e;
+            font-size: 13px;
+            font-weight: 900;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .rodape-institucional {
+            text-align: center;
+            font-size: 11.5px;
+            color: #8a99ad;
+            margin-top: 26px;
+            line-height: 1.55;
+        }
+
+        @media (max-width: 600px) {
+            .folha-a4 {
+                padding: 18px 15px 18px;
+            }
+            .barra-progresso-wrap {
+                display: none;
+            }
+            .cabecalho-prova h1 {
+                font-size: 15px;
+            }
+            .topo-pagina {
+                font-size: 9.8px;
+                gap: 8px;
+            }
+            .topo-pagina-dir {
+                font-size: 10px;
+            }
+        }
+
+        /* ==========================================================================
+           MARCAS D'ÁGUA NATIVAS SOBRE A FOLHA A4 + ASSINATURA NAS QUESTÕES
+           (Compatível com protecao-simulado.js sem duplicação)
+           ========================================================================== */
+        html, body, .folha-a4, .questao-item, .comentario-box, .alternativa-btn {
+            -webkit-touch-callout: none !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-user-drag: none !important;
+        }
+
+        img {
+            -webkit-touch-callout: none !important;
+            -webkit-user-drag: none !important;
+            pointer-events: none;
+        }
+
+        .folha-a4 {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .folha-a4::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 5;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='215'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 220 107)' fill='rgba(255,255,255,0.045)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='12px' letter-spacing='1'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .caderno-paginas.modo-papel .folha-a4::after {
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='215'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 220 107)' fill='rgba(2,17,46,0.05)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='12px' letter-spacing='1'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+        }
+
+        .alternativas-lista::before {
+            content: "MÉTODO MISSÃO • METODOMISSAO.COM";
+            display: block;
+            width: 100%;
+            text-align: right;
+            font-size: 9.5px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            color: rgba(255, 255, 255, 0.18);
+            margin: -4px 0 2px;
+            padding-right: 4px;
+            pointer-events: none;
+        }
+
+        .caderno-paginas.modo-papel .alternativas-lista::before {
+            color: rgba(2, 17, 46, 0.24);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div id="simulador-container">
+
+        <!-- TOPO MÉTODO MISSÃO -->
+        <header class="hud-topo">
+            <a href="index.html" class="hud-marca">
+                <i class="fa-solid fa-shield-halved"></i>
+                MÉTODO <span>MISSÃO</span>
+            </a>
+
+            <div class="hud-acoes">
+                <button type="button" id="btn-tema-folha" class="btn-hud btn-folha-branca" title="Alternar entre o Modo Noturno (Folha Azul) e o Modo Claro (Folha Branca)">
+                    <i class="fa-solid fa-sun"></i>
+                    <span>Modo Claro (Folha Branca)</span>
+                </button>
+                <a href="index.html" class="btn-hud">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Voltar ao Início</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- BARRA FIXA DE CONTROLE (CONTADOR + CRONÔMETRO) -->
+        <div class="barra-status" role="region" aria-label="Status do Simulado">
+            <div class="status-esquerda">
+                <div class="pilula-info">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Respondidas: <strong id="contador-respondidas">0 / 20</strong></span>
+                </div>
+                <div class="barra-progresso-wrap" aria-hidden="true">
+                    <div class="barra-progresso-fill" id="barra-progresso"></div>
+                </div>
+                <div class="pilula-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Tempo: <strong id="cronometro">00:00</strong></span>
+                </div>
+            </div>
+
+            <button type="button" id="btn-ir-finalizar" class="btn-atalho-finalizar">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <span>Finalizar Bloco</span>
+            </button>
+        </div>
+
+        <!-- BOLETIM DE DESEMPENHO (LIBERADO SOMENTE APÓS CORREÇÃO) -->
+        <section id="painel-resultado" aria-live="polite">
+            <div class="res-cabecalho">
+                <div>
+                    <div class="res-titulo"><i class="fa-solid fa-award" style="margin-right:8px;"></i>Resultado Oficial: PMPR • Específicas • Bloco 2 (Legislação Extravagante e Institucional PMPR • Padrão FGV)</div>
+                    <div class="res-sub" id="res-mensagem">Confira seu desempenho e os comentários detalhados no caderno abaixo.</div>
+                </div>
+            </div>
+
+            <div class="res-cards">
+                <div class="res-card">
+                    <div class="res-card-label">Acertos</div>
+                    <div class="res-card-valor" id="res-acertos">0 / 20</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Aproveitamento</div>
+                    <div class="res-card-valor" id="res-percentual">0%</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Em Branco</div>
+                    <div class="res-card-valor" id="res-branco">0</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Tempo Total</div>
+                    <div class="res-card-valor" id="res-tempo">00:00</div>
+                </div>
+            </div>
+
+            <div class="gabarito-mini-titulo">Mapa de Gabarito (clique no número para ir à questão comentada):</div>
+            <div class="gabarito-mini-grid" id="gabarito-mini-grid"></div>
+
+            <div class="res-acoes">
+                <button type="button" id="btn-refazer-topo" class="btn-ouro">
+                    <i class="fa-solid fa-rotate-right"></i>
+                    <span>Refazer Específicas • Bloco 2</span>
+                </button>
+                <a href="simulado-pmpr-especificas-bloco1.html" class="btn-secundario">
+                    <i class="fa-solid fa-backward-step"></i>
+                    <span>Revisar Específicas • Bloco 1 (CF/88 e DH)</span>
+                </a>
+                <a href="index.html" class="btn-hud">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Voltar aos Simulados</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- CADERNO DE PROVA DIVIDIDO EM FOLHAS A4 COM QUEBRA DE PÁGINA REAL -->
+        <main class="caderno-paginas" id="folha-prova">
+
+            <!-- ==================== PÁGINA 1 ==================== -->
+            <section class="folha-a4" aria-label="Página 1">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="cabecalho-prova">
+                    <div class="cabecalho-prova-linha1">
+                        <span>MINI SIMULADO PRÉ-EDITAL • QUESTÕES 100% INÉDITAS (PADRÃO FGV)</span>
+                        <span>POLÍCIA MILITAR DO PARANÁ (PMPR)</span>
+                    </div>
+                    <h1>Conhecimentos Específicos • Bloco 2: Legislação Extravagante e Institucional PMPR (Questões 01 a 20)</h1>
+                    <p class="cabecalho-prova-meta">
+                        <strong>Aviso importante:</strong> todas as 20 questões deste simulado são <strong>100% inéditas e autorais</strong>, elaboradas exclusivamente no <strong>padrão cobrado pela banca FGV</strong> (não se trata de questões antigas de provas anteriores da FGV). Modo Prova Real sem pesos (5 alternativas: A a E); o gabarito oficial e os comentários jurídicos completos aparecem somente ao clicar em <strong>Finalizar e Corrigir</strong>.
+                    </p>
+                </div>
+                <div class="faixa-disciplina">
+                    <span>CONHECIMENTOS ESPECÍFICOS • LEGISLAÇÃO PENAL E ESPECIAL (11 LEIS DO EDITAL PMPR)</span>
+                    <span class="faixa-disciplina-sub">Questões 01 a 12</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g1-esq"></div>
+                    <div class="coluna-prova" id="g1-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">1</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 2 ==================== -->
+            <section class="folha-a4" aria-label="Página 2">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g2-esq"></div>
+                    <div class="coluna-prova" id="g2-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">2</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 3 ==================== -->
+            <section class="folha-a4" aria-label="Página 3">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g3-esq"></div>
+                    <div class="coluna-prova" id="g3-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">3</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 4 ==================== -->
+            <section class="folha-a4" aria-label="Página 4">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="faixa-disciplina">
+                    <span>CONHECIMENTOS ESPECÍFICOS • LEGISLAÇÃO INSTITUCIONAL (LEI 14.751/23, LEI PR 1.943/54 E DECRETO PR 5.075/98)</span>
+                    <span class="faixa-disciplina-sub">Questões 13 a 20</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g4-esq"></div>
+                    <div class="coluna-prova" id="g4-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">4</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 5 ==================== -->
+            <section class="folha-a4" aria-label="Página 5">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g5-esq"></div>
+                    <div class="coluna-prova" id="g5-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">5</span>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- ÁREA DE FINALIZAÇÃO -->
+        <div class="rodape-finalizacao" id="area-finalizar">
+            <div class="aviso-incompleto" id="aviso-incompleto">
+                <div id="aviso-incompleto-texto"></div>
+                <div class="aviso-incompleto-acoes">
+                    <button type="button" id="btn-confirmar-corrigir" class="btn-ouro">Corrigir mesmo assim</button>
+                    <button type="button" id="btn-voltar-revisar" class="btn-secundario">Voltar e revisar</button>
+                </div>
+            </div>
+
+            <button type="button" id="btn-finalizar-prova" class="btn-finalizar-prova">
+                <i class="fa-solid fa-check-double"></i>
+                <span>Finalizar e Corrigir Específicas • Bloco 2</span>
+            </button>
+        </div>
+
+        <footer class="rodape-institucional">
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.<br>
+            Mini Simulado Pré-Edital com questões 100% inéditas elaboradas no padrão cobrado pela banca FGV, conforme o conteúdo programático oficial da Polícia Militar do Paraná (PMPR).
+        </footer>
+
+    </div>
+
+    <script>
+        (function () {
+            // ======================================================================
+            // ALTERNADOR: AZUL DO MÉTODO MISSÃO (PADRÃO) <-> FOLHA BRANCA DE PROVA
+            // ======================================================================
+            const elCaderno = document.getElementById("folha-prova");
+            const btnTema = document.getElementById("btn-tema-folha");
+            const CHAVE_TEMA = "mm_tema_folha_simulado";
+
+            function aplicarTema(modoPapel) {
+                if (!elCaderno || !btnTema) return;
+                if (modoPapel) {
+                    elCaderno.classList.add("modo-papel");
+                    btnTema.classList.add("ativo");
+                    btnTema.innerHTML = '<i class="fa-solid fa-moon"></i><span>Modo Noturno (Folha Azul)</span>';
+                } else {
+                    elCaderno.classList.remove("modo-papel");
+                    btnTema.classList.remove("ativo");
+                    btnTema.innerHTML = '<i class="fa-solid fa-sun"></i><span>Modo Claro (Folha Branca)</span>';
+                }
+            }
+            try {
+                if (localStorage.getItem(CHAVE_TEMA) === "papel") {
+                    aplicarTema(true);
+                }
+            } catch (e) {}
+
+            if (btnTema) {
+                btnTema.addEventListener("click", function () {
+                    const ativarPapel = !elCaderno.classList.contains("modo-papel");
+                    aplicarTema(ativarPapel);
+                    try {
+                        localStorage.setItem(CHAVE_TEMA, ativarPapel ? "papel" : "missao");
+                    } catch (e) {}
+                });
+            }
+
+            // ======================================================================
+            // BANCO DE QUESTÕES INÉDITAS: PMPR • CONHECIMENTOS ESPECÍFICOS • BLOCO 2 (LEGISLAÇÃO EXTRAVAGANTE E INSTITUCIONAL PMPR)
+            // ======================================================================
+            const QUESTOES = [
+                {
+                                "numero": 1,
+                                "materia": "Lei nº 8.072/1990 • Crimes Hediondos",
+                                "destino": "g1-esq",
+                                "enunciado": "Durante instrução sobre legislação penal especial, um oficial apresentou casos práticos envolvendo a Lei nº 8.072/1990 (Lei dos Crimes Hediondos) para testar o domínio da tropa quanto ao rol legal e às vedações constitucionais e legais aplicáveis. À luz do texto vigente da Lei nº 8.072/1990, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "O crime hediondo somente recebe essa qualificação quando consumado, afastando-se a incidência da Lei nº 8.072/1990 nos casos de tentativa.",
+                                                "Os crimes hediondos, a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins e o terrorismo são insuscetíveis de anistia, graça, indulto e fiança; além disso, o rol da Lei nº 8.072/1990 abrange crimes consumados ou tentados, como o homicídio qualificado, o latrocínio, o estupro e o furto qualificado pelo emprego de explosivo.",
+                                                "A Lei dos Crimes Hediondos admite a concessão de indulto presidencial aos condenados por crimes hediondos, vedando exclusivamente a anistia e a graça.",
+                                                "O homicídio simples é considerado crime hediondo em qualquer circunstância, independentemente de ter sido praticado em atividade típica de grupo de extermínio.",
+                                                "Todos os crimes previstos no Estatuto do Desarmamento, inclusive a posse irregular de arma de fogo de uso permitido, são classificados como hediondos pela Lei nº 8.072/1990."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>Nos termos do <strong>art. 1º e do art. 2º, incisos I e II, da Lei nº 8.072/1990</strong>, os crimes hediondos (consumados ou tentados) e os equiparados (tortura, tráfico e terrorismo) são insuscetíveis de <strong>anistia, graça, indulto e fiança</strong>. Integram o rol taxativo (critério legal), entre outros, o homicídio qualificado, o latrocínio (roubo qualificado pelo resultado morte), o estupro e o furto qualificado pelo emprego de explosivo ou artefato análogo que cause perigo comum (art. 1º, IX).</p>\n            <p><strong>Erros nas demais:</strong> (A) o art. 1º abrange expressamente crimes <em>consumados ou tentados</em>; (C) o art. 2º, I, acrescentou expressamente o <strong>indulto</strong> às vedações; (D) o homicídio simples só é hediondo <em>quando praticado em atividade típica de grupo de extermínio, ainda que cometido por um só agente</em>; (E) no Estatuto do Desarmamento, são hediondos a posse/porte de arma de fogo de <strong>uso proibido</strong> (art. 16, § 2º), o comércio ilegal (art. 17) e o tráfico internacional (art. 18), não a posse simples de uso permitido (art. 12).</p>\n        "
+                },
+                {
+                                "numero": 2,
+                                "materia": "Lei nº 9.455/1997 • Crimes de Tortura",
+                                "destino": "g1-esq",
+                                "enunciado": "Um agente público, encarregado da custódia de um suspeito, submeteu-o a intenso sofrimento físico mediante violência para constrangê-lo a confessar um roubo. Outro servidor presente no local, embora tivesse o dever legal de evitar ou apurar aquela conduta, permaneceu inerte e omitiu-se deliberadamente. Considerando as disposições expressas da Lei nº 9.455/1997 (Crimes de Tortura), assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "O crime de tortura previsto na Lei nº 9.455/1997 é crime próprio, só podendo ser praticado por agente público no exercício de suas funções.",
+                                                "O agente que se omitiu diante do dever de evitar ou apurar a tortura responde exatamente pela mesma pena de reclusão de dois a oito anos prevista para o autor direto da agressão.",
+                                                "A condenação definitiva pelo crime de tortura exige declaração motivada expressa na sentença para gerar a perda do cargo, não sendo efeito automático da condenação.",
+                                                "A Lei nº 9.455/1997 somente se aplica aos crimes praticados em território nacional, não alcançando tortura praticada no exterior contra vítima brasileira.",
+                                                "O autor direto responderá pelo crime de tortura com causa de aumento de pena de um sexto até um terço por ser agente público; o servidor que se omitiu perante o dever de evitar ou apurar a conduta incorrerá na pena autônoma de detenção de um a quatro anos; e a condenação acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>Reúne os quatro pontos mais cobrados pela FGV na <strong>Lei nº 9.455/1997</strong>:</p>\n            <p>• <strong>Causa de aumento (art. 1º, § 4º, I):</strong> aumenta-se a pena de <strong>1/6 até 1/3</strong> se o crime é cometido por <strong>agente público</strong>.<br>\n            • <strong>Tortura-omissão (art. 1º, § 2º):</strong> aquele que se omite em face dessas condutas, quando tinha o dever de evitá-las ou apurá-las, incorre na pena de <strong>detenção de 1 a 4 anos</strong> (e não na pena de reclusão de 2 a 8 anos do caput!).<br>\n            • <strong>Efeito automático da condenação (art. 1º, § 5º):</strong> a condenação acarreta <strong>automaticamente</strong> a perda do cargo, função ou emprego público e a interdição para seu exercício pelo <strong>dobro do prazo</strong> da pena aplicada.</p>\n            <p><strong>Erros nas demais:</strong> (A) a tortura no Brasil é em regra <em>crime comum</em> (qualquer pessoa pode praticar; ser agente público apenas aumenta a pena); (D) o art. 2º prevê <strong>extraterritorialidade</strong> quando a vítima for brasileira ou encontrar-se o agente em local sob jurisdição brasileira.</p>\n        "
+                },
+                {
+                                "numero": 3,
+                                "materia": "Lei nº 10.826/2003 • Estatuto do Desarmamento",
+                                "destino": "g1-dir",
+                                "enunciado": "Em uma abordagem de rotina em via pública, uma equipe da PMPR apreendeu com um civil, dentro de sua mochila, uma pistola calibre 9 mm com a <strong>numeração de série raspada (suprimida)</strong>, sem autorização legal. Na mesma noite, em outra ocorrência, um comerciante foi flagrado mantendo guardada dentro do balcão de sua própria mercearia (estabelecimento do qual era titular) uma espingarda calibre 12 de uso permitido com registro vencido, sem nunca tê-la retirado do local.",
+                                "enunciadoPos": "À luz dos tipos penais da Lei nº 10.826/2003 (Estatuto do Desarmamento) e da jurisprudência consolidada, as condutas do abordado em via pública e do comerciante enquadram-se, respectivamente, em",
+                                "alternativas": [
+                                                "crime equiparado ao porte ilegal de arma de fogo de uso restrito (art. 16, § 1º, IV, por estar com numeração raspada) e posse irregular de arma de fogo de uso permitido (art. 12, pois o local de trabalho do titular equipara-se à residência para fins de posse, salvo se caracterizada mera irregularidade administrativa no caso de registro vencido).",
+                                                "porte ilegal de arma de fogo de uso permitido (art. 14) para o primeiro e disparo de arma de fogo (art. 15) para o segundo.",
+                                                "posse irregular de arma de fogo de uso permitido (art. 12) para ambos, uma vez que não houve disparo em via pública.",
+                                                "comércio ilegal de arma de fogo (art. 17) para o comerciante e porte de arma de uso permitido (art. 14) para o abordado na rua.",
+                                                "crime inafiançável de tráfico internacional (art. 18) para o primeiro e porte ilegal de arma de uso restrito (art. 16) para o segundo."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>Distinção essencial de serviço policial no <strong>Estatuto do Desarmamento (Lei nº 10.826/2003)</strong>:</p>\n            <p>• <strong>Arma com numeração, marca ou sinal raspado/suprimido/adulterado (art. 16, § 1º, IV):</strong> independentemente de o calibre ser originalmente de uso permitido ou restrito, portar ou possuir arma com numeração raspada incide nas mesmas penas do <strong>art. 16</strong> (reclusão de 3 a 6 anos e multa).<br>\n            • <strong>Posse (art. 12) vs. Porte (art. 14):</strong> a <strong>posse</strong> ocorre no interior da residência (ou dependência desta) ou no <strong>local de trabalho</strong>, desde que o agente seja o <strong>titular ou o responsável legal</strong> do estabelecimento ou empresa. Observação técnica importante (STJ): manter arma em casa/trabalho com registro vencido configura, segundo o STJ, mera irregularidade administrativa (e não o crime do art. 12), razão pela qual a alternativa (A) fez corretamente essa ressalva precisa.</p>\n        "
+                },
+                {
+                                "numero": 4,
+                                "materia": "Lei nº 11.343/2006 • Lei de Drogas",
+                                "destino": "g1-dir",
+                                "enunciado": "Durante patrulhamento preventivo em bairro residencial, uma guarnição abordou dois indivíduos em situações distintas: (1) Carlos portava pequena quantidade de droga ilícita destinada exclusivamente ao próprio consumo pessoal, sem qualquer indício de mercancia; e (2) Diego foi preso em flagrante comercializando entorpecentes, apurando-se posteriormente no processo que ele era primário, de bons antecedentes, não se dedicava às atividades criminosas nem integrava organização criminosa.",
+                                "enunciadoPos": "Considerando as regras da Lei nº 11.343/2006 (Lei de Drogas), assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "Carlos deverá ser autuado em prisão em flagrante e recolhido ao sistema prisional, pois o art. 28 prevê pena de detenção de seis meses a dois anos.",
+                                                "A conduta de Diego não admite qualquer causa de diminuição de pena na Lei nº 11.343/2006, por tratar-se de tráfico de drogas.",
+                                                "Carlos estará sujeito à prisão em flagrante caso seja reincidente na posse de droga para consumo pessoal, convertendo-se a advertência em prisão simples.",
+                                                "Para a conduta prevista no art. 28 (consumo pessoal), a Lei nº 11.343/2006 não comina pena privativa de liberdade e veda a imposição de prisão em flagrante (art. 48, § 2º); já Diego poderá beneficiar-se do tráfico privilegiado (art. 33, § 4º), com redução de pena de um sexto a dois terços, desde que preenchidos cumulativamente os quatro requisitos legais.",
+                                                "Para fazer jus à redução do art. 33, § 4º, basta que Diego seja primário, sendo irrelevante sua eventual dedicação a atividades criminosas."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>• <strong>Art. 28 e art. 48, § 2º, da Lei nº 11.343/2006:</strong> a lei não prevê pena privativa de liberdade para o porte de drogas para consumo pessoal (prevê advertência sobre os efeitos das drogas, prestação de serviços à comunidade e medida educativa de comparecimento a programa ou curso educativo) e estabelece expressamente que <strong>não se imporá prisão em flagrante</strong>, devendo o autor ser imediatamente encaminhado ao juízo competente ou assumir o compromisso de comparecer mediante termo circunstanciado (além do entendimento do STF sobre o porte de maconha para uso pessoal no RE 635.659).<br>\n            • <strong>Tráfico privilegiado (art. 33, § 4º):</strong> redução de <strong>1/6 a 2/3</strong> desde que presentes <strong>cumulativamente</strong> os 4 requisitos: (1) primário; (2) de bons antecedentes; (3) não se dedique às atividades criminosas; e (4) não integre organização criminosa (lembrando ainda que, segundo o STF/STJ e o art. 112, § 5º, da LEP, o tráfico privilegiado não tem natureza hedionda).</p>\n        "
+                },
+                {
+                                "numero": 5,
+                                "materia": "Lei nº 12.850/2013 • Organização Criminosa",
+                                "destino": "g2-esq",
+                                "enunciado": "A respeito do conceito legal de <strong>organização criminosa</strong> e dos meios de obtenção de prova disciplinados na Lei nº 12.850/2013, avalie as afirmativas a seguir.",
+                                "itens": [
+                                                "I. Considera-se organização criminosa a associação de 4 (quatro) ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a 4 (quatro) anos, ou que sejam de caráter transnacional.",
+                                                "II. A ação controlada consiste em retardar a intervenção policial ou administrativa relativa à ação praticada por organização criminosa ou a ela vinculada, desde que mantida sob observação e acompanhamento para que a medida legal se concretize no momento mais eficaz à formação de provas e obtenção de informações.",
+                                                "III. A infiltração de agentes de polícia em tarefas de investigação dispensa autorização judicial prévia quando realizada em caráter de urgência por determinação direta do delegado de polícia ou do comandante da unidade militar."
+                                ],
+                                "enunciadoPos": "Está correto o que se afirma em",
+                                "alternativas": [
+                                                "I, apenas.",
+                                                "II, apenas.",
+                                                "I e II, apenas.",
+                                                "II e III, apenas.",
+                                                "I, II e III."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C) I e II, apenas.</strong></p>\n            <p><strong>Item I (correto):</strong> reproduz literalmente o <strong>art. 1º, § 1º, da Lei nº 12.850/2013</strong>. Atenção aos dois números que a FGV adora trocar: <strong>4 ou mais pessoas</strong> (associação criminosa do art. 288 do CP exige 3 ou mais) e infrações com pena máxima <strong>superior a 4 anos</strong> (ou de caráter transnacional).</p>\n            <p><strong>Item II (correto):</strong> reproduz literalmente o <strong>art. 8º, <em>caput</em></strong> (definição de ação controlada, cujo retardamento deve ser previamente comunicado ao juiz competente).</p>\n            <p><strong>Item III (incorreto):</strong> nos termos do <strong>art. 10 da Lei nº 12.850/2013</strong>, a infiltração de agentes de polícia em tarefas de investigação <strong>exige sempre prévia, circunstanciada, motivada e sigilosa autorização judicial</strong> (precedida de representação do delegado ou requerimento do Ministério Público).</p>\n        "
+                },
+                {
+                                "numero": 6,
+                                "materia": "Lei nº 13.869/2019 • Abuso de Autoridade",
+                                "destino": "g2-esq",
+                                "enunciado": "Durante atendimento de ocorrência complexa, um policial interpretou de boa-fé uma norma processual controvertida sobre a lavratura de termo circunstanciado, sem qualquer intenção de prejudicar o cidadão ou de beneficiar a si ou a terceiros. Em outro episódio distinto, um agente constrangeu deliberadamente um preso sob sua guarda a exibir seu corpo à curiosidade pública em transmissão de vídeo para humilhá-lo e promover-se nas redes sociais.",
+                                "enunciadoPos": "À luz da Lei nº 13.869/2019 (Lei de Abuso de Autoridade), assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "No primeiro caso não há crime de abuso de autoridade, pois a divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade (art. 1º, § 2º) e a lei exige a finalidade específica (dolo específico) de prejudicar outrem, beneficiar a si ou a terceiro, ou agir por mero capricho ou satisfação pessoal; já no segundo caso há crime de abuso de autoridade (art. 13, I).",
+                                                "Ambos os agentes praticaram crime de abuso de autoridade, pois a Lei nº 13.869/2019 admite expressamente a punição na modalidade culposa quando há erro técnico na interpretação da lei.",
+                                                "No segundo caso não há crime se a vítima estiver presa em flagrante por crime hediondo, situação que afasta a incidência da Lei nº 13.869/2019.",
+                                                "Os crimes previstos na Lei nº 13.869/2019 são de ação penal privada exclusiva da vítima, não podendo o Ministério Público oferecer denúncia sem queixa-crime.",
+                                                "A perda do cargo público prevista na Lei nº 13.869/2019 é efeito automático de toda e qualquer condenação primária por abuso de autoridade, independentemente de reincidência."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>Dois dispositivos nucleares da <strong>Lei nº 13.869/2019</strong> cobrados reiteradamente pela FGV:</p>\n            <p>• <strong>Art. 1º, §§ 1º e 2º:</strong> exige-se o <strong>elemento subjetivo especial</strong> (finalidade específica de prejudicar outrem, beneficiar a si mesmo ou a terceiro, ou agir por mero capricho ou satisfação pessoal; não existe abuso de autoridade culposo!), vedando-se o chamado \"crime de hermenêutica\" (§ 2º: a divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade).<br>\n            • <strong>Art. 13, inciso I:</strong> constitui crime constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a exibir-se ou ter seu corpo ou parte dele exibido à curiosidade pública.</p>\n            <p><strong>Erros nas demais:</strong> (D) a ação penal é <strong>pública incondicionada</strong> (art. 3º, admitindo-se privada subsidiária se o MP quedar inerte); (E) pelo art. 4º, parágrafo único, a perda do cargo <strong>não é automática</strong>, exige declaração motivada na sentença e está condicionada à ocorrência de <strong>reincidência em crime de abuso de autoridade</strong>!</p>\n        "
+                },
+                {
+                                "numero": 7,
+                                "materia": "Lei nº 10.741/2003 • Estatuto da Pessoa Idosa",
+                                "destino": "g2-dir",
+                                "enunciado": "Ao atender uma ocorrência envolvendo abandono material e maus-tratos contra uma senhora de 82 anos em uma residência no Paraná, uma equipe policial militar revisou as regras de proteção e persecução penal previstas na Lei nº 10.741/2003 (Estatuto da Pessoa Idosa). Assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "O Estatuto da Pessoa Idosa destina-se exclusivamente a pessoas com idade igual ou superior a 65 (sessenta e cinco) anos.",
+                                                "Os crimes definidos no Estatuto da Pessoa Idosa são de ação penal pública condicionada à representação da vítima ou de seus familiares.",
+                                                "A gratuidade nos transportes coletivos públicos urbanos e semiurbanos é assegurada obrigatoriamente pelo Estatuto a partir dos 60 (sessenta) anos de idade em todo o território nacional.",
+                                                "Entre as pessoas idosas, o Estatuto veda qualquer critério de prioridade especial baseado em faixa etária superior a 80 (oitenta) anos, por considerar a distinção violadora da igualdade.",
+                                                "O Estatuto regula os direitos assegurados às pessoas com idade igual ou superior a 60 (sessenta) anos, garante prioridade especial aos maiores de 80 (oitenta) anos atendendo-se suas necessidades sempre preferencialmente em relação às demais pessoas idosas (art. 3º, § 2º), e estabelece que os crimes nele definidos são de ação penal pública incondicionada (art. 95)."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>Síntese perfeita das pegadinhas de idade e processo penal na <strong>Lei nº 10.741/2003</strong>:</p>\n            <p>• <strong>Art. 1º:</strong> pessoa idosa = idade igual ou superior a <strong>60 anos</strong>.<br>\n            • <strong>Art. 3º, § 2º (superprioridade):</strong> entre as pessoas idosas, é assegurada <strong>prioridade especial aos maiores de 80 anos</strong>, atendendo-se suas necessidades sempre preferencialmente em relação às demais pessoas idosas.<br>\n            • <strong>Art. 95:</strong> os crimes definidos no Estatuto são de <strong>ação penal pública incondicionada</strong> (não dependem de representação da vítima).</p>\n            <p><strong>Atenção à idade da letra (C):</strong> pelo art. 39 do Estatuto, a gratuidade garantida nacionalmente nos transportes coletivos públicos urbanos e semiurbanos é assegurada aos maiores de <strong>65 anos</strong> (para a faixa de 60 a 65 anos, fica a critério da legislação local, conforme art. 39, § 3º).</p>\n        "
+                },
+                {
+                                "numero": 8,
+                                "materia": "Lei nº 7.716/1989 • Crimes de Racismo e Injúria Racial",
+                                "destino": "g2-dir",
+                                "enunciado": "Durante uma partida de futebol profissional em um estádio lotado no Paraná, um torcedor proferiu ofensas diretas contra um atleta em razão de sua cor, injuriando-lhe a dignidade e o decoro na presença de centenas de pessoas. Considerando a redação vigente da Lei nº 7.716/1989 (com as alterações promovidas pela Lei nº 14.532/2023), assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "A conduta configura mera contravenção penal de perturbação da tranquilidade, sujeita a fiança perante a autoridade policial e prescrição em dois anos.",
+                                                "A injúria em razão de raça, cor, etnia ou procedência nacional passou a integrar expressamente o art. 2º-A da Lei nº 7.716/1989 (com pena de reclusão de 2 a 5 anos e multa), sujeitando-se ao regime de inafiançabilidade e imprescritibilidade, além de previsão de proibição de frequência, por 3 anos, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público (art. 20, § 2º-A).",
+                                                "A injúria racial continua tipificada exclusivamente no art. 140, § 3º, do Código Penal, razão pela qual permanece afiançável e prescritível.",
+                                                "O crime de injúria racial previsto no art. 2º-A da Lei nº 7.716/1989 tem sua pena reduzida pela metade quando praticado em contexto de descontração ou ambiente esportivo.",
+                                                "A Lei nº 7.716/1989 pune exclusivamente condutas fundadas em raça ou cor, não abrangendo discriminação ou preconceito fundado em religião ou procedência nacional."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>Atualização legislativa obrigatória cobrada em todas as provas policiais recentes da FGV! A <strong>Lei nº 14.532/2023</strong> inseriu o <strong>art. 2º-A na Lei nº 7.716/1989</strong>, tipificando na própria Lei do Racismo a conduta de <em>\"injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional\"</em> (pena: <strong>reclusão de 2 a 5 anos e multa</strong>, aumentada de metade se cometida por concurso de 2 ou mais pessoas). Como espécie de racismo, é <strong>inafiançável e imprescritível</strong> (art. 5º, XLII, CF/88 e STF). Além disso, no contexto de atividades esportivas, religiosas, artísticas ou culturais destinadas ao público, a pena é aumentada e aplica-se a <strong>proibição de frequência por 3 anos</strong> a esses locais.</p>\n            <p><strong>Pegadinha da letra (D):</strong> pelo art. 20-A, o contexto de \"descontração, diversão ou recreação\" (o chamado racismo recreativo) é justamente <strong>causa de aumento de pena</strong> de 1/3 até a metade, jamais de redução! E a letra (E) erra porque o art. 1º abrange raça, cor, etnia, <strong>religião</strong> ou <strong>procedência nacional</strong>.</p>\n        "
+                },
+                {
+                                "numero": 9,
+                                "materia": "Lei nº 12.288/2010 • Estatuto da Igualdade Racial",
+                                "destino": "g3-esq",
+                                "enunciado": "A Lei nº 12.288/2010 (Estatuto da Igualdade Racial) traz, em seu art. 1º, parágrafo único, definições jurídicas precisas que orientam as políticas públicas de combate à discriminação. Considerando os conceitos literais fixados no referido dispositivo, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "Para os efeitos do Estatuto, população negra compreende exclusivamente o conjunto de pessoas que se autodeclaram pretas, excluindo as pessoas que se autodeclaram pardas.",
+                                                "Desigualdade de gênero e raça consiste apenas na preferência estética adotada por empresas privadas, não envolvendo assimetria social no acesso à educação ou ao trabalho.",
+                                                "Ações afirmativas são definidas pelo Estatuto como medidas punitivas de natureza penal aplicadas pelo juiz criminal aos condenados por racismo.",
+                                                "População negra é o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pelo IBGE, ou que adotam autodefinição análoga; e ações afirmativas são programas e medidas especiais adotados pelo Estado e pela iniciativa privada para a correção das desigualdades raciais e para a promoção da igualdade de oportunidades.",
+                                                "A participação da população negra na vida social e política será promovida exclusivamente por entidades privadas sem fins lucrativos, sendo vedada a adoção de programas de ação afirmativa por órgãos públicos."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>Reproduz com exatidão os incisos IV e VI do <strong>art. 1º, parágrafo único, da Lei nº 12.288/2010</strong>:</p>\n            <p>• <strong>Inciso IV (População negra):</strong> conjunto de pessoas que se autodeclaram <strong>pretas e pardas</strong>, conforme o quesito cor ou raça usado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou que adotam autodefinição análoga.<br>\n            • <strong>Inciso VI (Ações afirmativas):</strong> programas e medidas especiais adotados pelo <strong>Estado e pela iniciativa privada</strong> para a correção das desigualdades raciais e para a promoção da igualdade de oportunidades.</p>\n            <p><strong>Dica de revisão rápida:</strong> lembre-se de que as ações afirmativas na Lei nº 12.288/2010 envolvem tanto o <em>Estado</em> quanto a <em>iniciativa privada</em> (pegadinha frequente quando a banca diz \"exclusivamente pelo Estado\").</p>\n        "
+                },
+                {
+                                "numero": 10,
+                                "materia": "Lei nº 11.340/2006 • Maria da Penha (Medidas Protetivas e Art. 24-A)",
+                                "destino": "g3-esq",
+                                "enunciado": "Uma equipe da PMPR foi acionada para atender ocorrência de violência doméstica em município do interior do Paraná que não é sede de comarca e não contava com delegado de polícia disponível no momento. Verificado risco atual e iminente à integridade física da mulher, além da notícia de que o agressor já estava descumprindo medida protetiva judicial anteriormente deferida por juízo cível de família, assinale a afirmativa correta à luz da Lei nº 11.340/2006 (com suas atualizações vigentes).",
+                                "alternativas": [
+                                                "O policial militar não pode determinar o afastamento do agressor do lar em nenhuma hipótese, nem mesmo quando o município não for sede de comarca e não houver delegado disponível no momento.",
+                                                "Não se configura o crime de descumprimento de medida protetiva de urgência (art. 24-A) quando a decisão descumprida tiver sido proferida por juiz de vara cível ou de família, exigindo-se decisão de juiz criminal.",
+                                                "Diante de risco atual ou iminente à vida ou à integridade física ou psicológica da mulher, o policial poderá determinar o afastamento imediato do agressor do lar caso o município não seja sede de comarca e não haja delegado disponível no momento da denúncia, comunicando o juiz no prazo máximo de 24 horas; além disso, o crime do art. 24-A independe da competência civil ou criminal do juiz que deferiu a medida, tem pena vigente de reclusão de 2 a 5 anos e multa, e, na prisão em flagrante, apenas a autoridade judicial pode conceder fiança.",
+                                                "Em caso de prisão em flagrante pelo crime de descumprimento de medida protetiva (art. 24-A), o delegado de polícia pode arbitrar fiança diretamente na delegacia para liberar o agressor.",
+                                                "As medidas protetivas de urgência somente podem ser concedidas pelo juiz após a instauração de inquérito policial e a realização de audiência prévia com a presença do agressor."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C).</strong></p>\n            <p>Questão cirúrgica e atualizada com os dispositivos expressamente exigidos no edital da PMPR (item 3.10):</p>\n            <p>• <strong>Art. 12-C (afastamento do lar):</strong> em regra pela autoridade judicial (I); pelo delegado de polícia quando o município não for sede de comarca (II); ou <strong>pelo policial</strong> quando o município não for sede de comarca e não houver delegado disponível no momento da denúncia (III), comunicando-se o juiz no prazo máximo de <strong>24 horas</strong> (que decidirá em igual prazo).<br>\n            • <strong>Art. 24-A (descumprimento de medida protetiva):</strong> pena atualizada pela <strong>Lei nº 14.994/2024</strong> para <strong>reclusão, de 2 a 5 anos, e multa</strong> (antes era detenção de 3 meses a 2 anos!); independe da competência civil ou criminal do juiz que deferiu a medida (§ 1º); e, na hipótese de prisão em flagrante, <strong>apenas a autoridade judicial poderá conceder fiança</strong> (§ 2º).<br>\n            • <strong>Erro da letra (E):</strong> pela Lei nº 14.550/2023 (art. 19, §§ 4º e 5º), as medidas protetivas serão concedidas em juízo de cognição sumária a partir do depoimento da ofendida ou de suas alegações escritas, <strong>independentemente</strong> da tipificação penal, do ajuizamento de ação, da existência de inquérito policial ou de registro de boletim de ocorrência!</p>\n        "
+                },
+                {
+                                "numero": 11,
+                                "materia": "Lei nº 8.069/1990 (ECA) • Preliminares e Medidas de Proteção",
+                                "destino": "g3-dir",
+                                "enunciado": "Durante patrulhamento escolar, uma guarnição da PMPR encontrou um menino de 11 anos e 10 meses em situação de abandono nas ruas, com sinais de negligência familiar grave. Considerando as Disposições Preliminares (arts. 1º a 6º) e as Medidas de Proteção (arts. 98 a 102) do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "Por já ter completado onze anos de idade, o menino é juridicamente classificado pelo ECA como adolescente.",
+                                                "As medidas de proteção previstas no art. 101 do ECA somente podem ser aplicadas quando o menor houver praticado ato infracional grave mediante violência ou grave ameaça.",
+                                                "O acolhimento institucional deve ser adotado sempre como medida definitiva e prioritária, antes mesmo de qualquer tentativa de reintegração familiar ou encaminhamento a família extensa.",
+                                                "A garantia de prioridade absoluta prevista no art. 4º do ECA limita-se ao atendimento emergencial em hospitais públicos, não alcançando a destinação privilegiada de recursos públicos.",
+                                                "Para os efeitos do ECA, o menino de 11 anos e 10 meses é considerado criança (pessoa até doze anos de idade incompletos); as medidas de proteção são aplicáveis sempre que seus direitos forem ameaçados ou violados por ação ou omissão da sociedade ou do Estado, por falta, omissão ou abuso dos pais ou responsável, ou em razão de sua conduta; e o acolhimento institucional é medida provisória e excepcional, não implicando privação de liberdade."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>Literalidade exata dos <strong>arts. 2º, 98 e 101, § 1º, do ECA</strong>:</p>\n            <p>• <strong>Art. 2º:</strong> considera-se <strong>criança</strong> a pessoa até <strong>12 anos de idade incompletos</strong>, e <strong>adolescente</strong> aquela entre <strong>12 e 18 anos de idade</strong> (aplicando-se excepcionalmente o ECA às pessoas entre 18 e 21 anos nos casos expressos em lei).<br>\n            • <strong>Art. 98:</strong> as medidas de proteção aplicam-se sempre que os direitos reconhecidos no ECA forem ameaçados ou violados: (I) por ação ou omissão da sociedade ou do Estado; (II) por falta, omissão ou abuso dos pais ou responsável; ou (III) em razão de sua conduta.<br>\n            • <strong>Art. 101, § 1º:</strong> o acolhimento institucional e o acolhimento familiar são medidas <strong>provisórias e excepcionais</strong>, utilizáveis como forma de transição para reintegração familiar ou colocação em família substituta, <strong>não implicando privação de liberdade</strong>.</p>\n        "
+                },
+                {
+                                "numero": 12,
+                                "materia": "Lei nº 8.069/1990 (ECA) • Ato Infracional e Medidas aos Pais",
+                                "destino": "g3-dir",
+                                "enunciado": "Duas pessoas foram apreendidas pela Polícia Militar logo após praticarem em conjunto uma conduta análoga ao crime de roubo com emprego de arma branca: Pedro, com <strong>11 anos de idade</strong>, e Lucas, com <strong>16 anos de idade</strong>. À luz dos arts. 103 a 130 da Lei nº 8.069/1990 (ECA), assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "Pedro (11 anos) sujeita-se exclusivamente às medidas de proteção previstas no art. 101 do ECA (não se lhe aplicando medida socioeducativa); já Lucas (16 anos) poderá receber medida socioeducativa, inclusive internação (por tratar-se de ato infracional cometido mediante grave ameaça ou violência a pessoa), cujo período máximo não excederá a 3 anos, sendo compulsória a liberação aos 21 anos de idade.",
+                                                "Tanto Pedro quanto Lucas poderão receber medida socioeducativa de internação pelo prazo máximo de 5 anos, em razão da gravidade do ato infracional análogo ao roubo.",
+                                                "A internação provisória de Lucas, antes da sentença, poderá durar até 90 dias improrrogáveis caso haja clamor público.",
+                                                "O adolescente apreendido em flagrante de ato infracional só precisa ter sua apreensão comunicada à família após 48 horas, caso o delegado entenda conveniente.",
+                                                "Verificada a hipótese de maus-tratos, opressão ou abuso sexual impostos pelos pais ou responsável, o ECA impede o juiz de determinar cautelarmente o afastamento do agressor da moradia comum."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>Os grandes marcos de prova da FGV nos <strong>arts. 103 a 130 do ECA</strong>:</p>\n            <p>• <strong>Art. 105 (Criança que pratica ato infracional):</strong> ao ato infracional praticado por <strong>criança</strong> (Pedro, 11 anos) corresponderão <strong>apenas as medidas de proteção previstas no art. 101</strong> (jamais medida socioeducativa!).<br>\n            • <strong>Art. 121, §§ 3º e 5º, e art. 122 (Internação de adolescente):</strong> só cabe internação em 3 hipóteses taxativas (ato mediante grave ameaça ou violência à pessoa; reiteração no cometimento de outras infrações graves; descumprimento reiterado e injustificável de medida anteriormente imposta), com prazo máximo de <strong>3 anos</strong>, reavaliação no máximo a cada 6 meses e <strong>liberação compulsória aos 21 anos</strong>.</p>\n            <p><strong>Erros nas demais:</strong> (C) pelo art. 108, a internação antes da sentença tem prazo máximo de <strong>45 dias</strong>; (D) pelo art. 107, a apreensão e o local onde se encontra o adolescente devem ser comunicados <strong>incontinenti (imediatamente)</strong> ao juiz competente e à família ou pessoa por ele indicada; (E) contraria frontalmente o <strong>art. 130 do ECA</strong>, que autoriza o afastamento cautelar do agressor da moradia comum.</p>\n        "
+                },
+                {
+                                "numero": 13,
+                                "materia": "Lei Federal nº 14.751/2023 • Disposições Gerais (Cap. I)",
+                                "destino": "g4-esq",
+                                "enunciado": "A Lei Federal nº 14.751/2023 instituiu a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares dos Estados, do Distrito Federal e dos Territórios. Considerando exclusivamente o <strong>Capítulo I (Disposições Gerais)</strong> da referida lei, avalie as afirmativas a seguir.",
+                                "itens": [
+                                                "I. As polícias militares e os corpos de bombeiros militares são instituições militares, permanentes, indispensáveis à preservação da ordem pública, subordinadas aos governadores dos Estados, do Distrito Federal e dos Territórios, e integrantes do Susp, da Defesa Nacional, do Sinpdec e do Sisnama.",
+                                                "II. As polícias militares e os corpos de bombeiros militares poderão cooperar na formação, no treinamento e no aperfeiçoamento de outras instituições de segurança pública, sendo, contudo, <strong>vedada</strong> a cooperação para formação e treinamento de natureza militar para as instituições civis.",
+                                                "III. Por integrarem a Defesa Nacional, as polícias militares passaram a subordinar-se administrativamente, em tempo de paz, diretamente ao Ministério da Defesa, afastando-se a subordinação aos governadores estaduais."
+                                ],
+                                "enunciadoPos": "Está correto o que se afirma em",
+                                "alternativas": [
+                                                "I, apenas.",
+                                                "II, apenas.",
+                                                "II e III, apenas.",
+                                                "I e II, apenas.",
+                                                "I, II e III."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D) I e II, apenas.</strong></p>\n            <p><strong>Item I (correto):</strong> combina exatamente o <strong>art. 2º, § 3º</strong> (instituições militares, permanentes, indispensáveis à preservação da ordem pública e integrantes do Susp, Defesa Nacional, Sinpdec e Sisnama) com o <strong>art. 7º</strong> (subordinação aos governadores).</p>\n            <p><strong>Item II (correto):</strong> reproduz literalmente o <strong>art. 8º, <em>caput</em> e parágrafo único, da Lei nº 14.751/2023</strong> (pegadinha fortíssima de prova: pode cooperar na formação e treinamento de outros órgãos de segurança pública, mas é expressamente <strong>vedada a cooperação para formação e treinamento de natureza militar para as instituições civis</strong>).</p>\n            <p><strong>Item III (incorreto):</strong> viola tanto o art. 7º da Lei nº 14.751/2023 quanto o art. 144, § 6º, da CF/88: as PMs e CBMs subordinam-se aos <strong>governadores</strong>.</p>\n        "
+                },
+                {
+                                "numero": 14,
+                                "materia": "Lei Federal nº 14.751/2023 • Princípios e Competências",
+                                "destino": "g4-esq",
+                                "enunciado": "Ainda no âmbito do <strong>Capítulo I (Disposições Gerais) da Lei Federal nº 14.751/2023</strong>, no que concerne aos princípios básicos (art. 3º) e às competências das polícias militares (art. 5º), assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "A Lei nº 14.751/2023 restringiu os princípios básicos das polícias militares exclusivamente à hierarquia e à disciplina, deixando os direitos humanos e a interação comunitária fora do rol do art. 3º.",
+                                                "Compete às polícias militares exercer a polícia de preservação da ordem pública e a polícia ostensiva com vistas à proteção ambiental, podendo prevenir condutas lesivas ao meio ambiente, lavrar auto de infração ambiental, aplicar sanções e penalidades administrativas e promover ações de educação ambiental, como integrantes do Sisnama; além disso, considera-se função de polícia judiciária militar a atividade exercida no âmbito do Código Penal Militar e do Código de Processo Penal Militar.",
+                                                "A Lei nº 14.751/2023 retirou das polícias militares a atribuição de polícia judiciária militar, transferindo a apuração de crimes militares estaduais exclusivamente à Polícia Civil.",
+                                                "No âmbito ambiental, as polícias militares podem apenas notificar ocorrências ao órgão civil, sendo expressamente proibidas pela Lei nº 14.751/2023 de lavrar auto de infração ambiental.",
+                                                "A publicidade, com transparência e prestação de contas, e a universalidade na prestação do serviço não constam no rol de princípios básicos do art. 3º da Lei nº 14.751/2023."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>Reproduz com rigor o <strong>art. 5º, inciso VII (alíneas \"a\" a \"d\") e § 4º, da Lei nº 14.751/2023</strong>: às PMs compete exercer a polícia ostensiva e de preservação da ordem pública com vistas à proteção ambiental (prevenir condutas lesivas, lavrar auto de infração ambiental, aplicar sanções/penalidades administrativas e promover educação ambiental como integrantes do Sisnama), além do exercício da <strong>polícia judiciária militar</strong> no âmbito do CPM (Decreto-Lei nº 1.001/1969) e do CPPM (Decreto-Lei nº 1.002/1969).</p>\n            <p><strong>Revisão do art. 3º (que derruba A e E):</strong> os 12 princípios básicos incluem hierarquia, disciplina, proteção/promoção/respeito aos direitos humanos, legalidade, impessoalidade, <strong>publicidade com transparência e prestação de contas</strong>, moralidade, eficiência, efetividade, razoabilidade e proporcionalidade, <strong>universalidade na prestação do serviço</strong> e <strong>participação e interação comunitária</strong>.</p>\n        "
+                },
+                {
+                                "numero": 15,
+                                "materia": "Lei PR nº 1.943/1954 • Hierarquia (Arts. 23 a 27)",
+                                "destino": "g4-dir",
+                                "enunciado": "Dois terceiros-sargentos da Polícia Militar do Paraná foram promovidos na mesma data e pelo mesmo ato administrativo, sem fixação de data diversa, surgindo dúvida sobre qual deles possui precedência hierárquica para assumir o comando de um destacamento. Com base estrita no <strong>Título II, Capítulo IV (Da Hierarquia - arts. 23 a 27) da Lei Estadual nº 1.943/1954 (Código da PMPR)</strong>, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "Posto é o grau hierárquico da praça conferido pela autoridade competente, enquanto graduação é o grau hierárquico do oficial confirmado em carta patente.",
+                                                "Em igualdade de postos ou graduações, os militares da reserva remunerada ou reformados têm precedência hierárquica sobre os militares da ativa, em homenagem ao tempo de serviço.",
+                                                "Em caso de igualdade de antiguidade na graduação, prevalece sucessivamente a antiguidade dos graus hierárquicos anteriores e, subsistindo a igualdade, esta será fixada pela data de praça e, a seguir, pela data de nascimento; além disso, nenhum militar, salvo no caso de funeral, pode dispensar honras e sinais de respeito devidos ao seu grau hierárquico.",
+                                                "Qualquer oficial superior pode dispensar livremente, por modéstia pessoal em solenidades cotidianas, as honras e sinais de respeito devidos ao seu grau hierárquico.",
+                                                "O Almanaque Militar da Corporação será reeditado a cada cinco anos e conterá apenas a relação nominal dos oficiais da ativa, excluindo ex-comandantes e inativos."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C).</strong></p>\n            <p>Literalidade absoluta dos <strong>arts. 23 a 27 da Lei Estadual nº 1.943/1954</strong> (texto compilado enviado):</p>\n            <p>• <strong>Desempate de antiguidade (art. 24, § 2º):</strong> (1) antiguidade dos <strong>graus hierárquicos anteriores</strong> → (2) <strong>data de praça</strong> → (3) <strong>data de nascimento</strong>.<br>\n            • <strong>Irrenunciabilidade das honras (art. 25):</strong> nenhum militar, <strong>salvo no caso de funeral</strong>, pode dispensar honras e sinais de respeito devidos ao seu grau hierárquico.</p>\n            <p><strong>Erros literais nas demais:</strong> (A) inverte o art. 23, parágrafo único (<strong>Posto</strong> = oficial, decreto + carta patente; <strong>Graduação</strong> = praça, autoridade competente); (B) inverte o art. 24, § 3º (os da <strong>ativa</strong> têm precedência sobre reserva ou reformados); (E) viola o art. 26 (Almanaque é reeditado <strong>anualmente</strong> e contém ex-comandantes e oficiais da ativa, da reserva e reformados, por grupos distintos).</p>\n        "
+                },
+                {
+                                "numero": 16,
+                                "materia": "Lei PR nº 1.943/1954 • Do Compromisso (Arts. 47 a 49)",
+                                "destino": "g4-dir",
+                                "enunciado": "Ao ingressar na Polícia Militar do Paraná, o militar presta compromisso solene regulado no <strong>Título II, Capítulo XI (Do Compromisso - arts. 47 a 49) da Lei Estadual nº 1.943/1954</strong>. A respeito dessas disposições literais, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "Compromisso é o ato pelo qual o militar presta juramento solene de subordinação às leis e aos seus deveres; o militar que ingressar no oficialato prestará compromisso perante o Comandante-Geral, e o soldado que se alistar promete, entre outros preceitos, tratar com afeto os companheiros de armas e com bondade os que venham a ser seus subordinados.",
+                                                "O militar que ingressar no oficialato prestará o compromisso solene exclusivamente perante o Presidente da Assembleia Legislativa do Estado.",
+                                                "O compromisso prestado pelos soldados alistados na Corporação dispensa menção ao respeito aos superiores hierárquicos e à defesa da Pátria com o sacrifício da própria vida.",
+                                                "A Lei Estadual nº 1.943/1954 prevê o juramento solene apenas para os oficiais combatentes, dispensando qualquer compromisso formal para os soldados.",
+                                                "No texto literal do art. 49, o soldado promete cumprir apenas as ordens judiciais escritas, desobrigando-se do cumprimento rigoroso das ordens das autoridades competentes."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>Reproduz com exatidão os <strong>arts. 47, 48 e 49 da Lei Estadual nº 1.943/1954</strong>:</p>\n            <p>• <strong>Art. 47:</strong> Compromisso é o ato pelo qual o militar presta juramento solene de subordinação às leis e aos seus deveres.<br>\n            • <strong>Art. 48:</strong> Perante o <strong>Comandante-Geral</strong>, prestará compromisso o militar que ingressar no oficialato, jurando desempenhar com honra, lealdade e sacrifício de sua própria vida as obrigações do seu posto, na defesa da Pátria, do Estado, da Constituição e das Leis.<br>\n            • <strong>Art. 49 (Soldado):</strong> promete regular sua conduta pelos preceitos da moral, respeitar superiores hierárquicos, <strong>tratar com afeto os companheiros de armas e com bondade aos que venham a ser seus subordinados</strong>, cumprir rigorosamente as ordens das autoridades competentes e votar-se inteiramente ao serviço do Estado e da Pátria, defendendo-os com o sacrifício da própria vida.</p>\n        "
+                },
+                {
+                                "numero": 17,
+                                "materia": "Lei PR nº 1.943/1954 • Dos Deveres (Arts. 102 a 107)",
+                                "destino": "g5-esq",
+                                "enunciado": "Com base no <strong>Título V, Capítulo I (Dos Deveres - arts. 102 a 107) da Lei Estadual nº 1.943/1954 (Código da PMPR)</strong>, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.",
+                                "itens": [
+                                                "( ) O superior é obrigado a tratar os subordinados, em geral, com urbanidade, e os recrutas com benevolência, interesse e consideração, sem jamais chegar à familiaridade, que é nociva à disciplina.",
+                                                "( ) O militar deve conduzir-se, mesmo fora do serviço, de acordo com os princípios de disciplina, sendo igualmente seu dever abster-se de, em público, fazer comentários ou referir-se a assunto técnico, de serviço ou disciplinar, seja ou não de caráter sigiloso.",
+                                                "( ) Nos termos literais do art. 106, parágrafo único, da Lei nº 1.943/1954, no concurso de crime militar e transgressão disciplinar, é somente aplicada a pena relativa ao crime; e, pelo art. 107, § 2º, ao militar portador de diploma para exercício de profissão liberal é permitido desenvolver a prática profissional no meio civil, desde que haja correlação com suas atividades na Corporação e não prejudique o serviço."
+                                ],
+                                "enunciadoPos": "As afirmativas são, respectivamente,",
+                                "alternativas": [
+                                                "V-F-V.",
+                                                "F-V-V.",
+                                                "V-V-F.",
+                                                "F-F-V.",
+                                                "V-V-V."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E) V-V-V.</strong></p>\n            <p>Todas as três assertivas espelham fielmente a letra vigente dos <strong>arts. 102 a 107 da Lei Estadual nº 1.943/1954</strong>:</p>\n            <p>• <strong>1ª afirmativa (V):</strong> literalidade do <strong>art. 103</strong> (urbanidade com subordinados; benevolência, interesse e consideração com recrutas; <em>sem jamais chegar à familiaridade</em>).<br>\n            • <strong>2ª afirmativa (V):</strong> literalidade do <strong>art. 104</strong> (disciplina mesmo fora do serviço) combinado com o <strong>art. 102, alínea \"g\"</strong> (abster-se em público de comentários sobre assunto técnico, de serviço ou disciplinar, <em>seja ou não de caráter sigiloso</em>).<br>\n            • <strong>3ª afirmativa (V):</strong> literalidade do <strong>art. 106, parágrafo único</strong> (no concurso de crime militar e transgressão disciplinar, aplica-se somente a pena relativa ao crime) e do <strong>art. 107, § 2º</strong> (exercício civil de profissão liberal correlata sem prejuízo do serviço).</p>\n        "
+                },
+                {
+                                "numero": 18,
+                                "materia": "Lei PR nº 1.943/1954 • Das Responsabilidades (Arts. 108 a 111)",
+                                "destino": "g5-esq",
+                                "enunciado": "Durante instrução sobre o <strong>Título V, Capítulo II (Das Responsabilidades - arts. 108 a 111) da Lei Estadual nº 1.943/1954</strong>, foram discutidas as consequências de atos praticados no cumprimento de ordens superiores, o reflexo de eventual absolvição criminal sobre danos materiais e as regras literais sobre matrimônio. Assinale a afirmativa <strong>correta</strong> segundo o texto expresso da referida lei estadual.",
+                                "alternativas": [
+                                                "No cumprimento de ordem emanada de autoridade superior, o executante fica automaticamente exonerado de responsabilidade penal, ainda que a conduta constitua crime.",
+                                                "A absolvição definitiva do militar pelo crime imputado exonera-o automaticamente do dever de indenizar o prejuízo material por ele causado.",
+                                                "Cabe ao militar a responsabilidade integral das decisões que tomar e dos atos que praticar; o executante de ordem superior não fica exonerado de responsabilidade pela prática de qualquer crime; a responsabilidade é sempre pessoal e a absolvição de crime imputado não exonera o militar da indenização do prejuízo material por ele causado.",
+                                                "Nos termos literais do art. 111, o oficial em atividade que contrair matrimônio deve comunicá-lo ao Comando-Geral no prazo de trinta dias, mesma regra aplicável às praças sem necessidade de autorização prévia.",
+                                                "A inobservância ou negligência no cumprimento dos deveres acarreta exclusivamente responsabilidade disciplinar, excluindo responsabilidade funcional, pecuniária ou penal."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C).</strong></p>\n            <p>Reproduz literalmente os <strong>arts. 108 (caput e parágrafo único) e 110 da Lei Estadual nº 1.943/1954</strong>:</p>\n            <p>• <strong>Art. 108, parágrafo único:</strong> no cumprimento de ordem emanada de autoridade superior, o executante <strong>não fica exonerado de responsabilidade pela prática de qualquer crime</strong>.<br>\n            • <strong>Art. 110:</strong> a responsabilidade é <strong>sempre pessoal</strong>, e a <strong>absolvição de crime imputado não exonera o militar da indenização do prejuízo material</strong> por ele causado.</p>\n            <p><strong>Pegadinhas literais das demais:</strong> (D) erra o <strong>art. 111</strong> (prazo de <strong>dez dias</strong> para o oficial comunicar exibindo certidão; e parágrafo único exigindo <strong>prévia autorização</strong> do Comando-Geral para a praça no texto literal da lei de 1954); (E) contraria o <strong>art. 109</strong> (responsabilidade <em>funcional, pecuniária, disciplinar ou penal</em>).</p>\n        "
+                },
+                {
+                                "numero": 19,
+                                "materia": "Decreto PR nº 5.075/1998 • Ética, Valores e Deveres (Arts. 4º a 7º)",
+                                "destino": "g5-dir",
+                                "enunciado": "Com base no Anexo do <strong>Decreto Estadual nº 5.075/1998 (Regulamento de Ética Profissional dos Militares Estaduais do Paraná)</strong>, especialmente seus arts. 4º a 7º, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "Pundonor militar é definido no Regulamento como o conjunto de valores úteis e lógicos aplicados exclusivamente aos oficiais superiores da Corporação.",
+                                                "Ao militar estadual da ativa é vedado exercer atividade de segurança privada ou fazer parte de firmas comerciais, industriais ou de serviços, exceto como acionista ou quotista em sociedade anônima ou por quotas de responsabilidade limitada; além disso, é dever do militar abster-se, ainda que na inatividade, do uso das designações hierárquicas em atividade político-partidária, salvo quando candidato a cargo eletivo.",
+                                                "Fora do horário de serviço, o militar estadual está expressamente dispensado de atuar para preservar a ordem pública ou prestar socorro, mesmo que não exista no local força de serviço suficiente.",
+                                                "É permitido ao militar estadual da ativa comparecer e participar, devidamente fardado, de quaisquer manifestações político-partidárias, desde que esteja de folga.",
+                                                "O militar estadual inativo mobilizado ou convocado para o serviço ativo mantém irrestritamente o direito de participar de atividades político-partidárias e manifestações civis."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>Literalidade exata do <strong>art. 7º, inciso XXVII, alínea \"a\", e § 3º do Regulamento de Ética (Decreto PR nº 5.075/1998)</strong>:</p>\n            <p>• <strong>Art. 7º, § 3º:</strong> vedado ao militar da ativa exercer segurança privada ou integrar firmas comerciais/industriais/serviços ou nelas exercer função remunerada, <strong>exceto como acionista ou quotista em S/A ou sociedade por quotas de responsabilidade limitada</strong>.<br>\n            • <strong>Art. 7º, XXVII, \"a\":</strong> abster-se, <em>ainda que na inatividade</em>, do uso das designações hierárquicas em atividade político-partidária, <strong>salvo quando candidato a cargo eletivo</strong> (e em pronunciamento público político que influencie o ambiente militar, salvo os de natureza técnica).</p>\n            <p><strong>Erros literais nas demais:</strong> (A) <strong>Pundonor Militar</strong> (art. 4º, § 3º) é o sentimento de dignidade própria para ilustrar e dignificar a Corporação (quem reúne valores úteis/lógicos a espirituais superiores, independentemente de posto ou graduação, é a <em>Deontologia Militar</em>, art. 5º, parágrafo único); (C) viola o <strong>art. 7º, XXXVII</strong> (dever de atuar mesmo fora de serviço quando não houver força suficiente no local); (D) viola o <strong>art. 7º, § 9º</strong> (vedado fardado em manifestações político-partidárias, <em>exceto quando em serviço</em>); (E) viola o <strong>art. 7º, § 7º</strong> (a permissão aos inativos do § 6º <em>não se aplica</em> quando mobilizados ou convocados para o serviço ativo).</p>\n        "
+                },
+                {
+                                "numero": 20,
+                                "materia": "Decreto PR nº 5.075/1998 • Violações Éticas e Direitos Humanos (Arts. 8º a 15)",
+                                "destino": "g5-dir",
+                                "enunciado": "Dois militares estaduais do Paraná (um tenente e um soldado) atuaram em conjunto em uma ocorrência na qual desrespeitaram deveres éticos previstos no <strong>Regulamento de Ética Profissional dos Militares Estaduais (Decreto Estadual nº 5.075/1998)</strong>, fato que também deu ensejo à apuração de possível crime militar da mesma natureza e a danos materiais. Considerando os <strong>Capítulos III e IV (arts. 8º a 15)</strong> do referido Regulamento, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "A gravidade da violação dos preceitos éticos é idêntica para ambos, não sofrendo qualquer influência do grau hierárquico de quem a cometeu.",
+                                                "Havendo concurso de crime militar e transgressão disciplinar da mesma natureza, o procedimento disciplinar ficará obrigatoriamente sobrestado até o trânsito em julgado da ação penal militar.",
+                                                "Pela participação de mais de um militar estadual nos danos causados, a responsabilidade é subsidiária, respondendo primeiro o de menor graduação.",
+                                                "A violação dos preceitos éticos será tão mais grave quanto mais elevado for o grau hierárquico de quem a cometer; havendo concurso de crime militar e transgressão disciplinar da mesma natureza, a apuração de responsabilidade criminal militar não sobrestará o procedimento disciplinar; e a responsabilidade pela participação de mais de um militar estadual é solidária, respondendo cada um proporcionalmente pelos danos causados.",
+                                                "O Regulamento de Ética admite o emprego da força por conveniência operacional, ainda que desnecessária, e autoriza invocar estado de emergência pública como justificativa excepcional para tratamento degradante."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>Três parágrafos de ouro do <strong>art. 8º do Anexo do Decreto Estadual nº 5.075/1998</strong>:</p>\n            <p>• <strong>Art. 8º, § 2º:</strong> a violação dos preceitos será <strong>tão mais grave quanto mais elevado for o grau hierárquico</strong> de quem a cometer.<br>\n            • <strong>Art. 8º, § 3º:</strong> havendo concurso de crime militar e transgressão disciplinar, da mesma natureza, a apuração de responsabilidade criminal militar <strong>não sobrestará</strong> o procedimento disciplinar.<br>\n            • <strong>Art. 8º, § 5º:</strong> a responsabilidade (civil, administrativa e criminal, do § 4º) pela participação de mais de um militar estadual é <strong>solidária</strong>, respondendo cada um <strong>proporcionalmente</strong> pelos danos causados.</p>\n            <p><strong>Erro da letra (E):</strong> contraria frontalmente os <strong>arts. 12 e 13</strong> do Capítulo IV (emprego da força somente quando <em>estritamente necessária</em> e na medida exigida para o cumprimento do dever; proibição absoluta de tortura ou tratamento cruel, desumano ou degradante, sem escusa de ordens superiores ou emergência pública).</p>\n        "
+                }
+];
+
+            const LETRAS = ["A", "B", "C", "D", "E"];
+            const respostas = {};
+            let finalizado = false;
+            let segundos = 0;
+            let timerId = null;
+
+            const elContador = document.getElementById("contador-respondidas");
+            const elBarra = document.getElementById("barra-progresso");
+            const elCronometro = document.getElementById("cronometro");
+            const elPainelRes = document.getElementById("painel-resultado");
+            const elAviso = document.getElementById("aviso-incompleto");
+            const elAvisoTexto = document.getElementById("aviso-incompleto-texto");
+            const btnFinalizar = document.getElementById("btn-finalizar-prova");
+            const btnAtalho = document.getElementById("btn-ir-finalizar");
+
+            function formatarTempo(totalSeg) {
+                const m = String(Math.floor(totalSeg / 60)).padStart(2, "0");
+                const s = String(totalSeg % 60).padStart(2, "0");
+                return m + ":" + s;
+            }
+
+            function iniciarCronometro() {
+                if (timerId) clearInterval(timerId);
+                segundos = 0;
+                elCronometro.textContent = "00:00";
+                timerId = setInterval(function () {
+                    segundos++;
+                    elCronometro.textContent = formatarTempo(segundos);
+                }, 1000);
+            }
+
+            function atualizarContador() {
+                const qtd = Object.keys(respostas).length;
+                elContador.textContent = qtd + " / " + QUESTOES.length;
+                elBarra.style.width = ((qtd / QUESTOES.length) * 100) + "%";
+            }
+
+            function criarElementoQuestao(q) {
+                const art = document.createElement("article");
+                art.className = "questao-item";
+                art.id = "questao-" + q.numero;
+
+                const numFmt = String(q.numero).padStart(2, "0");
+
+                let itensHtml = "";
+                if (q.itens && q.itens.length) {
+                    itensHtml = '<div class="questao-citacao">' +
+                        q.itens.map(function (item) { return "<div>" + item + "</div>"; }).join("") +
+                        "</div>";
+                }
+
+                let enunciadoPosHtml = q.enunciadoPos
+                    ? '<p class="questao-enunciado">' + q.enunciadoPos + "</p>"
+                    : "";
+
+                const altsHtml = q.alternativas.map(function (texto, idx) {
+                    return (
+                        '<button type="button" class="alternativa-btn" data-q="' + q.numero + '" data-idx="' + idx + '">' +
+                        '<span class="alt-letra">' + LETRAS[idx] + "</span>" +
+                        '<span class="alt-texto">' + texto + "</span>" +
+                        "</button>"
+                    );
+                }).join("");
+
+                art.innerHTML =
+                    '<div class="questao-topo">' +
+                        '<span class="questao-num">QUESTÃO ' + numFmt + "</span>" +
+                        '<span class="questao-tag-materia">' + (q.materia || "") + "</span>" +
+                        '<span class="questao-status-badge" id="badge-q-' + q.numero + '"></span>' +
+                    "</div>" +
+                    '<p class="questao-enunciado">' + q.enunciado + "</p>" +
+                    itensHtml +
+                    enunciadoPosHtml +
+                    '<div class="alternativas-lista">' + altsHtml + "</div>" +
+                    '<div class="comentario-box" id="com-q-' + q.numero + '">' +
+                        '<div class="comentario-titulo"><i class="fa-solid fa-book-open"></i> Comentário Jurídico • Questão Inédita Padrão FGV</div>' +
+                        q.comentario +
+                    "</div>";
+
+                return art;
+            }
+
+            function renderizarQuestoes() {
+                document.querySelectorAll(".questao-item").forEach(function (el) {
+                    el.remove();
+                });
+
+                QUESTOES.forEach(function (q) {
+                    const col = document.getElementById(q.destino);
+                    if (col) {
+                        col.appendChild(criarElementoQuestao(q));
+                    }
+                });
+
+                document.querySelectorAll(".alternativa-btn").forEach(function (btn) {
+                    btn.addEventListener("click", function () {
+                        if (finalizado) return;
+                        const numQ = Number(btn.getAttribute("data-q"));
+                        const idx = Number(btn.getAttribute("data-idx"));
+                        respostas[numQ] = idx;
+
+                        const grupoBtns = document.querySelectorAll('.alternativa-btn[data-q="' + numQ + '"]');
+                        grupoBtns.forEach(function (b) { b.classList.remove("selecionada"); });
+                        btn.classList.add("selecionada");
+
+                        elAviso.style.display = "none";
+                        atualizarContador();
+                    });
+                });
+            }
+
+            function executarCorrecao() {
+                finalizado = true;
+                if (timerId) clearInterval(timerId);
+                elAviso.style.display = "none";
+                btnFinalizar.style.display = "none";
+                btnAtalho.style.display = "none";
+                document.getElementById("area-finalizar").style.display = "none";
+
+                let acertos = 0;
+                let brancos = 0;
+                const miniGrid = document.getElementById("gabarito-mini-grid");
+                miniGrid.innerHTML = "";
+
+                QUESTOES.forEach(function (q) {
+                    const marcada = Object.prototype.hasOwnProperty.call(respostas, q.numero) ? respostas[q.numero] : null;
+                    const btns = document.querySelectorAll('.alternativa-btn[data-q="' + q.numero + '"]');
+                    const badge = document.getElementById("badge-q-" + q.numero);
+                    const com = document.getElementById("com-q-" + q.numero);
+
+                    btns.forEach(function (b) {
+                        b.disabled = true;
+                        const idx = Number(b.getAttribute("data-idx"));
+                        if (idx === q.correta) {
+                            b.classList.add("correta");
+                        } else if (marcada !== null && idx === marcada && marcada !== q.correta) {
+                            b.classList.add("incorreta");
+                        }
+                    });
+
+                    const pill = document.createElement("button");
+                    pill.type = "button";
+                    const numFmt = String(q.numero).padStart(2, "0");
+
+                    if (marcada === null) {
+                        brancos++;
+                        badge.className = "questao-status-badge branco";
+                        badge.innerHTML = '<i class="fa-regular fa-circle"></i> Em branco • Gab: ' + LETRAS[q.correta];
+                        pill.className = "gab-pill branco";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    } else if (marcada === q.correta) {
+                        acertos++;
+                        badge.className = "questao-status-badge ok";
+                        badge.innerHTML = '<i class="fa-solid fa-check"></i> Acertou';
+                        pill.className = "gab-pill ok";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    } else {
+                        badge.className = "questao-status-badge err";
+                        badge.innerHTML = '<i class="fa-solid fa-xmark"></i> Errou • Gab: ' + LETRAS[q.correta];
+                        pill.className = "gab-pill err";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    }
+
+                    pill.addEventListener("click", function () {
+                        const alvo = document.getElementById("questao-" + q.numero);
+                        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+                    });
+                    miniGrid.appendChild(pill);
+
+                    com.classList.add("visivel");
+                });
+
+                const pct = Math.round((acertos / QUESTOES.length) * 100);
+                const elAcertos = document.getElementById("res-acertos");
+                const elPct = document.getElementById("res-percentual");
+                const elBranco = document.getElementById("res-branco");
+                const elTempo = document.getElementById("res-tempo");
+                const elMsg = document.getElementById("res-mensagem");
+
+                elAcertos.textContent = acertos + " / " + QUESTOES.length;
+                elPct.textContent = pct + "%";
+                elPct.className = "res-card-valor " + (pct >= 60 ? "aprovado" : "atencao");
+                elBranco.textContent = brancos;
+                elTempo.textContent = formatarTempo(segundos);
+
+                if (pct >= 80) {
+                    elMsg.textContent = "Nível competitivo no padrão FGV! Revise os comentários das questões em que teve dúvida para manter a precisão.";
+                } else if (pct >= 60) {
+                    elMsg.textContent = "Bom ritmo de treino! Aproveite os comentários abaixo para fixar as leis penais especiais, a Lei Orgânica Nacional das PMs, o Código da PMPR, o Regulamento de Ética e as pegadinhas típicas da FGV.";
+                } else {
+                    elMsg.textContent = "Hora de reforçar a matéria! Leia cada comentário abaixo com atenção para mapear os pontos que a FGV mais cobra.";
+                }
+
+                elPainelRes.style.display = "block";
+                elPainelRes.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+
+            function tentarFinalizar() {
+                if (finalizado) return;
+                const respondidas = Object.keys(respostas).length;
+                const faltam = QUESTOES.length - respondidas;
+                if (faltam > 0) {
+                    elAvisoTexto.innerHTML =
+                        "<strong>Atenção:</strong> você deixou <strong>" + faltam +
+                        (faltam === 1 ? " questão</strong> em branco." : " questões</strong> em branco.") +
+                        " No dia da prova não há penalidade por chute. Deseja revisar antes de corrigir?";
+                    elAviso.style.display = "block";
+                    elAviso.scrollIntoView({ behavior: "smooth", block: "center" });
+                } else {
+                    executarCorrecao();
+                }
+            }
+
+            function refazerBloco() {
+                finalizado = false;
+                Object.keys(respostas).forEach(function (k) { delete respostas[k]; });
+                elPainelRes.style.display = "none";
+                elAviso.style.display = "none";
+                document.getElementById("area-finalizar").style.display = "block";
+                btnFinalizar.style.display = "inline-flex";
+                btnAtalho.style.display = "inline-flex";
+                renderizarQuestoes();
+                atualizarContador();
+                iniciarCronometro();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+
+            btnFinalizar.addEventListener("click", tentarFinalizar);
+            btnAtalho.addEventListener("click", function () {
+                document.getElementById("area-finalizar").scrollIntoView({ behavior: "smooth", block: "center" });
+            });
+            document.getElementById("btn-confirmar-corrigir").addEventListener("click", executarCorrecao);
+            document.getElementById("btn-voltar-revisar").addEventListener("click", function () {
+                elAviso.style.display = "none";
+                for (let i = 0; i < QUESTOES.length; i++) {
+                    const numQ = QUESTOES[i].numero;
+                    if (!Object.prototype.hasOwnProperty.call(respostas, numQ)) {
+                        const alvo = document.getElementById("questao-" + numQ);
+                        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "center" });
+                        break;
+                    }
+                }
+            });
+            document.getElementById("btn-refazer-topo").addEventListener("click", refazerBloco);
+
+            renderizarQuestoes();
+            atualizarContador();
+            iniciarCronometro();
+
+            // ======================================================================
+            // PROTOCOLO RED TEAM: PROTEÇÃO INTEGRAL DO CONTEÚDO INÉDITO
+            // ======================================================================
+            const msgSeg = "🔒 PROTOCOLO DE SEGURANÇA:\nEsta ação não é permitida na plataforma Método Missão. Este simulado é 100% inédito e protegido por direitos autorais (Lei nº 9.610/98).";
+
+            document.addEventListener("contextmenu", function (e) {
+                e.preventDefault();
+                alert(msgSeg);
+            });
+
+            document.addEventListener("keydown", function (e) {
+                const k = (e.key || "").toLowerCase();
+                if (
+                    e.key === "F12" ||
+                    (e.ctrlKey && e.shiftKey && (k === "i" || k === "j" || k === "c")) ||
+                    (e.ctrlKey && (k === "u" || k === "s" || k === "c" || k === "p"))
+                ) {
+                    e.preventDefault();
+                    alert(msgSeg);
+                    return false;
+                }
+            });
+
+            document.addEventListener("keyup", function (e) {
+                if (e.key === "PrintScreen" || e.keyCode === 44) {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText("Conteúdo Protegido por Direitos Autorais - Método Missão 2026").catch(function () {});
+                    }
+                    alert(msgSeg);
+                }
+            });
+
+            window.addEventListener("blur", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "blur(15px)";
+            });
+
+            window.addEventListener("focus", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "none";
+            });
+
+            document.addEventListener("selectstart", function (e) {
+                const tag = e.target && e.target.tagName;
+                if (tag !== "INPUT" && tag !== "TEXTAREA") {
+                    e.preventDefault();
+                }
+            });
+
+            document.addEventListener("dragstart", function (e) {
+                e.preventDefault();
+            });
+
+            document.addEventListener("copy", function (e) {
+                e.preventDefault();
+                if (e.clipboardData) {
+                    e.clipboardData.setData("text/plain", "Conteúdo Protegido por Direitos Autorais - Método Missão (metodomissao.com)");
+                }
+            });
+
+            document.addEventListener("cut", function (e) {
+                e.preventDefault();
+            });
+
+            document.addEventListener("visibilitychange", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = document.hidden ? "blur(15px)" : "none";
+            });
+
+            window.addEventListener("pageshow", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "none";
+            });
+
+        })();
+    </script>
+    <script src="protecao-simulado.js"></script>
+</body>
+
+</html>

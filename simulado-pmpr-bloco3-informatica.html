@@ -1,0 +1,1980 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1º Mini Simulado PMPR | Conhecimentos Gerais • Bloco 3: Noções de Informática (Questões Inéditas • Padrão FGV) | Método Missão</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* ==========================================================================
+           PROTEÇÃO CONTRA IMPRESSÃO E IDENTIDADE VISUAL MÉTODO MISSÃO
+           ========================================================================== */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        :root {
+            --mm-navy: #02112e;
+            --mm-navy-card: #031842;
+            --mm-gold: #ffca28;
+            --mm-cyan: #38bdf8;
+            --mm-green: #22c55e;
+            --mm-red: #ef4444;
+
+            /* Paleta Padrão da Folha A4: Azul do Método Missão */
+            --folha-fundo: linear-gradient(165deg, #051c4a 0%, #031336 100%);
+            --folha-borda: rgba(56, 189, 248, 0.32);
+            --folha-sombra: 0 20px 44px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            --folha-texto: #f1f5f9;
+            --folha-texto-sec: #cbd5e1;
+            --folha-muted: #94a3b8;
+            --folha-titulo: #ffffff;
+            --folha-destaque: #ffca28;
+            --folha-divisor-questao: rgba(148, 163, 184, 0.28);
+            --folha-traco-coluna: rgba(255, 202, 40, 0.85);
+            --folha-traco-topo: rgba(255, 202, 40, 0.55);
+            --folha-traco-disciplina: #ffca28;
+            --folha-caixa-bg: rgba(2, 12, 34, 0.78);
+            --folha-caixa-borda: rgba(255, 202, 40, 0.34);
+            --folha-caixa-esq: #ffca28;
+            --folha-anuncio-bg: rgba(4, 22, 58, 0.72);
+            --folha-anuncio-borda: rgba(255, 202, 40, 0.45);
+            --folha-selo-bg: #ffca28;
+            --folha-selo-txt: #02112e;
+            --folha-hover: rgba(56, 189, 248, 0.1);
+            --folha-hover-borda: rgba(56, 189, 248, 0.35);
+            --folha-sel-bg: rgba(255, 202, 40, 0.16);
+            --folha-sel-borda: #ffca28;
+            --folha-bolinha-borda: #94a3b8;
+            --folha-bolinha-sel-bg: #ffca28;
+            --folha-bolinha-sel-txt: #02112e;
+            --folha-ok-bg: rgba(22, 163, 74, 0.2);
+            --folha-ok-borda: #22c55e;
+            --folha-err-bg: rgba(220, 38, 38, 0.2);
+            --folha-err-borda: #ef4444;
+            --folha-com-bg: rgba(2, 12, 34, 0.9);
+            --folha-com-borda: #ffca28;
+            --folha-rodape-borda: rgba(255, 202, 40, 0.28);
+            --folha-rodape-marca: rgba(255, 255, 255, 0.86);
+            --folha-rodape-num: #ffca28;
+            --badge-ok-bg: rgba(22, 163, 74, 0.2);
+            --badge-ok-txt: #86efac;
+            --badge-err-bg: rgba(220, 38, 38, 0.2);
+            --badge-err-txt: #fca5a5;
+            --badge-br-bg: rgba(148, 163, 184, 0.18);
+            --badge-br-txt: #cbd5e1;
+        }
+
+        /* Paleta Alternativa: Folha Branca (Padrão Caderno de Prova Real A4) */
+        .caderno-paginas.modo-papel {
+            --folha-fundo: #ffffff;
+            --folha-borda: #cbd5e1;
+            --folha-sombra: 0 18px 42px rgba(0, 0, 0, 0.58);
+            --folha-texto: #111827;
+            --folha-texto-sec: #334155;
+            --folha-muted: #64748b;
+            --folha-titulo: #0f172a;
+            --folha-destaque: #0f172a;
+            --folha-divisor-questao: #e2e8f0;
+            --folha-traco-coluna: #111827;
+            --folha-traco-topo: #111827;
+            --folha-traco-disciplina: #111827;
+            --folha-caixa-bg: #f8fafc;
+            --folha-caixa-borda: #cbd5e1;
+            --folha-caixa-esq: #111827;
+            --folha-anuncio-bg: #ffffff;
+            --folha-anuncio-borda: #334155;
+            --folha-selo-bg: #111827;
+            --folha-selo-txt: #ffffff;
+            --folha-hover: #f1f5f9;
+            --folha-hover-borda: #94a3b8;
+            --folha-sel-bg: #eff6ff;
+            --folha-sel-borda: #02112e;
+            --folha-bolinha-borda: #334155;
+            --folha-bolinha-sel-bg: #02112e;
+            --folha-bolinha-sel-txt: #ffffff;
+            --folha-ok-bg: #dcfce7;
+            --folha-ok-borda: #16a34a;
+            --folha-err-bg: #fee2e2;
+            --folha-err-borda: #dc2626;
+            --folha-com-bg: #f8fafc;
+            --folha-com-borda: #02112e;
+            --folha-rodape-borda: #cbd5e1;
+            --folha-rodape-marca: #111827;
+            --folha-rodape-num: #111827;
+            --badge-ok-bg: #dcfce7;
+            --badge-ok-txt: #166534;
+            --badge-err-bg: #fee2e2;
+            --badge-err-txt: #991b1b;
+            --badge-br-bg: #f1f5f9;
+            --badge-br-txt: #475569;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--mm-navy);
+            color: #f1f5f9;
+            min-height: 100vh;
+            padding-bottom: 50px;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='220'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 230 110)' fill='rgba(255,202,40,0.045)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='13px'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 SIMULADO PMPR%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        /* Largura calibrada para proporção real de folha A4 */
+        #simulador-container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 880px;
+            margin: 0 auto;
+            padding: 0 14px;
+            transition: filter 0.2s ease;
+        }
+
+        /* ==========================================================================
+           BARRA SUPERIOR E PAINEL FIXO DE CONTROLE
+           ========================================================================== */
+        .hud-topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 16px 0 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hud-marca {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .hud-marca i {
+            color: var(--mm-gold);
+            font-size: 16px;
+        }
+
+        .hud-marca span {
+            color: var(--mm-gold);
+        }
+
+        .hud-acoes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .btn-hud {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 13px;
+            border-radius: 9px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-hud:hover {
+            border-color: var(--mm-gold);
+            color: var(--mm-gold);
+            background: rgba(255, 202, 40, 0.08);
+        }
+
+        .btn-folha-branca {
+            border-color: rgba(255, 202, 40, 0.55);
+            background: rgba(255, 202, 40, 0.1);
+            color: var(--mm-gold);
+        }
+
+        .btn-folha-branca.ativo {
+            background: #ffffff;
+            color: #02112e;
+            border-color: #ffffff;
+        }
+
+        .btn-folha-branca.ativo:hover {
+            background: #f1f5f9;
+            color: #02112e;
+            border-color: var(--mm-gold);
+        }
+
+        /* Barra fixa com contador de questões e cronômetro */
+        .barra-status {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            margin: 14px 0 22px;
+            padding: 11px 16px;
+            border-radius: 12px;
+            background: rgba(3, 20, 56, 0.96);
+            border: 1px solid rgba(255, 202, 40, 0.4);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .status-esquerda {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .pilula-info {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #e2e8f0;
+        }
+
+        .pilula-info i {
+            color: var(--mm-gold);
+        }
+
+        .pilula-info strong {
+            color: var(--mm-gold);
+        }
+
+        .barra-progresso-wrap {
+            width: 115px;
+            height: 7px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+
+        .barra-progresso-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #ffca28, #22c55e);
+            transition: width 0.25s ease;
+        }
+
+        .btn-atalho-finalizar {
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(134, 239, 172, 0.45);
+            background: linear-gradient(135deg, #22c55e, #15803d);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, filter 0.15s ease;
+        }
+
+        .btn-atalho-finalizar:hover {
+            filter: brightness(1.08);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           BOLETIM DE DESEMPENHO (APARECE SOMENTE APÓS FINALIZAR)
+           ========================================================================== */
+        #painel-resultado {
+            display: none;
+            margin-bottom: 24px;
+            padding: 22px;
+            border-radius: 14px;
+            background: linear-gradient(155deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.55);
+            box-shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+        }
+
+        .res-cabecalho {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .res-titulo {
+            font-size: 17px;
+            font-weight: 900;
+            color: var(--mm-gold);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .res-sub {
+            font-size: 13px;
+            color: #cbd5e1;
+            margin-top: 4px;
+        }
+
+        .res-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+            gap: 12px;
+            margin: 18px 0;
+        }
+
+        .res-card {
+            background: rgba(2, 12, 34, 0.72);
+            border: 1px solid rgba(56, 189, 248, 0.22);
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+        }
+
+        .res-card-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .res-card-valor {
+            font-size: 25px;
+            font-weight: 900;
+            color: #ffffff;
+            margin-top: 4px;
+        }
+
+        .res-card-valor.aprovado {
+            color: #4ade80;
+        }
+
+        .res-card-valor.atencao {
+            color: #f87171;
+        }
+
+        .gabarito-mini-titulo {
+            font-size: 12px;
+            font-weight: 800;
+            color: #cbd5e1;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 10px;
+        }
+
+        .gabarito-mini-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .gab-pill {
+            width: 56px;
+            padding: 7px 4px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: transform 0.15s ease;
+        }
+
+        .gab-pill:hover {
+            transform: translateY(-2px);
+        }
+
+        .gab-pill.ok {
+            background: rgba(34, 197, 94, 0.18);
+            border-color: #22c55e;
+            color: #86efac;
+        }
+
+        .gab-pill.err {
+            background: rgba(239, 68, 68, 0.18);
+            border-color: #ef4444;
+            color: #fca5a5;
+        }
+
+        .gab-pill.branco {
+            background: rgba(148, 163, 184, 0.16);
+            border-color: #94a3b8;
+            color: #cbd5e1;
+        }
+
+        .res-acoes {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+
+        /* ==========================================================================
+           PILHA DE FOLHAS A4 COM QUEBRA DE PÁGINA REAL E PADRÃO DE PROVA OFICIAL
+           ========================================================================== */
+        .caderno-paginas {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .folha-a4 {
+            background: var(--folha-fundo);
+            color: var(--folha-texto);
+            border: 1.5px solid var(--folha-borda);
+            border-radius: 4px;
+            box-shadow: var(--folha-sombra);
+            padding: 24px 20px 22px;
+            display: flex;
+            flex-direction: column;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .topo-pagina {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+        }
+
+        .topo-pagina-linha {
+            flex: 1;
+            height: 1px;
+            background: var(--folha-traco-topo);
+        }
+
+        .topo-pagina-dir {
+            color: var(--folha-texto);
+            letter-spacing: 0.3px;
+            text-transform: none;
+            font-weight: 700;
+            font-size: 11.5px;
+        }
+
+        .cabecalho-prova {
+            border: 1.5px solid var(--folha-caixa-borda);
+            border-radius: 5px;
+            padding: 13px 16px;
+            margin-bottom: 18px;
+            background: var(--folha-caixa-bg);
+        }
+
+        .cabecalho-prova-linha1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            padding-bottom: 7px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
+        }
+
+        .cabecalho-prova h1 {
+            font-size: 16.5px;
+            font-weight: 900;
+            letter-spacing: 0.3px;
+            margin-top: 9px;
+            color: var(--folha-titulo);
+            text-transform: uppercase;
+        }
+
+        .cabecalho-prova-meta {
+            margin-top: 5px;
+            font-size: 12.5px;
+            color: var(--folha-texto-sec);
+            line-height: 1.46;
+        }
+
+        .faixa-disciplina {
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            border-bottom: 2px solid var(--folha-traco-disciplina);
+            padding: 0 0 6px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .faixa-disciplina-sub {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--folha-texto-sec);
+            letter-spacing: 0.4px;
+        }
+
+        .faixa-coluna {
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            border-bottom: 2px solid var(--folha-traco-disciplina);
+            padding: 0 0 5px;
+            margin-bottom: 4px;
+        }
+
+        .grade-colunas {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            position: relative;
+        }
+
+        .coluna-prova {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            min-width: 0;
+        }
+
+        @media (min-width: 800px) {
+            .folha-a4 {
+                padding: 32px 40px 26px;
+            }
+
+            .grade-colunas {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 0 38px;
+                align-items: stretch;
+            }
+
+            .grade-colunas::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 50%;
+                width: 1.5px;
+                background: var(--folha-traco-coluna);
+                transform: translateX(-0.75px);
+                pointer-events: none;
+            }
+
+            .coluna-prova .questao-item:last-child {
+                border-bottom: none;
+                padding-bottom: 2px;
+            }
+        }
+
+        .rodape-pagina {
+            margin-top: 28px;
+            padding-top: 14px;
+            border-top: 1px solid var(--folha-rodape-borda);
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+        }
+
+        .rodape-pagina-marca {
+            grid-column: 2;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 12.5px;
+            font-weight: 900;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: var(--folha-rodape-marca);
+        }
+
+        .rodape-pagina-marca i {
+            color: var(--folha-destaque);
+            font-size: 14px;
+        }
+
+        .rodape-pagina-num {
+            grid-column: 3;
+            justify-self: end;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--folha-rodape-num);
+        }
+
+        .questao-item {
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
+            scroll-margin-top: 86px;
+        }
+
+        .questao-topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .questao-num {
+            font-size: 13px;
+            font-weight: 900;
+            color: var(--folha-destaque);
+            letter-spacing: 0.3px;
+        }
+
+        .questao-tag-materia {
+            font-size: 10px;
+            font-weight: 800;
+            color: var(--folha-muted);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .questao-status-badge {
+            display: none;
+            font-size: 10.5px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 99px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .questao-status-badge.ok {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-ok-bg);
+            color: var(--badge-ok-txt);
+            border: 1px solid #22c55e;
+        }
+
+        .questao-status-badge.err {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-err-bg);
+            color: var(--badge-err-txt);
+            border: 1px solid #ef4444;
+        }
+
+        .questao-status-badge.branco {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-br-bg);
+            color: var(--badge-br-txt);
+            border: 1px solid #94a3b8;
+        }
+
+        .questao-enunciado {
+            font-size: 13.2px;
+            line-height: 1.54;
+            color: var(--folha-texto);
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .questao-citacao {
+            margin: 8px 0 10px;
+            padding: 8px 11px;
+            border-left: 3px solid var(--folha-caixa-esq);
+            background: var(--folha-caixa-bg);
+            font-size: 12.6px;
+            line-height: 1.52;
+            color: var(--folha-texto-sec);
+        }
+
+        .questao-citacao div + div {
+            margin-top: 6px;
+        }
+
+        .alternativas-lista {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .alternativa-btn {
+            width: 100%;
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 7px 9px;
+            border-radius: 6px;
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--folha-texto);
+            text-align: left;
+            font-size: 13px;
+            line-height: 1.46;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .alternativa-btn:hover:not(:disabled) {
+            background: var(--folha-hover);
+            border-color: var(--folha-hover-borda);
+        }
+
+        .alternativa-btn:disabled {
+            cursor: default;
+        }
+
+        .alt-letra {
+            flex-shrink: 0;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            border: 1.5px solid var(--folha-bolinha-borda);
+            background: transparent;
+            color: var(--folha-texto);
+            font-size: 11px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+            transition: all 0.15s ease;
+        }
+
+        .alt-texto {
+            flex: 1;
+            text-align: justify;
+        }
+
+        .alternativa-btn.selecionada {
+            background: var(--folha-sel-bg);
+            border-color: var(--folha-sel-borda);
+        }
+
+        .alternativa-btn.selecionada .alt-letra {
+            background: var(--folha-bolinha-sel-bg);
+            border-color: var(--folha-bolinha-sel-bg);
+            color: var(--folha-bolinha-sel-txt);
+        }
+
+        .alternativa-btn.correta {
+            background: var(--folha-ok-bg) !important;
+            border-color: var(--folha-ok-borda) !important;
+        }
+
+        .alternativa-btn.correta .alt-letra {
+            background: #16a34a !important;
+            border-color: #16a34a !important;
+            color: #ffffff !important;
+        }
+
+        .alternativa-btn.incorreta {
+            background: var(--folha-err-bg) !important;
+            border-color: var(--folha-err-borda) !important;
+        }
+
+        .alternativa-btn.incorreta .alt-letra {
+            background: #dc2626 !important;
+            border-color: #dc2626 !important;
+            color: #ffffff !important;
+        }
+
+        .comentario-box {
+            display: none;
+            margin-top: 11px;
+            padding: 12px 13px;
+            border-radius: 6px;
+            background: var(--folha-com-bg);
+            border: 1px solid var(--folha-divisor-questao);
+            border-left: 4px solid var(--folha-com-borda);
+            font-size: 12.5px;
+            line-height: 1.54;
+            color: var(--folha-texto-sec);
+            text-align: justify;
+        }
+
+        .comentario-box.visivel {
+            display: block;
+        }
+
+        .comentario-titulo {
+            font-size: 11.2px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--folha-destaque);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .comentario-box p + p {
+            margin-top: 6px;
+        }
+
+        .rodape-finalizacao {
+            margin-top: 28px;
+            padding: 24px 20px;
+            border-radius: 12px;
+            background: linear-gradient(155deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.42);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48);
+            text-align: center;
+        }
+
+        .aviso-incompleto {
+            display: none;
+            max-width: 560px;
+            margin: 0 auto 14px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            background: rgba(245, 158, 11, 0.16);
+            border: 1px solid #f59e0b;
+            color: #f1f5f9;
+            font-size: 13.5px;
+            line-height: 1.5;
+        }
+
+        .aviso-incompleto-acoes {
+            margin-top: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn-finalizar-prova {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 15px 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(134, 239, 172, 0.5);
+            background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 0 10px 26px rgba(22, 163, 74, 0.34);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+        }
+
+        .btn-finalizar-prova:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+            box-shadow: 0 14px 32px rgba(22, 163, 74, 0.48);
+        }
+
+        .btn-secundario {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 11px 18px;
+            border-radius: 10px;
+            border: 1px solid rgba(148, 163, 184, 0.35);
+            background: rgba(2, 12, 34, 0.78);
+            color: #f1f5f9;
+            font-size: 13px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .btn-secundario:hover {
+            border-color: var(--mm-gold);
+        }
+
+        .btn-ouro {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 11px 18px;
+            border-radius: 10px;
+            border: none;
+            background: linear-gradient(135deg, #ffd54f, #f59e0b);
+            color: #02112e;
+            font-size: 13px;
+            font-weight: 900;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .rodape-institucional {
+            text-align: center;
+            font-size: 11.5px;
+            color: #8a99ad;
+            margin-top: 26px;
+            line-height: 1.55;
+        }
+
+        @media (max-width: 600px) {
+            .folha-a4 {
+                padding: 18px 15px 18px;
+            }
+            .barra-progresso-wrap {
+                display: none;
+            }
+            .cabecalho-prova h1 {
+                font-size: 15px;
+            }
+            .topo-pagina {
+                font-size: 9.8px;
+                gap: 8px;
+            }
+            .topo-pagina-dir {
+                font-size: 10px;
+            }
+        }
+
+        /* ==========================================================================
+           MARCAS D'ÁGUA NATIVAS SOBRE A FOLHA A4 + ASSINATURA NAS QUESTÕES
+           (Compatível com protecao-simulado.js sem duplicação)
+           ========================================================================== */
+        html, body, .folha-a4, .questao-item, .comentario-box, .alternativa-btn {
+            -webkit-touch-callout: none !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-user-drag: none !important;
+        }
+
+        img {
+            -webkit-touch-callout: none !important;
+            -webkit-user-drag: none !important;
+            pointer-events: none;
+        }
+
+        .folha-a4 {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .folha-a4::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 5;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='215'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 220 107)' fill='rgba(255,255,255,0.045)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='12px' letter-spacing='1'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .caderno-paginas.modo-papel .folha-a4::after {
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='215'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 220 107)' fill='rgba(2,17,46,0.05)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='12px' letter-spacing='1'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+        }
+
+        .alternativas-lista::before {
+            content: "MÉTODO MISSÃO • METODOMISSAO.COM";
+            display: block;
+            width: 100%;
+            text-align: right;
+            font-size: 9.5px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            color: rgba(255, 255, 255, 0.18);
+            margin: -4px 0 2px;
+            padding-right: 4px;
+            pointer-events: none;
+        }
+
+        .caderno-paginas.modo-papel .alternativas-lista::before {
+            color: rgba(2, 17, 46, 0.24);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div id="simulador-container">
+
+        <!-- TOPO MÉTODO MISSÃO -->
+        <header class="hud-topo">
+            <a href="index.html" class="hud-marca">
+                <i class="fa-solid fa-shield-halved"></i>
+                MÉTODO <span>MISSÃO</span>
+            </a>
+
+            <div class="hud-acoes">
+                <button type="button" id="btn-tema-folha" class="btn-hud btn-folha-branca" title="Alternar entre o Modo Noturno (Folha Azul) e o Modo Claro (Folha Branca)">
+                    <i class="fa-solid fa-sun"></i>
+                    <span>Modo Claro (Folha Branca)</span>
+                </button>
+                <a href="index.html" class="btn-hud">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Voltar ao Início</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- BARRA FIXA DE CONTROLE (CONTADOR + CRONÔMETRO) -->
+        <div class="barra-status" role="region" aria-label="Status do Simulado">
+            <div class="status-esquerda">
+                <div class="pilula-info">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Respondidas: <strong id="contador-respondidas">0 / 20</strong></span>
+                </div>
+                <div class="barra-progresso-wrap" aria-hidden="true">
+                    <div class="barra-progresso-fill" id="barra-progresso"></div>
+                </div>
+                <div class="pilula-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Tempo: <strong id="cronometro">00:00</strong></span>
+                </div>
+            </div>
+
+            <button type="button" id="btn-ir-finalizar" class="btn-atalho-finalizar">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <span>Finalizar Bloco</span>
+            </button>
+        </div>
+
+        <!-- BOLETIM DE DESEMPENHO (LIBERADO SOMENTE APÓS CORREÇÃO) -->
+        <section id="painel-resultado" aria-live="polite">
+            <div class="res-cabecalho">
+                <div>
+                    <div class="res-titulo"><i class="fa-solid fa-award" style="margin-right:8px;"></i>Resultado Oficial: PMPR • Bloco 3 (Noções de Informática • Padrão FGV)</div>
+                    <div class="res-sub" id="res-mensagem">Confira seu desempenho e os comentários detalhados no caderno abaixo.</div>
+                </div>
+            </div>
+
+            <div class="res-cards">
+                <div class="res-card">
+                    <div class="res-card-label">Acertos</div>
+                    <div class="res-card-valor" id="res-acertos">0 / 20</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Aproveitamento</div>
+                    <div class="res-card-valor" id="res-percentual">0%</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Em Branco</div>
+                    <div class="res-card-valor" id="res-branco">0</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Tempo Total</div>
+                    <div class="res-card-valor" id="res-tempo">00:00</div>
+                </div>
+            </div>
+
+            <div class="gabarito-mini-titulo">Mapa de Gabarito (clique no número para ir à questão comentada):</div>
+            <div class="gabarito-mini-grid" id="gabarito-mini-grid"></div>
+
+            <div class="res-acoes">
+                <button type="button" id="btn-refazer-topo" class="btn-ouro">
+                    <i class="fa-solid fa-rotate-right"></i>
+                    <span>Refazer Bloco 3 (Noções de Informática)</span>
+                </button>
+                <a href="simulado-pmpr-bloco2-matematica.html" class="btn-secundario">
+                    <i class="fa-solid fa-backward-step"></i>
+                    <span>Revisar Bloco 2 (Raciocínio Matemático)</span>
+                </a>
+                <a href="index.html" class="btn-hud">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Voltar aos Simulados</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- CADERNO DE PROVA DIVIDIDO EM FOLHAS A4 COM QUEBRA DE PÁGINA REAL -->
+        <main class="caderno-paginas" id="folha-prova">
+
+            <!-- ==================== PÁGINA 1 ==================== -->
+            <section class="folha-a4" aria-label="Página 1">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="cabecalho-prova">
+                    <div class="cabecalho-prova-linha1">
+                        <span>MINI SIMULADO PRÉ-EDITAL • QUESTÕES 100% INÉDITAS (PADRÃO FGV)</span>
+                        <span>POLÍCIA MILITAR DO PARANÁ (PMPR)</span>
+                    </div>
+                    <h1>Conhecimentos Gerais • Bloco 3: Noções de Informática (Questões 01 a 20)</h1>
+                    <p class="cabecalho-prova-meta">
+                        <strong>Aviso importante:</strong> todas as 20 questões deste simulado são <strong>100% inéditas e autorais</strong>, elaboradas exclusivamente no <strong>padrão cobrado pela banca FGV</strong> (não se trata de questões antigas de provas anteriores da FGV). Modo Prova Real sem pesos (5 alternativas: A a E); o gabarito oficial e os comentários técnicos completos aparecem somente ao clicar em <strong>Finalizar e Corrigir</strong>.
+                    </p>
+                </div>
+                <div class="faixa-disciplina">
+                    <span>CONHECIMENTOS GERAIS • NOÇÕES DE INFORMÁTICA (WINDOWS, UBUNTU, INTERNET, E-MAIL, REDE INTERNA, WRITER E CALC)</span>
+                    <span class="faixa-disciplina-sub">Questões 01 a 12</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g1-esq"></div>
+                    <div class="coluna-prova" id="g1-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">1</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 2 ==================== -->
+            <section class="folha-a4" aria-label="Página 2">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g2-esq"></div>
+                    <div class="coluna-prova" id="g2-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">2</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 3 ==================== -->
+            <section class="folha-a4" aria-label="Página 3">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g3-esq"></div>
+                    <div class="coluna-prova" id="g3-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">3</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 4 ==================== -->
+            <section class="folha-a4" aria-label="Página 4">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="faixa-disciplina">
+                    <span>CONHECIMENTOS GERAIS • NOÇÕES DE INFORMÁTICA (CALC, PERIFÉRICOS, ANDROID E SEGURANÇA DA INFORMAÇÃO)</span>
+                    <span class="faixa-disciplina-sub">Questões 13 a 20</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g4-esq"></div>
+                    <div class="coluna-prova" id="g4-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">4</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 5 ==================== -->
+            <section class="folha-a4" aria-label="Página 5">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g5-esq"></div>
+                    <div class="coluna-prova" id="g5-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">5</span>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- ÁREA DE FINALIZAÇÃO -->
+        <div class="rodape-finalizacao" id="area-finalizar">
+            <div class="aviso-incompleto" id="aviso-incompleto">
+                <div id="aviso-incompleto-texto"></div>
+                <div class="aviso-incompleto-acoes">
+                    <button type="button" id="btn-confirmar-corrigir" class="btn-ouro">Corrigir mesmo assim</button>
+                    <button type="button" id="btn-voltar-revisar" class="btn-secundario">Voltar e revisar</button>
+                </div>
+            </div>
+
+            <button type="button" id="btn-finalizar-prova" class="btn-finalizar-prova">
+                <i class="fa-solid fa-check-double"></i>
+                <span>Finalizar e Corrigir Bloco 3</span>
+            </button>
+        </div>
+
+        <footer class="rodape-institucional">
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.<br>
+            Mini Simulado Pré-Edital com questões 100% inéditas elaboradas no padrão cobrado pela banca FGV, conforme o conteúdo programático oficial da Polícia Militar do Paraná (PMPR).
+        </footer>
+
+    </div>
+
+    <script>
+        (function () {
+            // ======================================================================
+            // ALTERNADOR: AZUL DO MÉTODO MISSÃO (PADRÃO) <-> FOLHA BRANCA DE PROVA
+            // ======================================================================
+            const elCaderno = document.getElementById("folha-prova");
+            const btnTema = document.getElementById("btn-tema-folha");
+            const CHAVE_TEMA = "mm_tema_folha_simulado";
+
+            function aplicarTema(modoPapel) {
+                if (!elCaderno || !btnTema) return;
+                if (modoPapel) {
+                    elCaderno.classList.add("modo-papel");
+                    btnTema.classList.add("ativo");
+                    btnTema.innerHTML = '<i class="fa-solid fa-moon"></i><span>Modo Noturno (Folha Azul)</span>';
+                } else {
+                    elCaderno.classList.remove("modo-papel");
+                    btnTema.classList.remove("ativo");
+                    btnTema.innerHTML = '<i class="fa-solid fa-sun"></i><span>Modo Claro (Folha Branca)</span>';
+                }
+            }
+            try {
+                if (localStorage.getItem(CHAVE_TEMA) === "papel") {
+                    aplicarTema(true);
+                }
+            } catch (e) {}
+
+            if (btnTema) {
+                btnTema.addEventListener("click", function () {
+                    const ativarPapel = !elCaderno.classList.contains("modo-papel");
+                    aplicarTema(ativarPapel);
+                    try {
+                        localStorage.setItem(CHAVE_TEMA, ativarPapel ? "papel" : "missao");
+                    } catch (e) {}
+                });
+            }
+
+            // ======================================================================
+            // BANCO DE QUESTÕES INÉDITAS: PMPR • CONHECIMENTOS GERAIS • BLOCO 3 (NOÇÕES DE INFORMÁTICA)
+            // ======================================================================
+            const QUESTOES = [
+                {
+                                "numero": 1,
+                                "materia": "Windows 10/11 • Operação com Arquivos",
+                                "destino": "g1-esq",
+                                "enunciado": "Durante a organização dos arquivos digitais de uma seção administrativa no Explorador de Arquivos do Windows 11, um policial militar tentou renomear e mover documentos entre pastas. Considerando as regras nativas do sistema de arquivos NTFS no Windows 10 e no Windows 11, avalie as afirmativas a seguir.",
+                                "itens": [
+                                                "I. Em uma mesma pasta do Windows, não é possível manter simultaneamente dois arquivos nomeados <strong>Escala.odt</strong> e <strong>escala.odt</strong>, pois o sistema não diferencia letras maiúsculas de minúsculas na identificação de arquivos.",
+                                                "II. O nome de um arquivo no Windows não pode conter caracteres reservados pelo sistema, tais como barra invertida (\\), barra (/), dois-pontos (:), asterisco (*) ou ponto de interrogação (?).",
+                                                "III. Ao arrastar um arquivo com o botão esquerdo do mouse de uma pasta no disco local (C:) para um pendrive conectado em outra unidade (E:), sem pressionar nenhuma tecla auxiliar, a ação padrão do Windows é <strong>mover</strong> o arquivo, apagando-o da origem."
+                                ],
+                                "enunciadoPos": "Está correto o que se afirma em",
+                                "alternativas": [
+                                                "I, apenas.",
+                                                "II, apenas.",
+                                                "I e II, apenas.",
+                                                "II e III, apenas.",
+                                                "I, II e III."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C) I e II, apenas.</strong></p>\n            <p><strong>Item I (correto):</strong> diferentemente do Linux, o Windows (por padrão no Explorador de Arquivos) é <em>case-insensitive</em>, tratando <code>Escala.odt</code> e <code>escala.odt</code> como o mesmo nome dentro do mesmo diretório.</p>\n            <p><strong>Item II (correto):</strong> os nove caracteres proibidos em nomes de arquivos e pastas no Windows são <code>\\ / : * ? \" &lt; &gt; |</code>.</p>\n            <p><strong>Item III (incorreto):</strong> pegadinha clássica da FGV! Arrastar um arquivo dentro da <strong>mesma unidade</strong> (ex.: C: para C:) realiza <strong>Mover</strong>; já arrastar entre <strong>unidades distintas</strong> (ex.: C: para pendrive E:) realiza por padrão a ação de <strong>Copiar</strong>, mantendo o original na origem.</p>\n        "
+                },
+                {
+                                "numero": 2,
+                                "materia": "Windows 10/11 • Atalhos e Rotina",
+                                "destino": "g1-esq",
+                                "enunciado": "Ao encerrar temporariamente o expediente em uma estação de trabalho compartilhada com Windows 10, o policial militar precisou bloquear imediatamente a sessão do usuário para impedir o acesso de terceiros e, antes disso, excluir permanentemente um arquivo temporário confidencial sem enviá-lo para a Lixeira. Os atalhos de teclado nativos do Windows que executam, respectivamente, o <strong>bloqueio imediato da tela</strong> e a <strong>exclusão permanente do arquivo selecionado</strong> são",
+                                "alternativas": [
+                                                "Tecla Windows + L e Shift + Delete.",
+                                                "Tecla Windows + D e Ctrl + Delete.",
+                                                "Ctrl + Alt + L e Alt + Delete.",
+                                                "Tecla Windows + E e Shift + Delete.",
+                                                "Tecla Windows + B e Ctrl + Shift + Delete."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A) Tecla Windows + L e Shift + Delete.</strong></p>\n            <p>• <strong>Tecla Windows + L</strong> (<em>Lock</em>): bloqueia instantaneamente a tela/sessão do usuário no Windows 10 e 11, exigindo senha ou PIN para retorno.<br>\n            • <strong>Shift + Delete</strong>: exclui o arquivo ou pasta selecionada diretamente, <strong>sem enviá-lo para a Lixeira</strong> (exibindo caixa de confirmação de exclusão permanente).</p>\n            <p><strong>Revisão dos distratores:</strong> <code>Win + D</code> exibe/oculta a Área de Trabalho; <code>Win + E</code> abre o Explorador de Arquivos; <code>Ctrl + Shift + Delete</code> é usado em navegadores para limpar dados de navegação.</p>\n        "
+                },
+                {
+                                "numero": 3,
+                                "materia": "Linux Ubuntu 20+ • Sistema de Arquivos",
+                                "destino": "g1-dir",
+                                "enunciado": "Uma companhia da PMPR utiliza computadores equipados com o sistema operacional Linux Ubuntu (versão 22.04 LTS). Ao manipular pastas e documentos no gerenciador de arquivos padrão (Arquivos/Nautilus) e no sistema de diretórios do Ubuntu, um usuário novato formulou cinco afirmações. Assinale a única afirmativa <strong>correta</strong>.",
+                                "alternativas": [
+                                                "No Ubuntu, assim como no Windows, a tentativa de criar os arquivos <strong>Relatorio.pdf</strong> e <strong>relatorio.pdf</strong> na mesma pasta gera erro de duplicidade.",
+                                                "Os diretórios do Ubuntu são organizados a partir de letras de unidade, sendo <strong>C:\\</strong> o diretório raiz obrigatório do sistema.",
+                                                "Um arquivo oculto no Ubuntu é identificado por possuir obrigatoriamente a extensão <strong>.hid</strong> ao final do nome.",
+                                                "No Ubuntu, o sistema de arquivos diferencia letras maiúsculas de minúsculas, o diretório raiz é representado por <strong>/</strong> e arquivos cujo nome inicia com um ponto (como <strong>.config</strong>) são tratados como ocultos.",
+                                                "A pasta pessoal de um usuário comum chamado <strong>soldado</strong> fica armazenada por padrão em <strong>/root/soldado</strong>."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>No Linux Ubuntu (sistema de arquivos padrão ext4), três regras fundamentais caem com frequência na FGV: (1) nomes são <strong>case-sensitive</strong> (diferenciam maiúsculas de minúsculas); (2) a estrutura é hierárquica única a partir do diretório raiz <strong><code>/</code></strong> (sem letras C:, D:); e (3) arquivos ou diretórios iniciados por ponto (ex.: <code>.bashrc</code>, <code>.config</code>) são <strong>ocultos</strong> (exibidos com <code>Ctrl + H</code> na interface gráfica ou <code>ls -a</code> no terminal).</p>\n            <p><strong>Erros nas demais:</strong> (A) ignora o <em>case-sensitive</em> do Linux; (B) mistura estrutura do Windows com Linux; (C) inventa a extensão <code>.hid</code>; (E) <code>/root</code> é exclusivo do superusuário administrador; usuários comuns ficam em <strong><code>/home/soldado</code></strong>.</p>\n        "
+                },
+                {
+                                "numero": 4,
+                                "materia": "Linux Ubuntu 20+ • Operações no Terminal",
+                                "destino": "g1-dir",
+                                "enunciado": "No terminal do Linux Ubuntu (versão 20 ou superior), um técnico de suporte precisou realizar três operações básicas em sequência: (1) verificar o caminho completo do diretório atual; (2) copiar uma pasta inteira chamada <strong>boletins</strong>, com todos os seus subdiretórios internos, para a pasta <strong>backup</strong>; e (3) renomear o arquivo <strong>minuta.odt</strong> para <strong>oficio_final.odt</strong> dentro do mesmo diretório.",
+                                "enunciadoPos": "Os comandos do Ubuntu correspondentes, respectivamente, às operações (1), (2) e (3) são",
+                                "alternativas": [
+                                                "cd; cp boletins backup; ren minuta.odt oficio_final.odt",
+                                                "pwd; cp -r boletins backup; mv minuta.odt oficio_final.odt",
+                                                "ls; mv -r boletins backup; cp minuta.odt oficio_final.odt",
+                                                "pwd; mkdir -r boletins backup; rm minuta.odt oficio_final.odt",
+                                                "dir; copy boletins backup; mv minuta.odt oficio_final.odt"
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B) pwd; cp -r boletins backup; mv minuta.odt oficio_final.odt.</strong></p>\n            <p>• <strong><code>pwd</code></strong> (<em>Print Working Directory</em>): exibe o caminho absoluto do diretório atual.<br>\n            • <strong><code>cp -r</code></strong> (<em>copy recursive</em>): o parâmetro <code>-r</code> (ou <code>-R</code>) é obrigatório no <code>cp</code> para copiar diretórios e todo o seu conteúdo interno.<br>\n            • <strong><code>mv</code></strong> (<em>move</em>): no Linux, não existe comando <code>ren</code> nativo como no Prompt do Windows; o comando <code>mv</code> serve tanto para mover arquivos entre pastas quanto para <strong>renomeá-los</strong> no mesmo diretório.</p>\n        "
+                },
+                {
+                                "numero": 5,
+                                "materia": "Navegadores • Firefox, Chrome e Edge",
+                                "destino": "g2-esq",
+                                "enunciado": "Um servidor utilizou o modo de navegação privativa/anônima em um computador da rede interna do batalhão para consultar portais públicos de legislação (usando Google Chrome, Microsoft Edge ou Mozilla Firefox). A respeito do funcionamento técnico desse recurso nos três navegadores, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "A navegação privativa criptografa automaticamente todo o tráfego de rede como uma VPN, impedindo que o provedor de internet ou o administrador da rede local identifique os domínios acessados.",
+                                                "Qualquer arquivo PDF baixado pelo usuário durante uma sessão anônima é excluído automaticamente do disco rígido assim que a janela é fechada.",
+                                                "Nos três navegadores citados (Chrome, Edge e Firefox), o atalho de teclado padrão para abrir uma nova janela privativa é exatamente o mesmo: Ctrl + Shift + N.",
+                                                "Os sites visitados durante a navegação privativa ficam tecnicamente impedidos de identificar o endereço IP público de origem da conexão.",
+                                                "Ao encerrar todas as janelas privativas, o navegador descarta o histórico de navegação, os cookies e os dados de formulários daquela sessão, mas arquivos baixados e favoritos salvos permanecem no computador, e a atividade ainda pode ser visível ao administrador da rede e aos sites visitados."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>Clássico recorrente da FGV sobre navegadores: a janela anônima/privativa atua <strong>apenas localmente no navegador</strong> (não retendo histórico, cookies da sessão e preenchimento de formulários ao ser fechada), mas <strong>não</strong> garante anonimato na rede (o administrador da LAN, o provedor/ISP e os sites visitados continuam enxergando o acesso e o IP público), nem apaga downloads ou favoritos criados pelo usuário.</p>\n            <p><strong>Pegadinha da letra (C):</strong> no Google Chrome e no Microsoft Edge (InPrivate), o atalho é <code>Ctrl + Shift + N</code>; já no <strong>Mozilla Firefox</strong>, o atalho de Janela Privativa é <strong><code>Ctrl + Shift + P</code></strong>!</p>\n        "
+                },
+                {
+                                "numero": 6,
+                                "materia": "Internet • HTTPS e Segurança Web",
+                                "destino": "g2-esq",
+                                "enunciado": "Ao orientar colegas sobre o acesso seguro a sistemas governamentais pela Internet, um instrutor projetou o endereço <strong>https://www.policiamilitar.pr.gov.br/portal</strong> e discutiu o significado do protocolo HTTPS exibido na barra de endereços do navegador.",
+                                "enunciadoPos": "Com base nos conceitos técnicos de segurança na Web, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "A presença do prefixo https:// comprova, de maneira absoluta, que a página é legítima e que não pode se tratar de um golpe de phishing.",
+                                                "O protocolo HTTPS emprega criptografia em trânsito (TLS/SSL) para proteger a confidencialidade e a integridade dos dados trocados entre o navegador e o servidor, mas não impede, por si só, que um criminoso registre um domínio falso com certificado válido para aplicar phishing.",
+                                                "O protocolo HTTPS substitui o sistema DNS, permitindo que o navegador encontre o servidor sem traduzir nomes de domínio em endereços IP.",
+                                                "Sites acessados via HTTPS utilizam por padrão a porta lógica 80, enquanto sites sem criptografia (HTTP) utilizam obrigatoriamente a porta 443.",
+                                                "Ao utilizar HTTPS, o computador do usuário fica imune a malwares baixados propositalmente daquela página."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>Tema predileto da FGV: o <strong>HTTPS</strong> garante um canal criptografado (TLS) entre o cliente e o servidor, protegendo os dados contra interceptação ou alteração no caminho. Contudo, criminosos conseguem emitir certificados TLS gratuitos para domínios falsos (ex.: <code>pmpr-cadastro-seguro.com</code>); logo, o cadeado/HTTPS <strong>não substitui a conferência cuidadosa do domínio oficial</strong>.</p>\n            <p><strong>Erros nas demais:</strong> (A) confunde criptografia de transporte com legitimidade institucional; (C) o DNS continua essencial para resolver nomes em IP; (D) inverte as portas padrão (HTTP = <strong>80</strong>; HTTPS = <strong>443</strong>); (E) baixar um arquivo infectado por conexão HTTPS apenas entrega o malware criptografado até o disco.</p>\n        "
+                },
+                {
+                                "numero": 7,
+                                "materia": "Correio Eletrônico • Para, Cc e Cco",
+                                "destino": "g2-dir",
+                                "enunciado": "Um sargento enviou uma circular por correio eletrônico contendo o cronograma de inspeções, preenchendo os campos de destinatários da seguinte forma:",
+                                "itens": [
+                                                "• <strong>Para:</strong> alfa@pmpr.exemplo",
+                                                "• <strong>Cc:</strong> bravo@pmpr.exemplo",
+                                                "• <strong>Cco:</strong> charlie@pmpr.exemplo; delta@pmpr.exemplo"
+                                ],
+                                "enunciadoPos": "Considerando o funcionamento padrão do correio eletrônico, após o recebimento dessa mensagem, é correto afirmar que",
+                                "alternativas": [
+                                                "alfa e bravo conseguem visualizar que charlie e delta receberam cópia oculta, mas não conseguem ver o assunto do e-mail.",
+                                                "charlie consegue visualizar que delta também foi incluído no campo Cco, pois ambos pertencem ao mesmo bloco de cópia oculta.",
+                                                "se bravo clicar na opção \"Responder a todos\", sua resposta será entregue automaticamente a alfa, charlie e delta.",
+                                                "charlie visualiza os endereços de alfa e bravo, mas não visualiza que delta também recebeu a mensagem; além disso, se alfa clicar em \"Responder a todos\", a resposta irá para o remetente e para bravo, sem alcançar charlie nem delta.",
+                                                "o envio simultâneo de endereços em Para, Cc e Cco exige obrigatoriamente que o servidor utilize o protocolo POP3 para despachar a mensagem."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>Regra de ouro de correio eletrônico (altíssima incidência na FGV):</p>\n            <p>• Destinatários em <strong>Cco</strong> (Cópia Oculta) ficam invisíveis para quem está em <em>Para</em>, em <em>Cc</em> e <strong>também uns para os outros</strong> (charlie não vê delta, nem delta vê charlie).<br>\n            • Quem recebe em <strong>Cco</strong> consegue ver normalmente os endereços listados em <em>Para</em> e em <em>Cc</em>.<br>\n            • Ao usar <strong>\"Responder a todos\"</strong>, o cliente de e-mail envia a resposta apenas aos endereços visíveis no cabeçalho (remetente + <em>Para</em> + <em>Cc</em>), <strong>nunca</strong> alcançando os destinatários ocultos de <em>Cco</em>.</p>\n            <p><strong>Erro extra da letra (E):</strong> o protocolo de <strong>envio</strong> de e-mails é o <strong>SMTP</strong> (POP3 e IMAP são protocolos de recebimento/leitura).</p>\n        "
+                },
+                {
+                                "numero": 8,
+                                "materia": "Rede Interna • Arquivos e Impressoras",
+                                "destino": "g2-dir",
+                                "enunciado": "Na secretaria de um batalhão com 10 computadores interligados em rede interna local (LAN), há duas impressoras: a <strong>Impressora 1</strong> está conectada via cabo USB exclusivamente ao Computador 01 e foi compartilhada na rede por meio do Windows; já a <strong>Impressora 2</strong> possui placa de rede própria com endereço IP fixo e está ligada diretamente ao switch da rede.",
+                                "enunciadoPos": "Caso o Computador 01 seja desligado durante o expediente enquanto a rede local e o switch permanecem funcionando normalmente, ocorrerá que",
+                                "alternativas": [
+                                                "os demais computadores da rede perderão a capacidade de imprimir na Impressora 1, mas continuarão imprimindo normalmente na Impressora 2.",
+                                                "ambas as impressoras ficarão indisponíveis para toda a rede, pois qualquer impressão em LAN depende do Computador 01.",
+                                                "a Impressora 1 continuará imprimindo normalmente pela rede, desde que esteja ligada na tomada elétrica.",
+                                                "os documentos enviados à Impressora 2 serão redirecionados automaticamente para a Impressora 1 quando o Computador 01 voltar a ligar.",
+                                                "nenhum usuário poderá editar planilhas armazenadas no servidor de arquivos enquanto o Computador 01 estiver desligado."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>Questão prática de rotina administrativa em rede interna (Item 3 do edital):</p>\n            <p>• A <strong>Impressora 1</strong> (USB compartilhada via estação de trabalho) depende integralmente do Computador 01 ligado e ativo na rede para receber trabalhos pelo spooler e repassá-los via USB. Se o PC 01 desliga, ela fica inacessível na rede.<br>\n            • A <strong>Impressora 2</strong> (impressora de rede autônoma ligada ao switch com IP próprio) independe de qualquer estação específica estar ligada, continuando plenamente operacional para os demais computadores.</p>\n        "
+                },
+                {
+                                "numero": 9,
+                                "materia": "LibreOffice Writer 7.5+ • Recursos e Formatos",
+                                "destino": "g3-esq",
+                                "enunciado": "Ao redigir um relatório operacional extenso no <strong>LibreOffice Writer (versão 7.5 ou superior)</strong>, um policial deseja salvar o arquivo no formato nativo editável do aplicativo, inserir uma quebra de página limpa antes do capítulo de conclusões e gerar um sumário automático no início do documento.",
+                                "enunciadoPos": "Para executar corretamente essas três ações no LibreOffice Writer, o usuário deve",
+                                "alternativas": [
+                                                "salvar com a extensão padrão .ods, inserir quebra de página com Shift + Enter e aplicar negrito manual nos títulos para criar o sumário automático.",
+                                                "salvar com a extensão padrão .ott, inserir quebra de página com Alt + Enter e digitar os números de página manualmente no menu Exibir.",
+                                                "salvar com a extensão padrão .odt, inserir quebra de página com Ctrl + Enter e aplicar Estilos de Parágrafo hierárquicos (como Título 1 e Título 2) para que o recurso de Sumário reconheça e atualize automaticamente os tópicos e páginas.",
+                                                "salvar com a extensão padrão .odp, inserir quebra de página com Ctrl + Shift + Enter e usar exclusivamente caixas de texto para formar o sumário.",
+                                                "salvar obrigatoriamente em .docx, pois o LibreOffice Writer não oferece suporte nativo à geração de sumário nem à exportação direta para PDF."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C).</strong></p>\n            <p>• <strong>Extensão nativa do Writer:</strong> <strong><code>.odt</code></strong> (<em>OpenDocument Text</em>). Atenção às irmãs da suíte: <code>.ott</code> é modelo de texto, <code>.ods</code> é planilha do Calc e <code>.odp</code> é apresentação do Impress.<br>\n            • <strong>Quebra de página manual:</strong> <strong><code>Ctrl + Enter</code></strong> (<code>Shift + Enter</code> faz apenas quebra de linha dentro do mesmo parágrafo).<br>\n            • <strong>Sumário automático:</strong> depende da aplicação de <strong>Estilos de Título</strong> (Título 1, Título 2 etc.), e não de simples negrito manual; depois basta acessar <em>Inserir &gt; Sumário e índice &gt; Sumário, índice ou bibliografia</em>.</p>\n        "
+                },
+                {
+                                "numero": 10,
+                                "materia": "LibreOffice Writer 7.5+ • Atalhos de Teclado",
+                                "destino": "g3-esq",
+                                "enunciado": "Um candidato acostumado ao Microsoft Word passou a trabalhar em uma estação com <strong>LibreOffice Writer (versão 7.5.3.2 em português)</strong> e notou diferenças importantes nos atalhos de teclado padrão. Assinale a opção que apresenta corretamente a função executada por cada atalho no LibreOffice Writer em português.",
+                                "alternativas": [
+                                                "Ctrl + N aplica negrito ao texto selecionado; Ctrl + B salva o documento atual.",
+                                                "Ctrl + S aplica sublinhado ao texto selecionado; Ctrl + K aplica itálico.",
+                                                "Ctrl + P abre a janela de Colar Especial; Ctrl + H ativa a visualização de impressão.",
+                                                "Ctrl + U abre a caixa de verificação ortográfica; Ctrl + M maximiza a janela do editor.",
+                                                "Ctrl + B aplica negrito; Ctrl + N abre um novo documento em branco; Ctrl + S salva o documento atual; e Ctrl + M limpa a formatação direta do trecho selecionado."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>Armadilha nº 1 em provas que cobram <strong>LibreOffice Writer</strong> no Brasil: mesmo com a interface traduzida para o português, os atalhos principais seguem o padrão internacional (em inglês):</p>\n            <p>• <strong><code>Ctrl + B</code></strong> (<em>Bold</em>): Negrito.<br>\n            • <strong><code>Ctrl + I</code></strong> (<em>Italic</em>): Itálico.<br>\n            • <strong><code>Ctrl + U</code></strong> (<em>Underline</em>): Sublinhado.<br>\n            • <strong><code>Ctrl + N</code></strong> (<em>New</em>): Novo documento.<br>\n            • <strong><code>Ctrl + S</code></strong> (<em>Save</em>): Salvar.<br>\n            • <strong><code>Ctrl + M</code></strong>: Limpar formatação direta.<br>\n            • <strong><code>F7</code></strong>: Verificação ortográfica; <strong><code>Ctrl + H</code></strong>: Localizar e substituir.</p>\n        "
+                },
+                {
+                                "numero": 11,
+                                "materia": "LibreOffice Calc 7.5+ • Referências e Fórmulas",
+                                "destino": "g3-dir",
+                                "enunciado": "Considere a planilha abaixo elaborada no <strong>LibreOffice Calc (versão 7.5+)</strong> para calcular o valor de uma gratificação operacional, composta por uma parcela fixa (célula B1) somada ao produto das horas trabalhadas pelo valor da hora (célula B2):",
+                                "itens": [
+                                                "<table style='width:100%;border-collapse:collapse;font-size:12px;margin:4px 0;color:var(--folha-texto);'><thead><tr style='border-bottom:1.5px solid var(--folha-destaque);text-align:center;'><th style='padding:4px;width:28px;'></th><th style='padding:4px;'>A</th><th style='padding:4px;'>B</th><th style='padding:4px;'>C</th></tr></thead><tbody><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>1</td><td style='padding:4px;'>Parcela Fixa (R$)</td><td style='text-align:center;'>50</td><td style='text-align:center;'></td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>2</td><td style='padding:4px;'>Valor Hora (R$)</td><td style='text-align:center;'>30</td><td style='text-align:center;'></td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>3</td><td style='padding:4px;font-weight:700;'>Agente</td><td style='text-align:center;font-weight:700;'>Horas</td><td style='text-align:center;font-weight:700;'>Total (R$)</td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>4</td><td style='padding:4px;'>Soldado A</td><td style='text-align:center;'>4</td><td style='text-align:center;font-family:monospace;'>=$B$1+B4*$B$2</td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>5</td><td style='padding:4px;'>Soldado B</td><td style='text-align:center;'>6</td><td style='text-align:center;'></td></tr><tr><td style='text-align:center;font-weight:800;'>6</td><td style='padding:4px;'>Soldado C</td><td style='text-align:center;'>8</td><td style='text-align:center;'></td></tr></tbody></table>"
+                                ],
+                                "enunciadoPos": "Após digitar a fórmula <strong>=$B$1+B4*$B$2</strong> na célula C4 e arrastar a alça de preenchimento para as células C5 e C6, os valores exibidos em <strong>C5</strong> e em <strong>C6</strong> serão, respectivamente,",
+                                "alternativas": [
+                                                "230 e 290.",
+                                                "170 e 170.",
+                                                "336 e 448.",
+                                                "180 e 240.",
+                                                "210 e 270."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A) 230 e 290.</strong></p>\n            <p>O cifrão (<strong><code>$</code></strong>) fixa linha e coluna (<strong>referência absoluta</strong>). Assim, ao arrastar a fórmula de C4 para baixo, <code>$B$1</code> e <code>$B$2</code> permanecem congeladas, enquanto apenas a referência relativa <code>B4</code> avança para <code>B5</code> e <code>B6</code>:</p>\n            <p>• <strong>Em C4:</strong> <code>=$B$1+B4*$B$2</code> = 50 + (4 × 30) = 50 + 120 = <strong>170</strong>.<br>\n            • <strong>Em C5:</strong> <code>=$B$1+B5*$B$2</code> = 50 + (6 × 30) = 50 + 180 = <strong>230</strong>.<br>\n            • <strong>Em C6:</strong> <code>=$B$1+B6*$B$2</code> = 50 + (8 × 30) = 50 + 240 = <strong>290</strong>.</p>\n            <p><strong>Pegadinha da precedência:</strong> a multiplicação (<code>*</code>) é sempre calculada antes da soma (<code>+</code>). Quem soma 50 + 6 antes de multiplicar por 30 cai em erro grave (56 × 30 = 1.680).</p>\n        "
+                },
+                {
+                                "numero": 12,
+                                "materia": "LibreOffice Calc 7.5+ • Funções Condicionais",
+                                "destino": "g3-dir",
+                                "enunciado": "Em uma planilha do <strong>LibreOffice Calc (versão 7.5 em português)</strong>, o efetivo de um batalhão registrou o número de ocorrências atendidas por cinco viaturas conforme a tabela a seguir:",
+                                "itens": [
+                                                "<table style='width:100%;border-collapse:collapse;font-size:12px;margin:4px 0;color:var(--folha-texto);'><thead><tr style='border-bottom:1.5px solid var(--folha-destaque);text-align:center;'><th style='padding:4px;width:28px;'></th><th style='padding:4px;'>A</th><th style='padding:4px;'>B</th><th style='padding:4px;'>C</th></tr></thead><tbody><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>1</td><td style='padding:4px;font-weight:700;'>Viatura</td><td style='text-align:center;font-weight:700;'>Setor</td><td style='text-align:center;font-weight:700;'>Ocorrências</td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>2</td><td style='padding:4px;'>VTR-01</td><td style='text-align:center;'>Norte</td><td style='text-align:center;'>12</td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>3</td><td style='padding:4px;'>VTR-02</td><td style='text-align:center;'>Sul</td><td style='text-align:center;'>8</td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>4</td><td style='padding:4px;'>VTR-03</td><td style='text-align:center;'>Norte</td><td style='text-align:center;'>15</td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='text-align:center;font-weight:800;'>5</td><td style='padding:4px;'>VTR-04</td><td style='text-align:center;'>Centro</td><td style='text-align:center;'>10</td></tr><tr><td style='text-align:center;font-weight:800;'>6</td><td style='padding:4px;'>VTR-05</td><td style='text-align:center;'>Norte</td><td style='text-align:center;'>9</td></tr></tbody></table>"
+                                ],
+                                "enunciadoPos": "Se o usuário inserir na célula C8 a fórmula <strong>=SE(CONT.SE(B2:B6;\"Norte\")>=3;SOMASE(B2:B6;\"Norte\";C2:C6);SOMA(C2:C6))</strong>, o resultado exibido será",
+                                "alternativas": [
+                                                "3.",
+                                                "27.",
+                                                "36.",
+                                                "45.",
+                                                "54."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C) 36.</strong></p>\n            <p>Resolvendo a função <code>SE(teste_lógico; valor_se_verdadeiro; valor_se_falso)</code> etapa por etapa:</p>\n            <p>1. <strong>Teste lógico:</strong> <code>CONT.SE(B2:B6;\"Norte\")</code> conta quantas células de B2 até B6 contêm o texto <code>\"Norte\"</code> (B2, B4 e B6) = <strong>3</strong>. Como <code>3 >= 3</code> é <strong>VERDADEIRO</strong>, o Calc executa o segundo argumento.<br>\n            2. <strong>Valor se verdadeiro:</strong> <code>SOMASE(B2:B6;\"Norte\";C2:C6)</code> soma os valores da coluna C correspondentes às linhas cujo setor é <code>\"Norte\"</code>: 12 + 15 + 9 = <strong>36</strong>.</p>\n            <p><strong>Distrator (E):</strong> 54 é a <code>SOMA(C2:C6)</code> total, que só seria retornada caso o teste fosse falso (ex.: se fosse <code>&gt;3</code> em vez de <code>&gt;=3</code>).</p>\n        "
+                },
+                {
+                                "numero": 13,
+                                "materia": "LibreOffice Calc 7.5+ • Intervalos e Contagem",
+                                "destino": "g4-esq",
+                                "enunciado": "No <strong>LibreOffice Calc (versão 7.5+)</strong>, as células de A1 até A5 foram preenchidas exatamente assim: <strong>A1 = 10</strong>, <strong>A2 = 20</strong>, <strong>A3 = \"N/A\"</strong> (texto), <strong>A4 = 0</strong> e <strong>A5</strong> foi deixada completamente vazia.",
+                                "enunciadoPos": "Considerando o comportamento padrão das funções do Calc, os resultados retornados pelas fórmulas <strong>=MÉDIA(A1:A5)</strong>, <strong>=CONT.NÚM(A1:A5)</strong> e <strong>=CONT.VALORES(A1:A5)</strong> serão, respectivamente,",
+                                "alternativas": [
+                                                "6; 2 e 3.",
+                                                "7,5; 3 e 4.",
+                                                "15; 2 e 4.",
+                                                "10; 2 e 5.",
+                                                "10; 3 e 4."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E) 10; 3 e 4.</strong></p>\n            <p>Pegadinha clássica de planilhas da FGV sobre como cada função trata <strong>zero</strong>, <strong>texto</strong> e <strong>célula vazia</strong>:</p>\n            <p>• <strong><code>=MÉDIA(A1:A5)</code>:</strong> ignora textos (<code>\"N/A\"</code>) e células vazias (A5), <strong>mas contabiliza o número 0</strong> (A4). Logo: (10 + 20 + 0) / 3 = 30 / 3 = <strong>10</strong>.<br>\n            • <strong><code>=CONT.NÚM(A1:A5)</code>:</strong> conta apenas células com valores numéricos (10, 20 e 0) = <strong>3</strong>.<br>\n            • <strong><code>=CONT.VALORES(A1:A5)</code>:</strong> conta todas as células <strong>não vazias</strong>, incluindo números e textos (10, 20, \"N/A\" e 0) = <strong>4</strong>.</p>\n        "
+                },
+                {
+                                "numero": 14,
+                                "materia": "Computadores e Periféricos • Hardware",
+                                "destino": "g4-esq",
+                                "enunciado": "Na montagem de uma nova estação de atendimento ao público em um posto policial, foram listados os seguintes equipamentos e componentes: um scanner de mesa, uma webcam, uma impressora a laser simples (não multifuncional), um módulo de memória RAM e uma unidade SSD.",
+                                "enunciadoPos": "Considerando a classificação funcional dos periféricos e memórias de um computador, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "O scanner e a webcam são periféricos de saída, enquanto a impressora a laser simples é um periférico de entrada.",
+                                                "O scanner e a webcam são periféricos de entrada, a impressora a laser simples é um periférico de saída, a memória RAM é volátil e o SSD oferece armazenamento não volátil.",
+                                                "A memória RAM armazena permanentemente o sistema operacional e os boletins salvos mesmo após o desligamento total da energia elétrica.",
+                                                "A resolução de digitalização de um scanner é medida em gigahertz (GHz), unidade que indica a quantidade de folhas puxadas por segundo.",
+                                                "Uma impressora multifuncional com scanner integrado é classificada exclusivamente como periférico de saída de dados."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>• <strong>Periféricos de entrada:</strong> enviam dados do meio externo para o computador (<strong>scanner</strong> captura imagens/documentos; <strong>webcam</strong> captura vídeo).<br>\n            • <strong>Periférico de saída:</strong> apresenta dados processados ao usuário (<strong>impressora simples</strong>). Se for <em>multifuncional</em> (imprime e digitaliza), passa a ser híbrida (entrada e saída).<br>\n            • <strong>Memória RAM vs. SSD:</strong> a RAM é <strong>volátil</strong> (perde o conteúdo ao desligar a energia) e guarda programas/dados em execução; o SSD é <strong>não volátil</strong> (armazenamento permanente).</p>\n            <p><strong>Detalhe técnico (D):</strong> a resolução óptica de scanners e impressoras é medida em <strong>DPI</strong> (<em>dots per inch</em> / pontos por polegada), e não em GHz.</p>\n        "
+                },
+                {
+                                "numero": 15,
+                                "materia": "Periféricos • Digitalização (OCR) e Impressão",
+                                "destino": "g4-dir",
+                                "enunciado": "Um setor administrativo da PMPR precisa digitalizar centenas de termos antigos impressos em papel para armazená-los em formato PDF de modo que os agentes consigam posteriormente <strong>pesquisar palavras-chave</strong> e <strong>copiar trechos de texto</strong> diretamente de dentro dos arquivos digitalizados.",
+                                "enunciadoPos": "O recurso de software associado ao scanner de digitalização indispensável para converter a imagem das páginas escaneadas em texto selecionável e pesquisável é conhecido como",
+                                "alternativas": [
+                                                "Spooler de impressão.",
+                                                "Duplex automático.",
+                                                "Plug and Play (PnP).",
+                                                "OCR (Reconhecimento Óptico de Caracteres).",
+                                                "Driver POST."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D) OCR (Reconhecimento Óptico de Caracteres).</strong></p>\n            <p>Por padrão, um scanner captura a página física apenas como uma <strong>imagem</strong> (mapa de pixels), impedindo a busca por palavras. O <strong>OCR</strong> (<em>Optical Character Recognition</em>) analisa os contornos das letras na imagem digitalizada e gera uma camada de texto real, tornando o PDF pesquisável e copiável.</p>\n            <p><strong>Distinção dos demais termos reais:</strong> <strong>Spooler</strong> (A) gerencia a fila de impressão; <strong>Duplex</strong> (B) imprime automaticamente frente e verso; <strong>Plug and Play</strong> (C) reconhece e configura dispositivos conectados automaticamente; <strong>POST</strong> (E) é o autoteste inicial executado pelo firmware (BIOS/UEFI) ao ligar o computador.</p>\n        "
+                },
+                {
+                                "numero": 16,
+                                "materia": "Smartphones • Sistema Android",
+                                "destino": "g4-dir",
+                                "enunciado": "Um policial militar utiliza um smartphone com sistema operacional <strong>Android</strong> para acessar aplicativos institucionais de consulta e comunicação. Ao notar que um aplicativo passou a apresentar lentidão e travamentos, ele avaliou as opções disponíveis na tela de <em>Informações do app</em> e nas configurações de segurança do Android.",
+                                "enunciadoPos": "A respeito do funcionamento de aplicativos no sistema Android, assinale a afirmativa correta.",
+                                "alternativas": [
+                                                "A opção \"Limpar cache\" remove arquivos temporários para liberar espaço e corrigir falhas leves sem apagar o login nem as configurações do usuário, ao passo que \"Limpar armazenamento\" (ou \"Limpar dados\") redefine o aplicativo ao estado inicial, exigindo novo login.",
+                                                "Arquivos com extensão .apk são exclusivos de aparelhos iPhone (iOS) e não podem ser instalados em smartphones Android.",
+                                                "No Android, conceder a um aplicativo a permissão de localização \"Durante o uso do app\" permite que ele continue coletando continuamente a posição GPS em segundo plano mesmo quando fechado.",
+                                                "Desinstalar um aplicativo baixado pela Google Play Store apaga automaticamente todas as fotos pessoais armazenadas na galeria do aparelho.",
+                                                "Habilitar a instalação de aplicativos de \"fontes desconhecidas\" amplia a proteção do aparelho porque dispensa a verificação do Google Play Protect."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>Distinção clássica de rotina de usuário no Android (Item 7 do edital): <strong>Limpar cache</strong> apaga apenas dados temporários (miniaturas, arquivos de apoio) mantendo contas logadas e preferências; já <strong>Limpar armazenamento / Limpar dados</strong> zera completamente o app, apagando bancos locais, configurações e sessões de login.</p>\n            <p><strong>Erros nas demais:</strong> (B) <code>.apk</code> (<em>Android Package</em>) é o pacote de instalação do <strong>Android</strong> (no iOS usa-se <code>.ipa</code>); (C) a permissão <em>\"Durante o uso do app\"</em> restringe o acesso ao momento em que o app está ativo em primeiro plano (para segundo plano existe a opção específica \"Permitir o tempo todo\"); (D) desinstalar um app não apaga a galeria geral do usuário; (E) instalar APKs de fontes desconhecidas <strong>aumenta drasticamente o risco</strong> de instalar malwares fora da verificação da loja oficial.</p>\n        "
+                },
+                {
+                                "numero": 17,
+                                "materia": "Segurança da Informação • Malwares",
+                                "destino": "g5-esq",
+                                "enunciado": "Durante uma auditoria de incidentes cibernéticos em três computadores distintos de uma repartição pública, a equipe de TI identificou três tipos diferentes de códigos maliciosos (malwares):",
+                                "itens": [
+                                                "• <strong>Computador 1:</strong> o usuário instalou um programa gratuito que prometia acelerar planilhas; o aplicativo até abria normalmente, mas, em segundo plano e sem conhecimento do usuário, abriu uma porta de acesso remoto para invasores.",
+                                                "• <strong>Computador 2:</strong> todos os documentos e planilhas salvos no disco rígido tiveram suas extensões alteradas e foram criptografados, surgindo na tela uma nota exigindo pagamento em criptomoedas para fornecer a chave de recuperação.",
+                                                "• <strong>Computador 3:</strong> um código malicioso se acoplou a arquivos executáveis legítimos do sistema, dependendo da execução desses arquivos hospedeiros pelo usuário para se propagar para outros arquivos."
+                                ],
+                                "enunciadoPos": "Os malwares identificados nos Computadores 1, 2 e 3 correspondem, respectivamente, a",
+                                "alternativas": [
+                                                "ransomware, vírus e trojan.",
+                                                "vírus, trojan e ransomware.",
+                                                "phishing, worm e trojan.",
+                                                "trojan, adware e ransomware.",
+                                                "trojan (cavalo de troia), ransomware e vírus."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E) trojan (cavalo de troia), ransomware e vírus.</strong></p>\n            <p>• <strong>Trojan (Cavalo de Troia):</strong> disfarça-se de software legítimo ou útil (como um suposto otimizador), mas executa ações maliciosas ocultas (como abrir acesso remoto/<em>backdoor</em> ou roubar credenciais).<br>\n            • <strong>Ransomware:</strong> sequestra os dados ou o sistema (geralmente por criptografia forte) e exige pagamento de <strong>resgate</strong> (<em>ransom</em>) para liberar o acesso.<br>\n            • <strong>Vírus:</strong> precisa de um <strong>arquivo hospedeiro</strong> e da execução pelo usuário para se ativar e se replicar (diferente do <em>worm</em>, que se propaga automaticamente pela rede explorando vulnerabilidades, sem hospedeiro).</p>\n        "
+                },
+                {
+                                "numero": 18,
+                                "materia": "Segurança da Informação • Adware e Bloatware",
+                                "destino": "g5-esq",
+                                "enunciado": "Ao adquirir novos computadores e smartphones para uso administrativo, um gestor de TI solicitou a remoção de aplicativos pré-instalados de fábrica que nunca seriam utilizados pela corporação, pois consumiam memória RAM, bateria e espaço de armazenamento desnecessariamente. Na mesma semana, em outro computador, um navegador passou a abrir janelas pop-up constantes com propagandas indesejadas após a instalação de uma extensão gratuita não oficial.",
+                                "enunciadoPos": "Os dois fenômenos descritos no cenário acima correspondem, respectivamente, aos conceitos de",
+                                "alternativas": [
+                                                "ransomware e phishing.",
+                                                "adware e trojan.",
+                                                "bloatware e adware.",
+                                                "spyware e rootkit.",
+                                                "bloatware e ransomware."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C) bloatware e adware.</strong></p>\n            <p>Questão direcionada a dois termos expressamente incluídos no Item 8 do edital da PMPR:</p>\n            <p>• <strong>Bloatware:</strong> programas pré-instalados pelo fabricante/operadora (ou softwares excessivamente inchados com recursos supérfluos) que ocupam espaço em disco, consomem memória RAM e bateria e degradam o desempenho sem utilidade real para o usuário.<br>\n            • <strong>Adware</strong> (<em>Advertising-supported software</em>): software projetado especificamente para exibir anúncios e propagandas indesejadas (pop-ups, banners, redirecionamentos), muitas vezes embutido em aplicativos gratuitos ou extensões duvidosas, podendo também rastrear hábitos de navegação.</p>\n        "
+                },
+                {
+                                "numero": 19,
+                                "materia": "Segurança da Informação • Engenharia Social e Phishing",
+                                "destino": "g5-dir",
+                                "enunciado": "Um policial militar recebeu em seu e-mail funcional uma mensagem com aparência idêntica à do setor de Recursos Humanos do Estado, exibindo o assunto urgente: <em>\"Bloqueio imediato do contracheque em 2 horas: clique aqui para recadastrar sua senha e informe o código recebido por SMS\"</em>. Ao passar o mouse sobre o link, observou que o endereço apontava para um domínio externo estranho à rede oficial do governo.",
+                                "enunciadoPos": "Essa tentativa de ataque caracteriza especificamente um golpe de",
+                                "alternativas": [
+                                                "ataque de negação de serviço distribuído (DDoS), cujo foco é sobrecarregar o servidor do RH até tirá-lo do ar.",
+                                                "phishing baseado em engenharia social, pois manipula psicologicamente a vítima por meio do senso de urgência e da falsificação de identidade para induzi-la a entregar credenciais e códigos de autenticação.",
+                                                "bloatware corporativo, destinado apenas a instalar aplicativos de demonstração na estação de trabalho.",
+                                                "força bruta automatizada, em que o invasor testa milhões de combinações de senhas sem qualquer interação humana com a vítima.",
+                                                "sniffing físico de cabos, caracterizado pela captura elétrica de pacotes na placa de rede local."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>O golpe reúne as marcas clássicas do <strong>phishing</strong> (uma das modalidades mais comuns de <strong>engenharia social</strong>): exploração do fator humano por meio de <strong>urgência/ameaça</strong> (\"bloqueio em 2 horas\"), imitação visual de entidade confiável (setor de RH) e redirecionamento para página fraudulenta voltada à captura de senha e até do código de verificação em duas etapas (2FA/SMS).</p>\n            <p><strong>Conduta correta do servidor:</strong> não clicar no link, não fornecer senhas nem códigos e confirmar a existência de qualquer recadastramento acessando diretamente o portal oficial digitado manualmente no navegador ou entrando em contato por canal interno confiável.</p>\n        "
+                },
+                {
+                                "numero": 20,
+                                "materia": "Segurança da Informação • Boas Práticas e Princípios",
+                                "destino": "g5-dir",
+                                "enunciado": "Após um episódio de ataque por <strong>ransomware</strong> em uma rede vizinha, o comando determinou a adoção de medidas preventivas para resguardar a confidencialidade, a integridade e a disponibilidade dos arquivos da unidade. Assinale a opção que apresenta a medida técnica <strong>mais eficaz</strong> para garantir a recuperação dos dados sem pagamento de resgate em caso de infecção por ransomware, preservando o princípio da <strong>disponibilidade</strong>.",
+                                "alternativas": [
+                                                "Desativar permanentemente as atualizações automáticas do Windows e do Ubuntu para evitar alterações na configuração dos computadores.",
+                                                "Substituir senhas longas por senhas curtas com datas de nascimento para facilitar a memorização e evitar bloqueios de conta.",
+                                                "Conceder privilégios de administrador (root) a todos os usuários da rede interna para que cada um instale livremente seus próprios programas.",
+                                                "Manter cópias de segurança (backups) periódicas, testadas e armazenadas em mídia desconectada da rede (offline) ou em ambiente imutável isolado, combinadas com sistema operacional atualizado e autenticação em dois fatores (2FA).",
+                                                "Pagar imediatamente o valor exigido pelos invasores em criptomoedas, pois esse procedimento garante tecnicamente a remoção definitiva do malware e impede vazamentos futuros."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>Contra <strong>ransomware</strong>, a principal linha de defesa para assegurar a <strong>disponibilidade</strong> (garantia de que os dados permaneçam acessíveis quando necessários) é manter <strong>backups periódicos, testados e isolados/offline</strong> (pois um backup conectado permanentemente à rede compartilhada também pode ser criptografado pelo ransomware), aliados a correções de segurança (atualizações), controle de privilégios e <strong>autenticação em dois fatores (2FA/MFA)</strong>.</p>\n            <p><strong>Por que as demais violam a segurança da informação:</strong> (A) deixar sistemas desatualizados mantém falhas conhecidas abertas; (B) senhas fracas facilitam invasões; (C) contraria o princípio do <em>menor privilégio</em>; (E) pagar o resgate não garante recuperação dos arquivos, financia o crime e não impede que dados exfiltrados sejam vazados.</p>\n        "
+                }
+];
+
+            const LETRAS = ["A", "B", "C", "D", "E"];
+            const respostas = {};
+            let finalizado = false;
+            let segundos = 0;
+            let timerId = null;
+
+            const elContador = document.getElementById("contador-respondidas");
+            const elBarra = document.getElementById("barra-progresso");
+            const elCronometro = document.getElementById("cronometro");
+            const elPainelRes = document.getElementById("painel-resultado");
+            const elAviso = document.getElementById("aviso-incompleto");
+            const elAvisoTexto = document.getElementById("aviso-incompleto-texto");
+            const btnFinalizar = document.getElementById("btn-finalizar-prova");
+            const btnAtalho = document.getElementById("btn-ir-finalizar");
+
+            function formatarTempo(totalSeg) {
+                const m = String(Math.floor(totalSeg / 60)).padStart(2, "0");
+                const s = String(totalSeg % 60).padStart(2, "0");
+                return m + ":" + s;
+            }
+
+            function iniciarCronometro() {
+                if (timerId) clearInterval(timerId);
+                segundos = 0;
+                elCronometro.textContent = "00:00";
+                timerId = setInterval(function () {
+                    segundos++;
+                    elCronometro.textContent = formatarTempo(segundos);
+                }, 1000);
+            }
+
+            function atualizarContador() {
+                const qtd = Object.keys(respostas).length;
+                elContador.textContent = qtd + " / " + QUESTOES.length;
+                elBarra.style.width = ((qtd / QUESTOES.length) * 100) + "%";
+            }
+
+            function criarElementoQuestao(q) {
+                const art = document.createElement("article");
+                art.className = "questao-item";
+                art.id = "questao-" + q.numero;
+
+                const numFmt = String(q.numero).padStart(2, "0");
+
+                let itensHtml = "";
+                if (q.itens && q.itens.length) {
+                    itensHtml = '<div class="questao-citacao">' +
+                        q.itens.map(function (item) { return "<div>" + item + "</div>"; }).join("") +
+                        "</div>";
+                }
+
+                let enunciadoPosHtml = q.enunciadoPos
+                    ? '<p class="questao-enunciado">' + q.enunciadoPos + "</p>"
+                    : "";
+
+                const altsHtml = q.alternativas.map(function (texto, idx) {
+                    return (
+                        '<button type="button" class="alternativa-btn" data-q="' + q.numero + '" data-idx="' + idx + '">' +
+                        '<span class="alt-letra">' + LETRAS[idx] + "</span>" +
+                        '<span class="alt-texto">' + texto + "</span>" +
+                        "</button>"
+                    );
+                }).join("");
+
+                art.innerHTML =
+                    '<div class="questao-topo">' +
+                        '<span class="questao-num">QUESTÃO ' + numFmt + "</span>" +
+                        '<span class="questao-tag-materia">' + (q.materia || "") + "</span>" +
+                        '<span class="questao-status-badge" id="badge-q-' + q.numero + '"></span>' +
+                    "</div>" +
+                    '<p class="questao-enunciado">' + q.enunciado + "</p>" +
+                    itensHtml +
+                    enunciadoPosHtml +
+                    '<div class="alternativas-lista">' + altsHtml + "</div>" +
+                    '<div class="comentario-box" id="com-q-' + q.numero + '">' +
+                        '<div class="comentario-titulo"><i class="fa-solid fa-book-open"></i> Comentário Técnico • Questão Inédita Padrão FGV</div>' +
+                        q.comentario +
+                    "</div>";
+
+                return art;
+            }
+
+            function renderizarQuestoes() {
+                document.querySelectorAll(".questao-item").forEach(function (el) {
+                    el.remove();
+                });
+
+                QUESTOES.forEach(function (q) {
+                    const col = document.getElementById(q.destino);
+                    if (col) {
+                        col.appendChild(criarElementoQuestao(q));
+                    }
+                });
+
+                document.querySelectorAll(".alternativa-btn").forEach(function (btn) {
+                    btn.addEventListener("click", function () {
+                        if (finalizado) return;
+                        const numQ = Number(btn.getAttribute("data-q"));
+                        const idx = Number(btn.getAttribute("data-idx"));
+                        respostas[numQ] = idx;
+
+                        const grupoBtns = document.querySelectorAll('.alternativa-btn[data-q="' + numQ + '"]');
+                        grupoBtns.forEach(function (b) { b.classList.remove("selecionada"); });
+                        btn.classList.add("selecionada");
+
+                        elAviso.style.display = "none";
+                        atualizarContador();
+                    });
+                });
+            }
+
+            function executarCorrecao() {
+                finalizado = true;
+                if (timerId) clearInterval(timerId);
+                elAviso.style.display = "none";
+                btnFinalizar.style.display = "none";
+                btnAtalho.style.display = "none";
+                document.getElementById("area-finalizar").style.display = "none";
+
+                let acertos = 0;
+                let brancos = 0;
+                const miniGrid = document.getElementById("gabarito-mini-grid");
+                miniGrid.innerHTML = "";
+
+                QUESTOES.forEach(function (q) {
+                    const marcada = Object.prototype.hasOwnProperty.call(respostas, q.numero) ? respostas[q.numero] : null;
+                    const btns = document.querySelectorAll('.alternativa-btn[data-q="' + q.numero + '"]');
+                    const badge = document.getElementById("badge-q-" + q.numero);
+                    const com = document.getElementById("com-q-" + q.numero);
+
+                    btns.forEach(function (b) {
+                        b.disabled = true;
+                        const idx = Number(b.getAttribute("data-idx"));
+                        if (idx === q.correta) {
+                            b.classList.add("correta");
+                        } else if (marcada !== null && idx === marcada && marcada !== q.correta) {
+                            b.classList.add("incorreta");
+                        }
+                    });
+
+                    const pill = document.createElement("button");
+                    pill.type = "button";
+                    const numFmt = String(q.numero).padStart(2, "0");
+
+                    if (marcada === null) {
+                        brancos++;
+                        badge.className = "questao-status-badge branco";
+                        badge.innerHTML = '<i class="fa-regular fa-circle"></i> Em branco • Gab: ' + LETRAS[q.correta];
+                        pill.className = "gab-pill branco";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    } else if (marcada === q.correta) {
+                        acertos++;
+                        badge.className = "questao-status-badge ok";
+                        badge.innerHTML = '<i class="fa-solid fa-check"></i> Acertou';
+                        pill.className = "gab-pill ok";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    } else {
+                        badge.className = "questao-status-badge err";
+                        badge.innerHTML = '<i class="fa-solid fa-xmark"></i> Errou • Gab: ' + LETRAS[q.correta];
+                        pill.className = "gab-pill err";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    }
+
+                    pill.addEventListener("click", function () {
+                        const alvo = document.getElementById("questao-" + q.numero);
+                        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+                    });
+                    miniGrid.appendChild(pill);
+
+                    com.classList.add("visivel");
+                });
+
+                const pct = Math.round((acertos / QUESTOES.length) * 100);
+                const elAcertos = document.getElementById("res-acertos");
+                const elPct = document.getElementById("res-percentual");
+                const elBranco = document.getElementById("res-branco");
+                const elTempo = document.getElementById("res-tempo");
+                const elMsg = document.getElementById("res-mensagem");
+
+                elAcertos.textContent = acertos + " / " + QUESTOES.length;
+                elPct.textContent = pct + "%";
+                elPct.className = "res-card-valor " + (pct >= 60 ? "aprovado" : "atencao");
+                elBranco.textContent = brancos;
+                elTempo.textContent = formatarTempo(segundos);
+
+                if (pct >= 80) {
+                    elMsg.textContent = "Nível competitivo no padrão FGV! Revise os comentários das questões em que teve dúvida para manter a precisão.";
+                } else if (pct >= 60) {
+                    elMsg.textContent = "Bom ritmo de treino! Aproveite os comentários abaixo para fixar os comandos, os atalhos do LibreOffice, as fórmulas do Calc e os conceitos de segurança cobrados pela FGV.";
+                } else {
+                    elMsg.textContent = "Hora de reforçar a matéria! Leia cada comentário abaixo com atenção para mapear os pontos que a FGV mais cobra.";
+                }
+
+                elPainelRes.style.display = "block";
+                elPainelRes.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+
+            function tentarFinalizar() {
+                if (finalizado) return;
+                const respondidas = Object.keys(respostas).length;
+                const faltam = QUESTOES.length - respondidas;
+                if (faltam > 0) {
+                    elAvisoTexto.innerHTML =
+                        "<strong>Atenção:</strong> você deixou <strong>" + faltam +
+                        (faltam === 1 ? " questão</strong> em branco." : " questões</strong> em branco.") +
+                        " No dia da prova não há penalidade por chute. Deseja revisar antes de corrigir?";
+                    elAviso.style.display = "block";
+                    elAviso.scrollIntoView({ behavior: "smooth", block: "center" });
+                } else {
+                    executarCorrecao();
+                }
+            }
+
+            function refazerBloco() {
+                finalizado = false;
+                Object.keys(respostas).forEach(function (k) { delete respostas[k]; });
+                elPainelRes.style.display = "none";
+                elAviso.style.display = "none";
+                document.getElementById("area-finalizar").style.display = "block";
+                btnFinalizar.style.display = "inline-flex";
+                btnAtalho.style.display = "inline-flex";
+                renderizarQuestoes();
+                atualizarContador();
+                iniciarCronometro();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+
+            btnFinalizar.addEventListener("click", tentarFinalizar);
+            btnAtalho.addEventListener("click", function () {
+                document.getElementById("area-finalizar").scrollIntoView({ behavior: "smooth", block: "center" });
+            });
+            document.getElementById("btn-confirmar-corrigir").addEventListener("click", executarCorrecao);
+            document.getElementById("btn-voltar-revisar").addEventListener("click", function () {
+                elAviso.style.display = "none";
+                for (let i = 0; i < QUESTOES.length; i++) {
+                    const numQ = QUESTOES[i].numero;
+                    if (!Object.prototype.hasOwnProperty.call(respostas, numQ)) {
+                        const alvo = document.getElementById("questao-" + numQ);
+                        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "center" });
+                        break;
+                    }
+                }
+            });
+            document.getElementById("btn-refazer-topo").addEventListener("click", refazerBloco);
+
+            renderizarQuestoes();
+            atualizarContador();
+            iniciarCronometro();
+
+            // ======================================================================
+            // PROTOCOLO RED TEAM: PROTEÇÃO INTEGRAL DO CONTEÚDO INÉDITO
+            // ======================================================================
+            const msgSeg = "🔒 PROTOCOLO DE SEGURANÇA:\nEsta ação não é permitida na plataforma Método Missão. Este simulado é 100% inédito e protegido por direitos autorais (Lei nº 9.610/98).";
+
+            document.addEventListener("contextmenu", function (e) {
+                e.preventDefault();
+                alert(msgSeg);
+            });
+
+            document.addEventListener("keydown", function (e) {
+                const k = (e.key || "").toLowerCase();
+                if (
+                    e.key === "F12" ||
+                    (e.ctrlKey && e.shiftKey && (k === "i" || k === "j" || k === "c")) ||
+                    (e.ctrlKey && (k === "u" || k === "s" || k === "c" || k === "p"))
+                ) {
+                    e.preventDefault();
+                    alert(msgSeg);
+                    return false;
+                }
+            });
+
+            document.addEventListener("keyup", function (e) {
+                if (e.key === "PrintScreen" || e.keyCode === 44) {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText("Conteúdo Protegido por Direitos Autorais - Método Missão 2026").catch(function () {});
+                    }
+                    alert(msgSeg);
+                }
+            });
+
+            window.addEventListener("blur", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "blur(15px)";
+            });
+
+            window.addEventListener("focus", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "none";
+            });
+
+            document.addEventListener("selectstart", function (e) {
+                const tag = e.target && e.target.tagName;
+                if (tag !== "INPUT" && tag !== "TEXTAREA") {
+                    e.preventDefault();
+                }
+            });
+
+            document.addEventListener("dragstart", function (e) {
+                e.preventDefault();
+            });
+
+            document.addEventListener("copy", function (e) {
+                e.preventDefault();
+                if (e.clipboardData) {
+                    e.clipboardData.setData("text/plain", "Conteúdo Protegido por Direitos Autorais - Método Missão (metodomissao.com)");
+                }
+            });
+
+            document.addEventListener("cut", function (e) {
+                e.preventDefault();
+            });
+
+            document.addEventListener("visibilitychange", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = document.hidden ? "blur(15px)" : "none";
+            });
+
+            window.addEventListener("pageshow", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "none";
+            });
+
+        })();
+    </script>
+    <script src="protecao-simulado.js"></script>
+</body>
+
+</html>

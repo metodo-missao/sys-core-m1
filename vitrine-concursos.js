@@ -229,8 +229,9 @@
                                 disciplina: "Noções de Informática",
                                 peso: "07 questões no edital • Bloco de 20 questões",
                                 topicos: "Operações básicas com arquivos e pastas no Windows (10 e 11) e no Linux Ubuntu (versão 20 ou superior), navegação na internet (Firefox, Chrome e Edge), uso de e-mail e rotinas em rede interna (edição de documentos e impressoras compartilhadas), criação de textos no LibreOffice Writer e fórmulas no LibreOffice Calc (7.5+), funcionamento de computadores, periféricos e celulares Android, além de segurança da informação (vírus, phishing, trojans, ransomware e engenharia social).",
-                                simulado: "Em breve • Gerais • Bloco 3 (Q01 a Q20)",
-                                liberado: false
+                                simulado: "Liberado agora • Gerais • Bloco 3 (Q01 a Q20)",
+                                arquivo: "simulado-pmpr-bloco3-informatica.html",
+                                liberado: true
                             },
                             {
                                 bloco: "basicas",
@@ -238,8 +239,9 @@
                                 disciplina: "História (Brasil e Paraná)",
                                 peso: "07 questões no edital • Bloco de 20 questões",
                                 topicos: "Do Brasil Colônia à Nova República com foco nos processos históricos do Paraná: sociedade do açúcar e da mineração, ocupação do território paranaense e vinda da Família Real; tropeirismo, economia cafeeira, emancipação política do Paraná, ciclo da erva-mate e fim da monarquia; implantação da República, Guerra do Contestado, coronelismo, Era Vargas, regime militar, abertura política e Constituição de 1988 (cidadania, inclusão social e papel das instituições de segurança pública).",
-                                simulado: "Em breve • Gerais • Bloco 4 (Q01 a Q20)",
-                                liberado: false
+                                simulado: "Liberado agora • Gerais • Bloco 4 (Q01 a Q20)",
+                                arquivo: "simulado-pmpr-bloco4-historia.html",
+                                liberado: true
                             },
                             {
                                 bloco: "basicas",
@@ -247,8 +249,9 @@
                                 disciplina: "Geografia (Paraná, Brasil e Mundo)",
                                 peso: "07 questões no edital • Bloco de 20 questões",
                                 topicos: "Dinâmica populacional, migrações, mundo do trabalho e diversidade cultural no Paraná, no Brasil e no mundo; estrutura produtiva, recursos naturais, industrialização, agronegócio, urbanização, questão fundiária e soberania alimentar; formação territorial brasileira, federalismo, fronteiras, geopolítica e globalização; além de cartografia (mapas, cartas, plantas, escalas, coordenadas geográficas, projeções, GPS e imagens de satélite).",
-                                simulado: "Em breve • Gerais • Bloco 5 (Q01 a Q20)",
-                                liberado: false
+                                simulado: "Liberado agora • Gerais • Bloco 5 (Q01 a Q20)",
+                                arquivo: "simulado-pmpr-bloco5-geografia.html",
+                                liberado: true
                             },
                             {
                                 bloco: "especificas",
@@ -256,8 +259,9 @@
                                 disciplina: "Constituição Federal e Direitos Humanos",
                                 peso: "Parte I das Específicas • Bloco de 20 questões",
                                 topicos: "Constituição Federal de 1988 nos pontos cobrados pelo edital (Princípios Fundamentais, Direitos Individuais e Coletivos, Nacionalidade, Direitos Políticos, Administração Pública, Militares dos Estados, Tribunais e Juízes Militares e Estaduais, Forças Armadas e Segurança Pública), somada à Declaração Universal dos Direitos Humanos (1948), ao Pacto de São José da Costa Rica (arts. 1º ao 32) e ao Código de Conduta da ONU para encarregados da aplicação da lei (Resolução nº 34/169).",
-                                simulado: "Em breve • Específicas • Bloco 1 (Q01 a Q20)",
-                                liberado: false
+                                simulado: "Liberado agora • Específicas • Bloco 1 (Q01 a Q20)",
+                                arquivo: "simulado-pmpr-especificas-bloco1.html",
+                                liberado: true
                             },
                             {
                                 bloco: "especificas",
@@ -265,8 +269,9 @@
                                 disciplina: "Legislação Extravagante e Institucional PMPR",
                                 peso: "Parte II das Específicas • Bloco de 20 questões",
                                 topicos: "As 11 leis penais e especiais do edital (Crimes Hediondos, Tortura, Estatuto do Desarmamento, Lei de Drogas, Organizações Criminosas, Abuso de Autoridade, Estatuto da Pessoa Idosa, Crimes de Racismo, Estatuto da Igualdade Racial, Lei Maria da Penha e pontos selecionados do ECA), além da Legislação Institucional: Lei Orgânica Nacional das PMs (Lei nº 14.751/2023), Código da PMPR (Lei Estadual nº 1.943/1954) e Regulamento de Ética dos Militares Estaduais (Decreto nº 5.075/1998).",
-                                simulado: "Em breve • Específicas • Bloco 2 (Q01 a Q20)",
-                                liberado: false
+                                simulado: "Liberado agora • Específicas • Bloco 2 (Q01 a Q20)",
+                                arquivo: "simulado-pmpr-especificas-bloco2.html",
+                                liberado: true
                             }
                         ]
                     },
@@ -282,24 +287,29 @@
                             cor: "var(--cor-sucesso)"
                         },
                         {
-                            titulo: "Gerais • Bloco 3: Noções de Informática (Q01 a Q20)",
-                            emBreve: true
+                            titulo: "Gerais • Bloco 3: Noções de Informática (Q01 a Q20 • Inéditas Padrão FGV)",
+                            arquivo: "simulado-pmpr-bloco3-informatica.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
-                            titulo: "Gerais • Bloco 4: História • Brasil e Paraná (Q01 a Q20)",
-                            emBreve: true
+                            titulo: "Gerais • Bloco 4: História • Brasil e Paraná (Q01 a Q20 • Inéditas Padrão FGV)",
+                            arquivo: "simulado-pmpr-bloco4-historia.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
-                            titulo: "Gerais • Bloco 5: Geografia • Paraná, Brasil e Mundo (Q01 a Q20)",
-                            emBreve: true
+                            titulo: "Gerais • Bloco 5: Geografia • Paraná, Brasil e Mundo (Q01 a Q20 • Inéditas Padrão FGV)",
+                            arquivo: "simulado-pmpr-bloco5-geografia.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
-                            titulo: "Específicas • Bloco 1: Constituição Federal e Direitos Humanos (Q01 a Q20)",
-                            emBreve: true
+                            titulo: "Específicas • Bloco 1: Constituição Federal e Direitos Humanos (Q01 a Q20 • Inéditas Padrão FGV)",
+                            arquivo: "simulado-pmpr-especificas-bloco1.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
-                            titulo: "Específicas • Bloco 2: Legislação Extravagante e Institucional PMPR (Q01 a Q20)",
-                            emBreve: true
+                            titulo: "Específicas • Bloco 2: Legislação Extravagante e Institucional PMPR (Q01 a Q20 • Inéditas Padrão FGV)",
+                            arquivo: "simulado-pmpr-especificas-bloco2.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
                             separador: true,
