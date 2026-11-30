@@ -201,7 +201,7 @@
                     mapeamentoAnalitico: {
                         titulo: "Raio-X Analítico do Edital PMPR (Questões Inéditas • Padrão FGV)",
                         subtitulo: "Veja o conteúdo cobrado em cada disciplina e acesse os blocos de 20 questões inéditas no estilo FGV",
-                        rodape: "Base programática: Edital nº 01/2025 (Soldado PMPR, 60 questões). Todas as questões dos simulados são 100% inéditas e autorais, elaboradas no padrão cobrado pela banca FGV (não são questões de provas anteriores).",
+                        rodape: "Material Pré-Edital (novo edital ainda não publicado): questões 100% inéditas e autorais elaboradas no padrão da nova banca contratada (FGV), com base no conteúdo programático do último concurso (Edital nº 01 - Soldado PMPR-2025, banca IBFC).",
                         materias: [
                             {
                                 bloco: "basicas",
