@@ -1,0 +1,1978 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1º Mini Simulado PMPR | Conhecimentos Gerais • Bloco 2: Raciocínio Matemático (Questões Inéditas • Padrão FGV) | Método Missão</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* ==========================================================================
+           PROTEÇÃO CONTRA IMPRESSÃO E IDENTIDADE VISUAL MÉTODO MISSÃO
+           ========================================================================== */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        :root {
+            --mm-navy: #02112e;
+            --mm-navy-card: #031842;
+            --mm-gold: #ffca28;
+            --mm-cyan: #38bdf8;
+            --mm-green: #22c55e;
+            --mm-red: #ef4444;
+
+            /* Paleta Padrão da Folha A4: Azul do Método Missão */
+            --folha-fundo: linear-gradient(165deg, #051c4a 0%, #031336 100%);
+            --folha-borda: rgba(56, 189, 248, 0.32);
+            --folha-sombra: 0 20px 44px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            --folha-texto: #f1f5f9;
+            --folha-texto-sec: #cbd5e1;
+            --folha-muted: #94a3b8;
+            --folha-titulo: #ffffff;
+            --folha-destaque: #ffca28;
+            --folha-divisor-questao: rgba(148, 163, 184, 0.28);
+            --folha-traco-coluna: rgba(255, 202, 40, 0.85);
+            --folha-traco-topo: rgba(255, 202, 40, 0.55);
+            --folha-traco-disciplina: #ffca28;
+            --folha-caixa-bg: rgba(2, 12, 34, 0.78);
+            --folha-caixa-borda: rgba(255, 202, 40, 0.34);
+            --folha-caixa-esq: #ffca28;
+            --folha-anuncio-bg: rgba(4, 22, 58, 0.72);
+            --folha-anuncio-borda: rgba(255, 202, 40, 0.45);
+            --folha-selo-bg: #ffca28;
+            --folha-selo-txt: #02112e;
+            --folha-hover: rgba(56, 189, 248, 0.1);
+            --folha-hover-borda: rgba(56, 189, 248, 0.35);
+            --folha-sel-bg: rgba(255, 202, 40, 0.16);
+            --folha-sel-borda: #ffca28;
+            --folha-bolinha-borda: #94a3b8;
+            --folha-bolinha-sel-bg: #ffca28;
+            --folha-bolinha-sel-txt: #02112e;
+            --folha-ok-bg: rgba(22, 163, 74, 0.2);
+            --folha-ok-borda: #22c55e;
+            --folha-err-bg: rgba(220, 38, 38, 0.2);
+            --folha-err-borda: #ef4444;
+            --folha-com-bg: rgba(2, 12, 34, 0.9);
+            --folha-com-borda: #ffca28;
+            --folha-rodape-borda: rgba(255, 202, 40, 0.28);
+            --folha-rodape-marca: rgba(255, 255, 255, 0.86);
+            --folha-rodape-num: #ffca28;
+            --badge-ok-bg: rgba(22, 163, 74, 0.2);
+            --badge-ok-txt: #86efac;
+            --badge-err-bg: rgba(220, 38, 38, 0.2);
+            --badge-err-txt: #fca5a5;
+            --badge-br-bg: rgba(148, 163, 184, 0.18);
+            --badge-br-txt: #cbd5e1;
+        }
+
+        /* Paleta Alternativa: Folha Branca (Padrão Caderno de Prova Real A4) */
+        .caderno-paginas.modo-papel {
+            --folha-fundo: #ffffff;
+            --folha-borda: #cbd5e1;
+            --folha-sombra: 0 18px 42px rgba(0, 0, 0, 0.58);
+            --folha-texto: #111827;
+            --folha-texto-sec: #334155;
+            --folha-muted: #64748b;
+            --folha-titulo: #0f172a;
+            --folha-destaque: #0f172a;
+            --folha-divisor-questao: #e2e8f0;
+            --folha-traco-coluna: #111827;
+            --folha-traco-topo: #111827;
+            --folha-traco-disciplina: #111827;
+            --folha-caixa-bg: #f8fafc;
+            --folha-caixa-borda: #cbd5e1;
+            --folha-caixa-esq: #111827;
+            --folha-anuncio-bg: #ffffff;
+            --folha-anuncio-borda: #334155;
+            --folha-selo-bg: #111827;
+            --folha-selo-txt: #ffffff;
+            --folha-hover: #f1f5f9;
+            --folha-hover-borda: #94a3b8;
+            --folha-sel-bg: #eff6ff;
+            --folha-sel-borda: #02112e;
+            --folha-bolinha-borda: #334155;
+            --folha-bolinha-sel-bg: #02112e;
+            --folha-bolinha-sel-txt: #ffffff;
+            --folha-ok-bg: #dcfce7;
+            --folha-ok-borda: #16a34a;
+            --folha-err-bg: #fee2e2;
+            --folha-err-borda: #dc2626;
+            --folha-com-bg: #f8fafc;
+            --folha-com-borda: #02112e;
+            --folha-rodape-borda: #cbd5e1;
+            --folha-rodape-marca: #111827;
+            --folha-rodape-num: #111827;
+            --badge-ok-bg: #dcfce7;
+            --badge-ok-txt: #166534;
+            --badge-err-bg: #fee2e2;
+            --badge-err-txt: #991b1b;
+            --badge-br-bg: #f1f5f9;
+            --badge-br-txt: #475569;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--mm-navy);
+            color: #f1f5f9;
+            min-height: 100vh;
+            padding-bottom: 50px;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='220'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 230 110)' fill='rgba(255,202,40,0.045)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='13px'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 SIMULADO PMPR%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        /* Largura calibrada para proporção real de folha A4 */
+        #simulador-container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 880px;
+            margin: 0 auto;
+            padding: 0 14px;
+            transition: filter 0.2s ease;
+        }
+
+        /* ==========================================================================
+           BARRA SUPERIOR E PAINEL FIXO DE CONTROLE
+           ========================================================================== */
+        .hud-topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 16px 0 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hud-marca {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .hud-marca i {
+            color: var(--mm-gold);
+            font-size: 16px;
+        }
+
+        .hud-marca span {
+            color: var(--mm-gold);
+        }
+
+        .hud-acoes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .btn-hud {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 13px;
+            border-radius: 9px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-hud:hover {
+            border-color: var(--mm-gold);
+            color: var(--mm-gold);
+            background: rgba(255, 202, 40, 0.08);
+        }
+
+        .btn-folha-branca {
+            border-color: rgba(255, 202, 40, 0.55);
+            background: rgba(255, 202, 40, 0.1);
+            color: var(--mm-gold);
+        }
+
+        .btn-folha-branca.ativo {
+            background: #ffffff;
+            color: #02112e;
+            border-color: #ffffff;
+        }
+
+        .btn-folha-branca.ativo:hover {
+            background: #f1f5f9;
+            color: #02112e;
+            border-color: var(--mm-gold);
+        }
+
+        /* Barra fixa com contador de questões e cronômetro */
+        .barra-status {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            margin: 14px 0 22px;
+            padding: 11px 16px;
+            border-radius: 12px;
+            background: rgba(3, 20, 56, 0.96);
+            border: 1px solid rgba(255, 202, 40, 0.4);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .status-esquerda {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .pilula-info {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #e2e8f0;
+        }
+
+        .pilula-info i {
+            color: var(--mm-gold);
+        }
+
+        .pilula-info strong {
+            color: var(--mm-gold);
+        }
+
+        .barra-progresso-wrap {
+            width: 115px;
+            height: 7px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+
+        .barra-progresso-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #ffca28, #22c55e);
+            transition: width 0.25s ease;
+        }
+
+        .btn-atalho-finalizar {
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(134, 239, 172, 0.45);
+            background: linear-gradient(135deg, #22c55e, #15803d);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, filter 0.15s ease;
+        }
+
+        .btn-atalho-finalizar:hover {
+            filter: brightness(1.08);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           BOLETIM DE DESEMPENHO (APARECE SOMENTE APÓS FINALIZAR)
+           ========================================================================== */
+        #painel-resultado {
+            display: none;
+            margin-bottom: 24px;
+            padding: 22px;
+            border-radius: 14px;
+            background: linear-gradient(155deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.55);
+            box-shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+        }
+
+        .res-cabecalho {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .res-titulo {
+            font-size: 17px;
+            font-weight: 900;
+            color: var(--mm-gold);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .res-sub {
+            font-size: 13px;
+            color: #cbd5e1;
+            margin-top: 4px;
+        }
+
+        .res-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+            gap: 12px;
+            margin: 18px 0;
+        }
+
+        .res-card {
+            background: rgba(2, 12, 34, 0.72);
+            border: 1px solid rgba(56, 189, 248, 0.22);
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+        }
+
+        .res-card-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .res-card-valor {
+            font-size: 25px;
+            font-weight: 900;
+            color: #ffffff;
+            margin-top: 4px;
+        }
+
+        .res-card-valor.aprovado {
+            color: #4ade80;
+        }
+
+        .res-card-valor.atencao {
+            color: #f87171;
+        }
+
+        .gabarito-mini-titulo {
+            font-size: 12px;
+            font-weight: 800;
+            color: #cbd5e1;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 10px;
+        }
+
+        .gabarito-mini-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .gab-pill {
+            width: 56px;
+            padding: 7px 4px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: transform 0.15s ease;
+        }
+
+        .gab-pill:hover {
+            transform: translateY(-2px);
+        }
+
+        .gab-pill.ok {
+            background: rgba(34, 197, 94, 0.18);
+            border-color: #22c55e;
+            color: #86efac;
+        }
+
+        .gab-pill.err {
+            background: rgba(239, 68, 68, 0.18);
+            border-color: #ef4444;
+            color: #fca5a5;
+        }
+
+        .gab-pill.branco {
+            background: rgba(148, 163, 184, 0.16);
+            border-color: #94a3b8;
+            color: #cbd5e1;
+        }
+
+        .res-acoes {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+
+        /* ==========================================================================
+           PILHA DE FOLHAS A4 COM QUEBRA DE PÁGINA REAL E PADRÃO DE PROVA OFICIAL
+           ========================================================================== */
+        .caderno-paginas {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .folha-a4 {
+            background: var(--folha-fundo);
+            color: var(--folha-texto);
+            border: 1.5px solid var(--folha-borda);
+            border-radius: 4px;
+            box-shadow: var(--folha-sombra);
+            padding: 24px 20px 22px;
+            display: flex;
+            flex-direction: column;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .topo-pagina {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+        }
+
+        .topo-pagina-linha {
+            flex: 1;
+            height: 1px;
+            background: var(--folha-traco-topo);
+        }
+
+        .topo-pagina-dir {
+            color: var(--folha-texto);
+            letter-spacing: 0.3px;
+            text-transform: none;
+            font-weight: 700;
+            font-size: 11.5px;
+        }
+
+        .cabecalho-prova {
+            border: 1.5px solid var(--folha-caixa-borda);
+            border-radius: 5px;
+            padding: 13px 16px;
+            margin-bottom: 18px;
+            background: var(--folha-caixa-bg);
+        }
+
+        .cabecalho-prova-linha1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            padding-bottom: 7px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
+        }
+
+        .cabecalho-prova h1 {
+            font-size: 16.5px;
+            font-weight: 900;
+            letter-spacing: 0.3px;
+            margin-top: 9px;
+            color: var(--folha-titulo);
+            text-transform: uppercase;
+        }
+
+        .cabecalho-prova-meta {
+            margin-top: 5px;
+            font-size: 12.5px;
+            color: var(--folha-texto-sec);
+            line-height: 1.46;
+        }
+
+        .faixa-disciplina {
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            border-bottom: 2px solid var(--folha-traco-disciplina);
+            padding: 0 0 6px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .faixa-disciplina-sub {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--folha-texto-sec);
+            letter-spacing: 0.4px;
+        }
+
+        .faixa-coluna {
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            border-bottom: 2px solid var(--folha-traco-disciplina);
+            padding: 0 0 5px;
+            margin-bottom: 4px;
+        }
+
+        .grade-colunas {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            position: relative;
+        }
+
+        .coluna-prova {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            min-width: 0;
+        }
+
+        @media (min-width: 800px) {
+            .folha-a4 {
+                padding: 32px 40px 26px;
+            }
+
+            .grade-colunas {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 0 38px;
+                align-items: stretch;
+            }
+
+            .grade-colunas::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 50%;
+                width: 1.5px;
+                background: var(--folha-traco-coluna);
+                transform: translateX(-0.75px);
+                pointer-events: none;
+            }
+
+            .coluna-prova .questao-item:last-child {
+                border-bottom: none;
+                padding-bottom: 2px;
+            }
+        }
+
+        .rodape-pagina {
+            margin-top: 28px;
+            padding-top: 14px;
+            border-top: 1px solid var(--folha-rodape-borda);
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+        }
+
+        .rodape-pagina-marca {
+            grid-column: 2;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 12.5px;
+            font-weight: 900;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: var(--folha-rodape-marca);
+        }
+
+        .rodape-pagina-marca i {
+            color: var(--folha-destaque);
+            font-size: 14px;
+        }
+
+        .rodape-pagina-num {
+            grid-column: 3;
+            justify-self: end;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--folha-rodape-num);
+        }
+
+        .questao-item {
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
+            scroll-margin-top: 86px;
+        }
+
+        .questao-topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .questao-num {
+            font-size: 13px;
+            font-weight: 900;
+            color: var(--folha-destaque);
+            letter-spacing: 0.3px;
+        }
+
+        .questao-tag-materia {
+            font-size: 10px;
+            font-weight: 800;
+            color: var(--folha-muted);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .questao-status-badge {
+            display: none;
+            font-size: 10.5px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 99px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .questao-status-badge.ok {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-ok-bg);
+            color: var(--badge-ok-txt);
+            border: 1px solid #22c55e;
+        }
+
+        .questao-status-badge.err {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-err-bg);
+            color: var(--badge-err-txt);
+            border: 1px solid #ef4444;
+        }
+
+        .questao-status-badge.branco {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-br-bg);
+            color: var(--badge-br-txt);
+            border: 1px solid #94a3b8;
+        }
+
+        .questao-enunciado {
+            font-size: 13.2px;
+            line-height: 1.54;
+            color: var(--folha-texto);
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .questao-citacao {
+            margin: 8px 0 10px;
+            padding: 8px 11px;
+            border-left: 3px solid var(--folha-caixa-esq);
+            background: var(--folha-caixa-bg);
+            font-size: 12.6px;
+            line-height: 1.52;
+            color: var(--folha-texto-sec);
+        }
+
+        .questao-citacao div + div {
+            margin-top: 6px;
+        }
+
+        .alternativas-lista {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .alternativa-btn {
+            width: 100%;
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 7px 9px;
+            border-radius: 6px;
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--folha-texto);
+            text-align: left;
+            font-size: 13px;
+            line-height: 1.46;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .alternativa-btn:hover:not(:disabled) {
+            background: var(--folha-hover);
+            border-color: var(--folha-hover-borda);
+        }
+
+        .alternativa-btn:disabled {
+            cursor: default;
+        }
+
+        .alt-letra {
+            flex-shrink: 0;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            border: 1.5px solid var(--folha-bolinha-borda);
+            background: transparent;
+            color: var(--folha-texto);
+            font-size: 11px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+            transition: all 0.15s ease;
+        }
+
+        .alt-texto {
+            flex: 1;
+            text-align: justify;
+        }
+
+        .alternativa-btn.selecionada {
+            background: var(--folha-sel-bg);
+            border-color: var(--folha-sel-borda);
+        }
+
+        .alternativa-btn.selecionada .alt-letra {
+            background: var(--folha-bolinha-sel-bg);
+            border-color: var(--folha-bolinha-sel-bg);
+            color: var(--folha-bolinha-sel-txt);
+        }
+
+        .alternativa-btn.correta {
+            background: var(--folha-ok-bg) !important;
+            border-color: var(--folha-ok-borda) !important;
+        }
+
+        .alternativa-btn.correta .alt-letra {
+            background: #16a34a !important;
+            border-color: #16a34a !important;
+            color: #ffffff !important;
+        }
+
+        .alternativa-btn.incorreta {
+            background: var(--folha-err-bg) !important;
+            border-color: var(--folha-err-borda) !important;
+        }
+
+        .alternativa-btn.incorreta .alt-letra {
+            background: #dc2626 !important;
+            border-color: #dc2626 !important;
+            color: #ffffff !important;
+        }
+
+        .comentario-box {
+            display: none;
+            margin-top: 11px;
+            padding: 12px 13px;
+            border-radius: 6px;
+            background: var(--folha-com-bg);
+            border: 1px solid var(--folha-divisor-questao);
+            border-left: 4px solid var(--folha-com-borda);
+            font-size: 12.5px;
+            line-height: 1.54;
+            color: var(--folha-texto-sec);
+            text-align: justify;
+        }
+
+        .comentario-box.visivel {
+            display: block;
+        }
+
+        .comentario-titulo {
+            font-size: 11.2px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--folha-destaque);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .comentario-box p + p {
+            margin-top: 6px;
+        }
+
+        .rodape-finalizacao {
+            margin-top: 28px;
+            padding: 24px 20px;
+            border-radius: 12px;
+            background: linear-gradient(155deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.42);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48);
+            text-align: center;
+        }
+
+        .aviso-incompleto {
+            display: none;
+            max-width: 560px;
+            margin: 0 auto 14px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            background: rgba(245, 158, 11, 0.16);
+            border: 1px solid #f59e0b;
+            color: #f1f5f9;
+            font-size: 13.5px;
+            line-height: 1.5;
+        }
+
+        .aviso-incompleto-acoes {
+            margin-top: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn-finalizar-prova {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 15px 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(134, 239, 172, 0.5);
+            background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 0 10px 26px rgba(22, 163, 74, 0.34);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+        }
+
+        .btn-finalizar-prova:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+            box-shadow: 0 14px 32px rgba(22, 163, 74, 0.48);
+        }
+
+        .btn-secundario {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 11px 18px;
+            border-radius: 10px;
+            border: 1px solid rgba(148, 163, 184, 0.35);
+            background: rgba(2, 12, 34, 0.78);
+            color: #f1f5f9;
+            font-size: 13px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .btn-secundario:hover {
+            border-color: var(--mm-gold);
+        }
+
+        .btn-ouro {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 11px 18px;
+            border-radius: 10px;
+            border: none;
+            background: linear-gradient(135deg, #ffd54f, #f59e0b);
+            color: #02112e;
+            font-size: 13px;
+            font-weight: 900;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .rodape-institucional {
+            text-align: center;
+            font-size: 11.5px;
+            color: #8a99ad;
+            margin-top: 26px;
+            line-height: 1.55;
+        }
+
+        @media (max-width: 600px) {
+            .folha-a4 {
+                padding: 18px 15px 18px;
+            }
+            .barra-progresso-wrap {
+                display: none;
+            }
+            .cabecalho-prova h1 {
+                font-size: 15px;
+            }
+            .topo-pagina {
+                font-size: 9.8px;
+                gap: 8px;
+            }
+            .topo-pagina-dir {
+                font-size: 10px;
+            }
+        }
+
+        /* ==========================================================================
+           MARCAS D'ÁGUA NATIVAS SOBRE A FOLHA A4 + ASSINATURA NAS QUESTÕES
+           (Compatível com protecao-simulado.js sem duplicação)
+           ========================================================================== */
+        html, body, .folha-a4, .questao-item, .comentario-box, .alternativa-btn {
+            -webkit-touch-callout: none !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-user-drag: none !important;
+        }
+
+        img {
+            -webkit-touch-callout: none !important;
+            -webkit-user-drag: none !important;
+            pointer-events: none;
+        }
+
+        .folha-a4 {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .folha-a4::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 5;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='215'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 220 107)' fill='rgba(255,255,255,0.045)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='12px' letter-spacing='1'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .caderno-paginas.modo-papel .folha-a4::after {
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='215'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 220 107)' fill='rgba(2,17,46,0.05)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='12px' letter-spacing='1'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+        }
+
+        .alternativas-lista::before {
+            content: "MÉTODO MISSÃO • METODOMISSAO.COM";
+            display: block;
+            width: 100%;
+            text-align: right;
+            font-size: 9.5px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            color: rgba(255, 255, 255, 0.18);
+            margin: -4px 0 2px;
+            padding-right: 4px;
+            pointer-events: none;
+        }
+
+        .caderno-paginas.modo-papel .alternativas-lista::before {
+            color: rgba(2, 17, 46, 0.24);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div id="simulador-container">
+
+        <!-- TOPO MÉTODO MISSÃO -->
+        <header class="hud-topo">
+            <a href="index.html" class="hud-marca">
+                <i class="fa-solid fa-shield-halved"></i>
+                MÉTODO <span>MISSÃO</span>
+            </a>
+
+            <div class="hud-acoes">
+                <button type="button" id="btn-tema-folha" class="btn-hud btn-folha-branca" title="Alternar entre o Modo Noturno (Folha Azul) e o Modo Claro (Folha Branca)">
+                    <i class="fa-solid fa-sun"></i>
+                    <span>Modo Claro (Folha Branca)</span>
+                </button>
+                <a href="index.html" class="btn-hud">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Voltar ao Início</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- BARRA FIXA DE CONTROLE (CONTADOR + CRONÔMETRO) -->
+        <div class="barra-status" role="region" aria-label="Status do Simulado">
+            <div class="status-esquerda">
+                <div class="pilula-info">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Respondidas: <strong id="contador-respondidas">0 / 20</strong></span>
+                </div>
+                <div class="barra-progresso-wrap" aria-hidden="true">
+                    <div class="barra-progresso-fill" id="barra-progresso"></div>
+                </div>
+                <div class="pilula-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Tempo: <strong id="cronometro">00:00</strong></span>
+                </div>
+            </div>
+
+            <button type="button" id="btn-ir-finalizar" class="btn-atalho-finalizar">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <span>Finalizar Bloco</span>
+            </button>
+        </div>
+
+        <!-- BOLETIM DE DESEMPENHO (LIBERADO SOMENTE APÓS CORREÇÃO) -->
+        <section id="painel-resultado" aria-live="polite">
+            <div class="res-cabecalho">
+                <div>
+                    <div class="res-titulo"><i class="fa-solid fa-award" style="margin-right:8px;"></i>Resultado Oficial: PMPR • Bloco 2 (Raciocínio Matemático • Padrão FGV)</div>
+                    <div class="res-sub" id="res-mensagem">Confira seu desempenho e os comentários detalhados no caderno abaixo.</div>
+                </div>
+            </div>
+
+            <div class="res-cards">
+                <div class="res-card">
+                    <div class="res-card-label">Acertos</div>
+                    <div class="res-card-valor" id="res-acertos">0 / 20</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Aproveitamento</div>
+                    <div class="res-card-valor" id="res-percentual">0%</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Em Branco</div>
+                    <div class="res-card-valor" id="res-branco">0</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Tempo Total</div>
+                    <div class="res-card-valor" id="res-tempo">00:00</div>
+                </div>
+            </div>
+
+            <div class="gabarito-mini-titulo">Mapa de Gabarito (clique no número para ir à questão comentada):</div>
+            <div class="gabarito-mini-grid" id="gabarito-mini-grid"></div>
+
+            <div class="res-acoes">
+                <button type="button" id="btn-refazer-topo" class="btn-ouro">
+                    <i class="fa-solid fa-rotate-right"></i>
+                    <span>Refazer Bloco 2 (Raciocínio Matemático)</span>
+                </button>
+                <a href="simulado-pmpr-bloco1-portugues.html" class="btn-secundario">
+                    <i class="fa-solid fa-backward-step"></i>
+                    <span>Revisar Bloco 1 (Língua Portuguesa)</span>
+                </a>
+                <a href="index.html" class="btn-hud">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Voltar aos Simulados</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- CADERNO DE PROVA DIVIDIDO EM FOLHAS A4 COM QUEBRA DE PÁGINA REAL -->
+        <main class="caderno-paginas" id="folha-prova">
+
+            <!-- ==================== PÁGINA 1 ==================== -->
+            <section class="folha-a4" aria-label="Página 1">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="cabecalho-prova">
+                    <div class="cabecalho-prova-linha1">
+                        <span>MINI SIMULADO PRÉ-EDITAL • QUESTÕES 100% INÉDITAS (PADRÃO FGV)</span>
+                        <span>POLÍCIA MILITAR DO PARANÁ (PMPR)</span>
+                    </div>
+                    <h1>Conhecimentos Gerais • Bloco 2: Raciocínio Matemático (Questões 01 a 20)</h1>
+                    <p class="cabecalho-prova-meta">
+                        <strong>Aviso importante:</strong> todas as 20 questões deste simulado são <strong>100% inéditas e autorais</strong>, elaboradas exclusivamente no <strong>padrão cobrado pela banca FGV</strong> (não se trata de questões antigas de provas anteriores da FGV). Modo Prova Real sem pesos (5 alternativas: A a E); o gabarito oficial e as resoluções passo a passo aparecem somente ao clicar em <strong>Finalizar e Corrigir</strong>.
+                    </p>
+                </div>
+                <div class="faixa-disciplina">
+                    <span>CONHECIMENTOS GERAIS • RACIOCÍNIO MATEMÁTICO (PROBLEMAS, PORCENTAGEM, CONJUNTOS, CONTAGEM, EQUAÇÕES E REGRA DE TRÊS)</span>
+                    <span class="faixa-disciplina-sub">Questões 01 a 12</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g1-esq"></div>
+                    <div class="coluna-prova" id="g1-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">1</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 2 ==================== -->
+            <section class="folha-a4" aria-label="Página 2">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g2-esq"></div>
+                    <div class="coluna-prova" id="g2-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">2</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 3 ==================== -->
+            <section class="folha-a4" aria-label="Página 3">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g3-esq"></div>
+                    <div class="coluna-prova" id="g3-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">3</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 4 ==================== -->
+            <section class="folha-a4" aria-label="Página 4">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="faixa-disciplina">
+                    <span>CONHECIMENTOS GERAIS • RACIOCÍNIO MATEMÁTICO (ÁREA, VOLUME, MÉDIA, TABELAS E LÓGICA PROPOSICIONAL)</span>
+                    <span class="faixa-disciplina-sub">Questões 13 a 20</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g4-esq"></div>
+                    <div class="coluna-prova" id="g4-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">4</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 5 ==================== -->
+            <section class="folha-a4" aria-label="Página 5">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Mini Simulado • PMPR • Questões Inéditas (Padrão FGV)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g5-esq"></div>
+                    <div class="coluna-prova" id="g5-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">5</span>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- ÁREA DE FINALIZAÇÃO -->
+        <div class="rodape-finalizacao" id="area-finalizar">
+            <div class="aviso-incompleto" id="aviso-incompleto">
+                <div id="aviso-incompleto-texto"></div>
+                <div class="aviso-incompleto-acoes">
+                    <button type="button" id="btn-confirmar-corrigir" class="btn-ouro">Corrigir mesmo assim</button>
+                    <button type="button" id="btn-voltar-revisar" class="btn-secundario">Voltar e revisar</button>
+                </div>
+            </div>
+
+            <button type="button" id="btn-finalizar-prova" class="btn-finalizar-prova">
+                <i class="fa-solid fa-check-double"></i>
+                <span>Finalizar e Corrigir Bloco 2</span>
+            </button>
+        </div>
+
+        <footer class="rodape-institucional">
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.<br>
+            Mini Simulado Pré-Edital com questões 100% inéditas elaboradas no padrão cobrado pela banca FGV, conforme o conteúdo programático oficial da Polícia Militar do Paraná (PMPR).
+        </footer>
+
+    </div>
+
+    <script>
+        (function () {
+            // ======================================================================
+            // ALTERNADOR: AZUL DO MÉTODO MISSÃO (PADRÃO) <-> FOLHA BRANCA DE PROVA
+            // ======================================================================
+            const elCaderno = document.getElementById("folha-prova");
+            const btnTema = document.getElementById("btn-tema-folha");
+            const CHAVE_TEMA = "mm_tema_folha_simulado";
+
+            function aplicarTema(modoPapel) {
+                if (!elCaderno || !btnTema) return;
+                if (modoPapel) {
+                    elCaderno.classList.add("modo-papel");
+                    btnTema.classList.add("ativo");
+                    btnTema.innerHTML = '<i class="fa-solid fa-moon"></i><span>Modo Noturno (Folha Azul)</span>';
+                } else {
+                    elCaderno.classList.remove("modo-papel");
+                    btnTema.classList.remove("ativo");
+                    btnTema.innerHTML = '<i class="fa-solid fa-sun"></i><span>Modo Claro (Folha Branca)</span>';
+                }
+            }
+            try {
+                if (localStorage.getItem(CHAVE_TEMA) === "papel") {
+                    aplicarTema(true);
+                }
+            } catch (e) {}
+
+            if (btnTema) {
+                btnTema.addEventListener("click", function () {
+                    const ativarPapel = !elCaderno.classList.contains("modo-papel");
+                    aplicarTema(ativarPapel);
+                    try {
+                        localStorage.setItem(CHAVE_TEMA, ativarPapel ? "papel" : "missao");
+                    } catch (e) {}
+                });
+            }
+
+            // ======================================================================
+            // BANCO DE QUESTÕES INÉDITAS: PMPR • CONHECIMENTOS GERAIS • BLOCO 2 (RACIOCÍNIO MATEMÁTICO)
+            // ======================================================================
+            const QUESTOES = [
+                {
+                                "numero": 1,
+                                "materia": "Raciocínio Matemático • Problemas Numéricos",
+                                "destino": "g1-esq",
+                                "enunciado": "Um batalhão da Polícia Militar do Paraná recebeu um lote de rádios comunicadores portáteis. Desse total, 2/5 foram destinados à 1ª Companhia. Do restante, 1/3 foi enviado à 2ª Companhia, e os 36 rádios que sobraram permaneceram na reserva técnica do batalhão.",
+                                "enunciadoPos": "A quantidade total de rádios comunicadores que compunha o lote inicial era igual a",
+                                "alternativas": [
+                                                "60.",
+                                                "72.",
+                                                "84.",
+                                                "90.",
+                                                "108."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D) 90.</strong></p>\n            <p>Seja <strong>N</strong> a quantidade inicial de rádios. Após destinar 2/5 à 1ª Companhia, sobraram <strong>3/5 de N</strong>.</p>\n            <p>Desse restante, 1/3 foi para a 2ª Companhia, permanecendo na reserva técnica exatamente <strong>2/3 do restante</strong>:</p>\n            <p>(2/3) × (3/5) × N = (2/5) × N = 36 ⇒ 2N = 180 ⇒ <strong>N = 90 rádios</strong>.</p>\n            <p><strong>Conferência rápida:</strong> 1ª Companhia recebeu 2/5 de 90 = 36 (sobraram 54). 2ª Companhia recebeu 1/3 de 54 = 18. Reserva técnica: 54 − 18 = 36.</p>\n        "
+                },
+                {
+                                "numero": 2,
+                                "materia": "Raciocínio Matemático • Porcentagem",
+                                "destino": "g1-esq",
+                                "enunciado": "O gasto mensal com combustível de uma unidade policial sofreu um aumento de 20% em março, em relação ao mês de fevereiro. Em abril, após a reestruturação das rotas de patrulhamento, o valor gasto em março foi reduzido em 15%.",
+                                "enunciadoPos": "Comparando-se o gasto de abril diretamente com o gasto de fevereiro, constata-se que houve",
+                                "alternativas": [
+                                                "aumento de 5%.",
+                                                "aumento de 2%.",
+                                                "redução de 2%.",
+                                                "redução de 5%.",
+                                                "manutenção do mesmo valor."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B) aumento de 2%.</strong></p>\n            <p>Clássica questão de variações percentuais sucessivas (muito cobrada pela FGV para testar quem apenas subtrai 20% − 15% = 5%). Adotando base 100 em fevereiro:</p>\n            <p>• Em março (+20%): 100 × 1,20 = <strong>120</strong>.<br>\n            • Em abril (−15% sobre 120): 120 × 0,85 = <strong>102</strong>.</p>\n            <p>De 100 para 102, houve um <strong>aumento real de 2%</strong> em relação a fevereiro.</p>\n        "
+                },
+                {
+                                "numero": 3,
+                                "materia": "Raciocínio Matemático • Porcentagem",
+                                "destino": "g1-dir",
+                                "enunciado": "Na aquisição de novos coletes balísticos para o efetivo, a Administração Estadual obteve um desconto de 12% sobre o preço de tabela e pagou R$ 2.200,00 por unidade.",
+                                "enunciadoPos": "O preço de tabela de cada colete balístico, antes da aplicação do desconto, era de",
+                                "alternativas": [
+                                                "R$ 2.420,00.",
+                                                "R$ 2.464,00.",
+                                                "R$ 2.480,00.",
+                                                "R$ 2.490,00.",
+                                                "R$ 2.500,00."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E) R$ 2.500,00.</strong></p>\n            <p>Se houve desconto de 12% sobre o preço de tabela (P), o valor pago corresponde a <strong>88% de P</strong> (100% − 12%):</p>\n            <p>0,88 × P = 2.200 ⇒ P = 2.200 / 0,88 = 220.000 / 88 = <strong>R$ 2.500,00</strong>.</p>\n            <p><strong>Pegadinha da letra (B):</strong> calcular 12% sobre R$ 2.200,00 e somar (2.200 + 264 = 2.464) é o erro mais comum, pois o desconto incidiu sobre o preço original, não sobre o valor já descontado.</p>\n        "
+                },
+                {
+                                "numero": 4,
+                                "materia": "Raciocínio Matemático • Conjuntos",
+                                "destino": "g1-dir",
+                                "enunciado": "Em um pelotão com 80 policiais militares, um levantamento interno mostrou que 52 possuem o curso de Direção Defensiva, 38 possuem o curso de Atendimento Pré-Hospitalar Tático e 10 não possuem nenhum desses dois cursos.",
+                                "enunciadoPos": "Nesse pelotão, a quantidade de policiais militares que possuem <strong>apenas</strong> o curso de Direção Defensiva é igual a",
+                                "alternativas": [
+                                                "18.",
+                                                "20.",
+                                                "32.",
+                                                "34.",
+                                                "42."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C) 32.</strong></p>\n            <p>Primeiro, descontamos os 10 policiais que não têm nenhum dos dois cursos: 80 − 10 = <strong>70 policiais</strong> possuem pelo menos um dos cursos.</p>\n            <p>Pela fórmula da união de dois conjuntos: n(D ∪ A) = n(D) + n(A) − n(D ∩ A) ⇒ 70 = 52 + 38 − x ⇒ 70 = 90 − x ⇒ <strong>x = 20</strong> (possuem ambos os cursos).</p>\n            <p>Atenção ao comando da questão (\"<strong>apenas</strong> Direção Defensiva\"): 52 − 20 = <strong>32 policiais</strong>. A letra (B) traz 20 justamente como distrator para quem para na interseção.</p>\n        "
+                },
+                {
+                                "numero": 5,
+                                "materia": "Raciocínio Matemático • Conjuntos",
+                                "destino": "g2-esq",
+                                "enunciado": "Uma companhia composta por 100 policiais militares realizou o mapeamento de três habilitações operacionais: Motopatrulhamento (M), Radiopatrulha (R) e Policiamento Ambiental (A). O relatório apontou os seguintes números:",
+                                "itens": [
+                                                "• 50 possuem habilitação em M; 45 em R; e 35 em A.",
+                                                "• 18 possuem M e R; 15 possuem M e A; e 12 possuem R e A.",
+                                                "• 5 policiais possuem todas as três habilitações."
+                                ],
+                                "enunciadoPos": "Com base nesses dados, o número de policiais dessa companhia que <strong>não possuem nenhuma</strong> das três habilitações é",
+                                "alternativas": [
+                                                "10.",
+                                                "15.",
+                                                "18.",
+                                                "20.",
+                                                "25."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A) 10.</strong></p>\n            <p>Aplicando o Princípio da Inclusão-Exclusão para três conjuntos:</p>\n            <p>n(M ∪ R ∪ A) = n(M) + n(R) + n(A) − n(M ∩ R) − n(M ∩ A) − n(R ∩ A) + n(M ∩ R ∩ A)</p>\n            <p>n(M ∪ R ∪ A) = 50 + 45 + 35 − 18 − 15 − 12 + 5 = 130 − 45 + 5 = <strong>90 policiais</strong> com pelo menos uma habilitação.</p>\n            <p>Logo, os que não possuem nenhuma das três habilitações são: 100 − 90 = <strong>10 policiais</strong>.</p>\n        "
+                },
+                {
+                                "numero": 6,
+                                "materia": "Raciocínio Matemático • Contagem",
+                                "destino": "g2-esq",
+                                "enunciado": "Um sistema interno de frota gera códigos de identificação para novas viaturas formados por 2 letras distintas seguidas de 3 algarismos distintos. As letras são escolhidas entre {P, M, R, S, T} e os algarismos entre {1, 2, 3, 4, 5, 6}, exigindo-se ainda que o código termine em um algarismo <strong>par</strong>.",
+                                "enunciadoPos": "A quantidade máxima de códigos distintos que podem ser gerados seguindo essas regras é",
+                                "alternativas": [
+                                                "600.",
+                                                "720.",
+                                                "1.080.",
+                                                "1.200.",
+                                                "1.500."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D) 1.200.</strong></p>\n            <p>Pelo Princípio Fundamental da Contagem, começamos sempre pela restrição:</p>\n            <p>• <strong>2 letras distintas</strong> dentre 5 disponíveis: 5 × 4 = <strong>20 possibilidades</strong>.<br>\n            • <strong>3 algarismos distintos</strong> terminando em par (2, 4 ou 6): para o último algarismo há <strong>3 opções</strong>. Escolhido esse algarismo, restam 5 opções para o primeiro algarismo e 4 opções para o segundo: 3 × 5 × 4 = <strong>60 possibilidades</strong>.</p>\n            <p>Multiplicando as etapas independentes: 20 × 60 = <strong>1.200 códigos distintos</strong>.</p>\n        "
+                },
+                {
+                                "numero": 7,
+                                "materia": "Raciocínio Matemático • Contagem",
+                                "destino": "g2-dir",
+                                "enunciado": "Para uma operação integrada no litoral paranaense, será formada uma equipe de 4 policiais militares escolhidos dentre 5 cabos e 4 soldados disponíveis.",
+                                "enunciadoPos": "Sabendo que a equipe deve contar com <strong>pelo menos 3 cabos</strong>, o número total de equipes distintas que podem ser formadas é igual a",
+                                "alternativas": [
+                                                "40.",
+                                                "45.",
+                                                "50.",
+                                                "60.",
+                                                "126."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B) 45.</strong></p>\n            <p>Como a ordem de escolha não altera a equipe, usamos <strong>Combinação Simples</strong> dividida em dois casos mutuamente excludentes (\"pelo menos 3 cabos\" significa 3 ou 4 cabos):</p>\n            <p>• <strong>Caso 1 (3 cabos e 1 soldado):</strong> C(5,3) × C(4,1) = 10 × 4 = <strong>40 equipes</strong>.<br>\n            • <strong>Caso 2 (4 cabos e 0 soldados):</strong> C(5,4) × C(4,0) = 5 × 1 = <strong>5 equipes</strong>.</p>\n            <p>Total: 40 + 5 = <strong>45 equipes distintas</strong>. Atenção ao distrator (A): 40 é apenas o primeiro caso, esquecendo a equipe formada só por cabos.</p>\n        "
+                },
+                {
+                                "numero": 8,
+                                "materia": "Raciocínio Matemático • Equações",
+                                "destino": "g2-dir",
+                                "enunciado": "Durante um plantão de fim de semana, três equipes de patrulhamento (Alfa, Bravo e Charlie) realizaram, juntas, 142 abordagens preventivas. Sabe-se que a equipe Bravo realizou 14 abordagens a mais do que a equipe Alfa, e que a equipe Charlie realizou exatamente o dobro de abordagens feitas pela equipe Alfa.",
+                                "enunciadoPos": "O número de abordagens realizadas pela equipe <strong>Bravo</strong> foi",
+                                "alternativas": [
+                                                "32.",
+                                                "42.",
+                                                "46.",
+                                                "54.",
+                                                "64."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C) 46.</strong></p>\n            <p>Chamando de <strong>x</strong> o número de abordagens da equipe Alfa:</p>\n            <p>• Alfa = x<br>\n            • Bravo = x + 14<br>\n            • Charlie = 2x</p>\n            <p>Somando as três equipes: x + (x + 14) + 2x = 142 ⇒ 4x + 14 = 142 ⇒ 4x = 128 ⇒ <strong>x = 32</strong> (Alfa).</p>\n            <p>Portanto, a equipe <strong>Bravo</strong> realizou 32 + 14 = <strong>46 abordagens</strong> (e Charlie realizou 64; 32 + 46 + 64 = 142).</p>\n        "
+                },
+                {
+                                "numero": 9,
+                                "materia": "Raciocínio Matemático • Sistemas",
+                                "destino": "g3-esq",
+                                "enunciado": "No estacionamento interno de um batalhão há exatamente 28 veículos operacionais, distribuídos entre viaturas de 4 rodas e motocicletas de 2 rodas. Contando-se apenas as rodas em uso (desconsiderando estepes), obtém-se um total de 90 rodas.",
+                                "enunciadoPos": "A diferença entre a quantidade de viaturas e a quantidade de motocicletas estacionadas nesse pátio é igual a",
+                                "alternativas": [
+                                                "6.",
+                                                "8.",
+                                                "11.",
+                                                "14.",
+                                                "17."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A) 6.</strong></p>\n            <p>Montando o sistema com <strong>V</strong> (viaturas) e <strong>M</strong> (motocicletas):</p>\n            <p>1) V + M = 28 ⇒ M = 28 − V<br>\n            2) 4V + 2M = 90 (dividindo por 2: 2V + M = 45)</p>\n            <p>Subtraindo (1) de (2): (2V + M) − (V + M) = 45 − 28 ⇒ <strong>V = 17 viaturas</strong>.</p>\n            <p>Logo, M = 28 − 17 = <strong>11 motocicletas</strong>. A diferença pedida é V − M = 17 − 11 = <strong>6</strong>.</p>\n        "
+                },
+                {
+                                "numero": 10,
+                                "materia": "Raciocínio Matemático • Equações",
+                                "destino": "g3-esq",
+                                "enunciado": "Um grupo de policiais militares combinou comprar, em conjunto, uma placa comemorativa para a despedida de um sargento que passaria à reserva, no valor total de R$ 720,00, dividido igualmente entre todos. Na hora do rateio, 3 policiais não puderam participar, o que fez a cota individual de cada participante restante aumentar em R$ 12,00.",
+                                "enunciadoPos": "O número de policiais que <strong>efetivamente pagaram</strong> pela placa foi",
+                                "alternativas": [
+                                                "9.",
+                                                "10.",
+                                                "15.",
+                                                "18.",
+                                                "12."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E) 12.</strong></p>\n            <p>Seja <strong>n</strong> o número inicial de policiais. A cota inicial era 720/n e a nova cota (com n − 3 pagantes) passou a 720/(n − 3):</p>\n            <p>720/(n − 3) − 720/n = 12 (dividindo tudo por 12): 60/(n − 3) − 60/n = 1</p>\n            <p>60n − 60(n − 3) = n(n − 3) ⇒ 180 = n² − 3n ⇒ n² − 3n − 180 = 0.</p>\n            <p>Δ = (−3)² − 4(1)(−180) = 9 + 720 = 729 (√729 = 27) ⇒ n = (3 + 27)/2 = <strong>15 policiais</strong> no grupo inicial.</p>\n            <p><strong>Atenção à pegadinha final da FGV:</strong> o enunciado pede quantos <strong>efetivamente pagaram</strong>, ou seja, 15 − 3 = <strong>12 policiais</strong> (cada um pagou R$ 60,00 em vez de R$ 48,00; aumento exato de R$ 12,00).</p>\n        "
+                },
+                {
+                                "numero": 11,
+                                "materia": "Raciocínio Matemático • Regra de Três Simples",
+                                "destino": "g3-dir",
+                                "enunciado": "Uma equipe de 6 policiais militares consegue conferir e catalogar todo o acervo documental de uma seção administrativa em 15 horas de trabalho. Mantido exatamente o mesmo ritmo individual de produtividade, o comando decidiu designar 10 policiais militares para executar a mesma tarefa.",
+                                "enunciadoPos": "Com essa nova equipe, o tempo necessário para concluir todo o serviço será de",
+                                "alternativas": [
+                                                "6 horas.",
+                                                "9 horas.",
+                                                "10 horas.",
+                                                "12 horas.",
+                                                "25 horas."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B) 9 horas.</strong></p>\n            <p>Quanto <strong>maior</strong> o número de policiais trabalhando no mesmo ritmo, <strong>menor</strong> o tempo necessário. Portanto, trata-se de grandezas <strong>inversamente proporcionais</strong>:</p>\n            <p>6 × 15 = 10 × t ⇒ 90 = 10t ⇒ <strong>t = 9 horas</strong>.</p>\n            <p><strong>Distrator clássico (E):</strong> quem monta como regra de três direta faz (10 × 15)/6 = 25 horas, resultado fisicamente absurdo (mais gente levando mais tempo).</p>\n        "
+                },
+                {
+                                "numero": 12,
+                                "materia": "Raciocínio Matemático • Regra de Três Simples",
+                                "destino": "g3-dir",
+                                "enunciado": "Em uma missão de escolta rodoviária mantendo velocidade média constante, uma viatura percorre 135 km em 1 hora e 30 minutos.",
+                                "enunciadoPos": "Mantendo exatamente essa mesma velocidade média sem paradas, a distância que a viatura percorrerá em 2 horas e 20 minutos será de",
+                                "alternativas": [
+                                                "180 km.",
+                                                "195 km.",
+                                                "198 km.",
+                                                "210 km.",
+                                                "225 km."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D) 210 km.</strong></p>\n            <p>O ponto-chave aqui é converter os tempos corretamente para <strong>minutos</strong> (nunca escrever 2h20min como 2,20 horas!):</p>\n            <p>• 1 hora e 30 minutos = 60 + 30 = <strong>90 minutos</strong>.<br>\n            • 2 horas e 20 minutos = 120 + 20 = <strong>140 minutos</strong>.</p>\n            <p>Como velocidade é constante, distância e tempo são diretamente proporcionais:</p>\n            <p>135 / 90 = d / 140 ⇒ 1,5 = d / 140 ⇒ d = 1,5 × 140 = <strong>210 km</strong>.</p>\n            <p><strong>Pegadinha da letra (C):</strong> quem converte errado \"2h20min\" para 2,2 horas obtém 90 km/h × 2,2 = 198 km.</p>\n        "
+                },
+                {
+                                "numero": 13,
+                                "materia": "Raciocínio Matemático • Área",
+                                "destino": "g4-esq",
+                                "enunciado": "O piso retangular de uma sala de instrução de um quartel mede 9 metros de comprimento por 5,4 metros de largura. Esse piso será revestido integralmente com placas quadradas de porcelanato medindo 60 cm de lado, assentadas sem sobreposição e sem espaçamento considerável.",
+                                "enunciadoPos": "A quantidade exata de placas de porcelanato necessária para revestir todo o piso da sala é",
+                                "alternativas": [
+                                                "81.",
+                                                "90.",
+                                                "135.",
+                                                "150.",
+                                                "270."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C) 135.</strong></p>\n            <p>Convertendo todas as medidas para centímetros (ou todas para metros):</p>\n            <p>• Comprimento: 9 m = 900 cm ⇒ cabem 900 / 60 = <strong>15 placas</strong>.<br>\n            • Largura: 5,4 m = 540 cm ⇒ cabem 540 / 60 = <strong>9 placas</strong>.</p>\n            <p>Total de placas: 15 × 9 = <strong>135 placas</strong>.</p>\n            <p>Pela área em m²: área da sala = 9 × 5,4 = 48,6 m²; área de cada placa = 0,6 × 0,6 = 0,36 m²; 48,6 / 0,36 = <strong>135</strong>.</p>\n        "
+                },
+                {
+                                "numero": 14,
+                                "materia": "Raciocínio Matemático • Volume e Capacidade",
+                                "destino": "g4-esq",
+                                "enunciado": "O reservatório de água de uma companhia da PMPR tem formato interno de paralelepípedo reto-retângulo, com 2,5 m de comprimento, 2 m de largura e 1,8 m de altura. Em determinada manhã, constatou-se que o reservatório continha água equivalente a 70% de sua capacidade total.",
+                                "enunciadoPos": "A quantidade de litros de água que <strong>falta</strong> para encher completamente esse reservatório é igual a",
+                                "alternativas": [
+                                                "2.700 litros.",
+                                                "3.000 litros.",
+                                                "6.300 litros.",
+                                                "7.200 litros.",
+                                                "9.000 litros."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A) 2.700 litros.</strong></p>\n            <p>Calculando o volume total interno em metros cúbicos: V = 2,5 × 2 × 1,8 = <strong>9 m³</strong>.</p>\n            <p>Lembrando a equivalência fundamental <strong>1 m³ = 1.000 litros</strong>, a capacidade total é de <strong>9.000 litros</strong>.</p>\n            <p>Se 70% já estão preenchidos (6.300 litros, distrator da letra C), falta preencher <strong>30%</strong>:</p>\n            <p>0,30 × 9.000 = <strong>2.700 litros</strong>.</p>\n        "
+                },
+                {
+                                "numero": 15,
+                                "materia": "Raciocínio Matemático • Média Aritmética",
+                                "destino": "g4-dir",
+                                "enunciado": "Durante um simulado de teste de aptidão física (barra fixa), um grupo de 12 candidatos obteve média aritmética igual a 8,5 repetições. Em seguida, foram incluídos na mesma lista outros 3 candidatos que realizaram, respectivamente, 11, 13 e 12 repetições.",
+                                "enunciadoPos": "Considerando todos os 15 candidatos juntos, a nova média aritmética de repetições passou a ser igual a",
+                                "alternativas": [
+                                                "8,9.",
+                                                "9,0.",
+                                                "9,5.",
+                                                "10,2.",
+                                                "9,2."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E) 9,2.</strong></p>\n            <p>Para recalcular uma média após a entrada de novos elementos, sempre trabalhe com a <strong>soma total</strong>:</p>\n            <p>• Soma inicial dos 12 candidatos: 12 × 8,5 = <strong>102 repetições</strong>.<br>\n            • Soma dos 3 novos candidatos: 11 + 13 + 12 = <strong>36 repetições</strong>.<br>\n            • Nova soma total (15 candidatos): 102 + 36 = <strong>138 repetições</strong>.</p>\n            <p>Nova média aritmética: 138 / 15 = <strong>9,2 repetições</strong>.</p>\n            <p><strong>Erro clássico da letra (D):</strong> fazer a média das médias [(8,5 + 12) / 2 = 10,25], ignorando que os grupos têm tamanhos diferentes (12 e 3).</p>\n        "
+                },
+                {
+                                "numero": 16,
+                                "materia": "Raciocínio Matemático • Tabelas e Gráficos",
+                                "destino": "g4-dir",
+                                "enunciado": "O painel estatístico abaixo compara o número de ocorrências de furto a estabelecimentos comerciais registradas em quatro bairros de um município paranaense no 1º e no 2º semestres de determinado ano:",
+                                "itens": [
+                                                "<table style='width:100%;border-collapse:collapse;font-size:12px;margin:4px 0;color:var(--folha-texto);'><thead><tr style='border-bottom:1.5px solid var(--folha-destaque);text-align:left;'><th style='padding:5px 4px;'>Bairro</th><th style='padding:5px 4px;text-align:center;'>1º Sem.</th><th style='padding:5px 4px;text-align:center;'>2º Sem.</th><th style='padding:5px 4px;'>Comparativo</th></tr></thead><tbody><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='padding:5px 4px;font-weight:700;'>Bairro A</td><td style='text-align:center;'>80</td><td style='text-align:center;'>60</td><td style='padding:5px 4px;'><div style='height:6px;width:53%;background:#38bdf8;border-radius:3px;margin-bottom:3px;'></div><div style='height:6px;width:40%;background:#22c55e;border-radius:3px;'></div></td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='padding:5px 4px;font-weight:700;'>Bairro B</td><td style='text-align:center;'>120</td><td style='text-align:center;'>96</td><td style='padding:5px 4px;'><div style='height:6px;width:80%;background:#38bdf8;border-radius:3px;margin-bottom:3px;'></div><div style='height:6px;width:64%;background:#22c55e;border-radius:3px;'></div></td></tr><tr style='border-bottom:1px solid var(--folha-divisor-questao);'><td style='padding:5px 4px;font-weight:700;'>Bairro C</td><td style='text-align:center;'>50</td><td style='text-align:center;'>65</td><td style='padding:5px 4px;'><div style='height:6px;width:33%;background:#38bdf8;border-radius:3px;margin-bottom:3px;'></div><div style='height:6px;width:43%;background:#22c55e;border-radius:3px;'></div></td></tr><tr><td style='padding:5px 4px;font-weight:700;'>Bairro D</td><td style='text-align:center;'>150</td><td style='text-align:center;'>119</td><td style='padding:5px 4px;'><div style='height:6px;width:100%;background:#38bdf8;border-radius:3px;margin-bottom:3px;'></div><div style='height:6px;width:79%;background:#22c55e;border-radius:3px;'></div></td></tr></tbody></table><div style='font-size:10.5px;color:var(--folha-muted);margin-top:4px;'>Legenda das barras: azul = 1º semestre | verde = 2º semestre.</div>"
+                                ],
+                                "enunciadoPos": "Considerando o total consolidado dos quatro bairros, a variação do número de ocorrências do 1º para o 2º semestre representou uma",
+                                "alternativas": [
+                                                "redução de 15%.",
+                                                "redução de 17,6%.",
+                                                "redução de 20%.",
+                                                "redução de 25%.",
+                                                "redução de 60%."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A) redução de 15%.</strong></p>\n            <p>Somando os quatro bairros em cada semestre:</p>\n            <p>• <strong>Total 1º semestre:</strong> 80 + 120 + 50 + 150 = <strong>400 ocorrências</strong>.<br>\n            • <strong>Total 2º semestre:</strong> 60 + 96 + 65 + 119 = <strong>340 ocorrências</strong>.</p>\n            <p>A queda absoluta foi de 400 − 340 = <strong>60 ocorrências</strong>. Em percentual sobre o período inicial (400): 60 / 400 = <strong>0,15 = 15% de redução</strong>.</p>\n            <p><strong>Atenção aos distratores típicos da FGV:</strong> (B) divide 60 por 340 (base errada); (D) pega apenas a taxa do Bairro A (−25%); (E) confunde a queda absoluta (60) com percentual (60%).</p>\n        "
+                },
+                {
+                                "numero": 17,
+                                "materia": "Lógica Proposicional • Negação da Condicional",
+                                "destino": "g5-esq",
+                                "enunciado": "Considere a seguinte proposição lógica: \"Se a viatura sair em patrulhamento, então o rádio permanecerá ligado.\"",
+                                "enunciadoPos": "A negação lógica dessa proposição está corretamente expressa em:",
+                                "alternativas": [
+                                                "Se a viatura não sair em patrulhamento, então o rádio não permanecerá ligado.",
+                                                "Se o rádio não permanecer ligado, então a viatura não saiu em patrulhamento.",
+                                                "A viatura sai em patrulhamento e o rádio não permanece ligado.",
+                                                "A viatura não sai em patrulhamento ou o rádio permanece ligado.",
+                                                "A viatura não sai em patrulhamento e o rádio não permanece ligado."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C).</strong></p>\n            <p>A proposição dada tem estrutura condicional <strong>P → Q</strong>. Na lógica proposicional, a condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso. Por isso, sua negação lógica é <strong>P ∧ ¬Q</strong> (regra mnemônica \"MANÉ\": mantém a primeira <strong>E</strong> nega a segunda):</p>\n            <p><strong>\"A viatura sai em patrulhamento e o rádio não permanece ligado.\"</strong></p>\n            <p><strong>Por que as demais falham:</strong> (B) e (D) são <strong>equivalências</strong> da frase original (contrapositiva e disjunção equivalente), e não negações; (A) e (E) negam incorretamente ambas as partes.</p>\n        "
+                },
+                {
+                                "numero": 18,
+                                "materia": "Lógica Proposicional • Equivalência Lógica",
+                                "destino": "g5-esq",
+                                "enunciado": "Considere a proposição composta: \"Se o suspeito correu ou pulou o muro, então o alarme disparou.\"",
+                                "enunciadoPos": "Uma proposição logicamente <strong>equivalente</strong> à apresentada é:",
+                                "alternativas": [
+                                                "Se o alarme disparou, então o suspeito correu ou pulou o muro.",
+                                                "Se o suspeito não correu e não pulou o muro, então o alarme não disparou.",
+                                                "Se o alarme não disparou, então o suspeito não correu ou não pulou o muro.",
+                                                "O suspeito não correu e não pulou o muro, e o alarme disparou.",
+                                                "Se o alarme não disparou, então o suspeito não correu e não pulou o muro."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>A proposição original é <strong>(A ∨ B) → C</strong>. Aplicando a equivalência da <strong>contrapositiva</strong> (inverte-se a ordem negando ambas as partes): <strong>¬C → ¬(A ∨ B)</strong>.</p>\n            <p>Em seguida, aplicando a Lei de De Morgan em ¬(A ∨ B), o conectivo <strong>ou</strong> vira <strong>e</strong>: <strong>¬C → (¬A ∧ ¬B)</strong>.</p>\n            <p>Lendo em português: <strong>\"Se o alarme não disparou, então o suspeito não correu e não pulou o muro.\"</strong></p>\n            <p><strong>Armadilha clássica da FGV na letra (C):</strong> manter o conectivo \"ou\" ao negar a disjunção do antecedente.</p>\n        "
+                },
+                {
+                                "numero": 19,
+                                "materia": "Lógica Proposicional • Leis de De Morgan",
+                                "destino": "g5-dir",
+                                "enunciado": "Um oficial analisou o seguinte registro no livro de ocorrências: \"O relatório foi revisado pelo sargento ou o boletim não foi arquivado.\"",
+                                "enunciadoPos": "Sabendo-se que essa afirmação composta é <strong>falsa</strong>, conclui-se logicamente que é verdadeiro afirmar que",
+                                "alternativas": [
+                                                "o relatório não foi revisado pelo sargento ou o boletim foi arquivado.",
+                                                "o relatório não foi revisado pelo sargento e o boletim foi arquivado.",
+                                                "o relatório foi revisado pelo sargento e o boletim foi arquivado.",
+                                                "se o relatório não foi revisado pelo sargento, então o boletim não foi arquivado.",
+                                                "o relatório não foi revisado pelo sargento e o boletim não foi arquivado."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>Dizer que a proposição composta <strong>P ∨ ¬Q</strong> é <strong>falsa</strong> equivale a afirmar que sua <strong>negação</strong> é verdadeira.</p>\n            <p>Pela Lei de De Morgan, uma disjunção (ou) só é falsa quando <strong>ambas</strong> as parcelas são falsas: ¬(P ∨ ¬Q) ≡ <strong>¬P ∧ Q</strong>.</p>\n            <p>Logo, conclui-se com certeza que <strong>\"o relatório não foi revisado pelo sargento e o boletim foi arquivado\"</strong> (note que negar \"não foi arquivado\" gera \"foi arquivado\").</p>\n        "
+                },
+                {
+                                "numero": 20,
+                                "materia": "Lógica Proposicional • Implicação Lógica",
+                                "destino": "g5-dir",
+                                "enunciado": "Considere que todas as quatro premissas a seguir são simultaneamente verdadeiras em determinado plantão:",
+                                "itens": [
+                                                "• Premissa 1: Se chove forte, então a ponte fica interditada.",
+                                                "• Premissa 2: Se a ponte fica interditada, então a viatura usa o desvio.",
+                                                "• Premissa 3: A viatura não usa o desvio ou o trânsito na rodovia flui bem.",
+                                                "• Premissa 4: O trânsito na rodovia não fluiu bem."
+                                ],
+                                "enunciadoPos": "A partir dessas premissas verdadeiras, conclui-se <strong>necessariamente</strong> que",
+                                "alternativas": [
+                                                "choveu forte e a viatura usou o desvio.",
+                                                "a ponte ficou interditada, mas a viatura não usou o desvio.",
+                                                "não choveu forte e a viatura usou o desvio.",
+                                                "não choveu forte e a ponte não ficou interditada.",
+                                                "choveu forte, mas a ponte não ficou interditada."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>Questão clássica de argumentação dedutiva (implicação lógica) no estilo FGV, resolvida de trás para frente a partir da proposição simples:</p>\n            <p>1. Da <strong>Premissa 4</strong>, sabemos que é FALSO que \"o trânsito na rodovia flui bem\" (<strong>¬T = V</strong>).<br>\n            2. Na <strong>Premissa 3</strong> (¬D ∨ T), como T é falsa, a primeira parte precisa ser verdadeira para manter a disjunção verdadeira: logo, <strong>a viatura não usou o desvio (¬D = V)</strong>.<br>\n            3. Na <strong>Premissa 2</strong> (I → D), como D é falsa, o antecedente I também precisa ser falso (<em>Modus Tollens</em>): logo, <strong>a ponte não ficou interditada (¬I = V)</strong>.<br>\n            4. Na <strong>Premissa 1</strong> (C → I), como I é falsa, C também precisa ser falsa: logo, <strong>não choveu forte (¬C = V)</strong>.</p>\n            <p>Portanto, conclui-se necessariamente que <strong>não choveu forte e a ponte não ficou interditada</strong>.</p>\n        "
+                }
+];
+
+            const LETRAS = ["A", "B", "C", "D", "E"];
+            const respostas = {};
+            let finalizado = false;
+            let segundos = 0;
+            let timerId = null;
+
+            const elContador = document.getElementById("contador-respondidas");
+            const elBarra = document.getElementById("barra-progresso");
+            const elCronometro = document.getElementById("cronometro");
+            const elPainelRes = document.getElementById("painel-resultado");
+            const elAviso = document.getElementById("aviso-incompleto");
+            const elAvisoTexto = document.getElementById("aviso-incompleto-texto");
+            const btnFinalizar = document.getElementById("btn-finalizar-prova");
+            const btnAtalho = document.getElementById("btn-ir-finalizar");
+
+            function formatarTempo(totalSeg) {
+                const m = String(Math.floor(totalSeg / 60)).padStart(2, "0");
+                const s = String(totalSeg % 60).padStart(2, "0");
+                return m + ":" + s;
+            }
+
+            function iniciarCronometro() {
+                if (timerId) clearInterval(timerId);
+                segundos = 0;
+                elCronometro.textContent = "00:00";
+                timerId = setInterval(function () {
+                    segundos++;
+                    elCronometro.textContent = formatarTempo(segundos);
+                }, 1000);
+            }
+
+            function atualizarContador() {
+                const qtd = Object.keys(respostas).length;
+                elContador.textContent = qtd + " / " + QUESTOES.length;
+                elBarra.style.width = ((qtd / QUESTOES.length) * 100) + "%";
+            }
+
+            function criarElementoQuestao(q) {
+                const art = document.createElement("article");
+                art.className = "questao-item";
+                art.id = "questao-" + q.numero;
+
+                const numFmt = String(q.numero).padStart(2, "0");
+
+                let itensHtml = "";
+                if (q.itens && q.itens.length) {
+                    itensHtml = '<div class="questao-citacao">' +
+                        q.itens.map(function (item) { return "<div>" + item + "</div>"; }).join("") +
+                        "</div>";
+                }
+
+                let enunciadoPosHtml = q.enunciadoPos
+                    ? '<p class="questao-enunciado">' + q.enunciadoPos + "</p>"
+                    : "";
+
+                const altsHtml = q.alternativas.map(function (texto, idx) {
+                    return (
+                        '<button type="button" class="alternativa-btn" data-q="' + q.numero + '" data-idx="' + idx + '">' +
+                        '<span class="alt-letra">' + LETRAS[idx] + "</span>" +
+                        '<span class="alt-texto">' + texto + "</span>" +
+                        "</button>"
+                    );
+                }).join("");
+
+                art.innerHTML =
+                    '<div class="questao-topo">' +
+                        '<span class="questao-num">QUESTÃO ' + numFmt + "</span>" +
+                        '<span class="questao-tag-materia">' + (q.materia || "") + "</span>" +
+                        '<span class="questao-status-badge" id="badge-q-' + q.numero + '"></span>' +
+                    "</div>" +
+                    '<p class="questao-enunciado">' + q.enunciado + "</p>" +
+                    itensHtml +
+                    enunciadoPosHtml +
+                    '<div class="alternativas-lista">' + altsHtml + "</div>" +
+                    '<div class="comentario-box" id="com-q-' + q.numero + '">' +
+                        '<div class="comentario-titulo"><i class="fa-solid fa-book-open"></i> Resolução Passo a Passo • Questão Inédita Padrão FGV</div>' +
+                        q.comentario +
+                    "</div>";
+
+                return art;
+            }
+
+            function renderizarQuestoes() {
+                document.querySelectorAll(".questao-item").forEach(function (el) {
+                    el.remove();
+                });
+
+                QUESTOES.forEach(function (q) {
+                    const col = document.getElementById(q.destino);
+                    if (col) {
+                        col.appendChild(criarElementoQuestao(q));
+                    }
+                });
+
+                document.querySelectorAll(".alternativa-btn").forEach(function (btn) {
+                    btn.addEventListener("click", function () {
+                        if (finalizado) return;
+                        const numQ = Number(btn.getAttribute("data-q"));
+                        const idx = Number(btn.getAttribute("data-idx"));
+                        respostas[numQ] = idx;
+
+                        const grupoBtns = document.querySelectorAll('.alternativa-btn[data-q="' + numQ + '"]');
+                        grupoBtns.forEach(function (b) { b.classList.remove("selecionada"); });
+                        btn.classList.add("selecionada");
+
+                        elAviso.style.display = "none";
+                        atualizarContador();
+                    });
+                });
+            }
+
+            function executarCorrecao() {
+                finalizado = true;
+                if (timerId) clearInterval(timerId);
+                elAviso.style.display = "none";
+                btnFinalizar.style.display = "none";
+                btnAtalho.style.display = "none";
+                document.getElementById("area-finalizar").style.display = "none";
+
+                let acertos = 0;
+                let brancos = 0;
+                const miniGrid = document.getElementById("gabarito-mini-grid");
+                miniGrid.innerHTML = "";
+
+                QUESTOES.forEach(function (q) {
+                    const marcada = Object.prototype.hasOwnProperty.call(respostas, q.numero) ? respostas[q.numero] : null;
+                    const btns = document.querySelectorAll('.alternativa-btn[data-q="' + q.numero + '"]');
+                    const badge = document.getElementById("badge-q-" + q.numero);
+                    const com = document.getElementById("com-q-" + q.numero);
+
+                    btns.forEach(function (b) {
+                        b.disabled = true;
+                        const idx = Number(b.getAttribute("data-idx"));
+                        if (idx === q.correta) {
+                            b.classList.add("correta");
+                        } else if (marcada !== null && idx === marcada && marcada !== q.correta) {
+                            b.classList.add("incorreta");
+                        }
+                    });
+
+                    const pill = document.createElement("button");
+                    pill.type = "button";
+                    const numFmt = String(q.numero).padStart(2, "0");
+
+                    if (marcada === null) {
+                        brancos++;
+                        badge.className = "questao-status-badge branco";
+                        badge.innerHTML = '<i class="fa-regular fa-circle"></i> Em branco • Gab: ' + LETRAS[q.correta];
+                        pill.className = "gab-pill branco";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    } else if (marcada === q.correta) {
+                        acertos++;
+                        badge.className = "questao-status-badge ok";
+                        badge.innerHTML = '<i class="fa-solid fa-check"></i> Acertou';
+                        pill.className = "gab-pill ok";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    } else {
+                        badge.className = "questao-status-badge err";
+                        badge.innerHTML = '<i class="fa-solid fa-xmark"></i> Errou • Gab: ' + LETRAS[q.correta];
+                        pill.className = "gab-pill err";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    }
+
+                    pill.addEventListener("click", function () {
+                        const alvo = document.getElementById("questao-" + q.numero);
+                        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+                    });
+                    miniGrid.appendChild(pill);
+
+                    com.classList.add("visivel");
+                });
+
+                const pct = Math.round((acertos / QUESTOES.length) * 100);
+                const elAcertos = document.getElementById("res-acertos");
+                const elPct = document.getElementById("res-percentual");
+                const elBranco = document.getElementById("res-branco");
+                const elTempo = document.getElementById("res-tempo");
+                const elMsg = document.getElementById("res-mensagem");
+
+                elAcertos.textContent = acertos + " / " + QUESTOES.length;
+                elPct.textContent = pct + "%";
+                elPct.className = "res-card-valor " + (pct >= 60 ? "aprovado" : "atencao");
+                elBranco.textContent = brancos;
+                elTempo.textContent = formatarTempo(segundos);
+
+                if (pct >= 80) {
+                    elMsg.textContent = "Nível competitivo no padrão FGV! Revise os comentários das questões em que teve dúvida para manter a precisão.";
+                } else if (pct >= 60) {
+                    elMsg.textContent = "Bom ritmo de treino! Aproveite os comentários abaixo para fixar os cálculos, as conversões de medidas, as equivalências lógicas e as pegadinhas típicas da FGV.";
+                } else {
+                    elMsg.textContent = "Hora de reforçar a matéria! Leia cada comentário abaixo com atenção para mapear os pontos que a FGV mais cobra.";
+                }
+
+                elPainelRes.style.display = "block";
+                elPainelRes.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+
+            function tentarFinalizar() {
+                if (finalizado) return;
+                const respondidas = Object.keys(respostas).length;
+                const faltam = QUESTOES.length - respondidas;
+                if (faltam > 0) {
+                    elAvisoTexto.innerHTML =
+                        "<strong>Atenção:</strong> você deixou <strong>" + faltam +
+                        (faltam === 1 ? " questão</strong> em branco." : " questões</strong> em branco.") +
+                        " No dia da prova não há penalidade por chute. Deseja revisar antes de corrigir?";
+                    elAviso.style.display = "block";
+                    elAviso.scrollIntoView({ behavior: "smooth", block: "center" });
+                } else {
+                    executarCorrecao();
+                }
+            }
+
+            function refazerBloco() {
+                finalizado = false;
+                Object.keys(respostas).forEach(function (k) { delete respostas[k]; });
+                elPainelRes.style.display = "none";
+                elAviso.style.display = "none";
+                document.getElementById("area-finalizar").style.display = "block";
+                btnFinalizar.style.display = "inline-flex";
+                btnAtalho.style.display = "inline-flex";
+                renderizarQuestoes();
+                atualizarContador();
+                iniciarCronometro();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+
+            btnFinalizar.addEventListener("click", tentarFinalizar);
+            btnAtalho.addEventListener("click", function () {
+                document.getElementById("area-finalizar").scrollIntoView({ behavior: "smooth", block: "center" });
+            });
+            document.getElementById("btn-confirmar-corrigir").addEventListener("click", executarCorrecao);
+            document.getElementById("btn-voltar-revisar").addEventListener("click", function () {
+                elAviso.style.display = "none";
+                for (let i = 0; i < QUESTOES.length; i++) {
+                    const numQ = QUESTOES[i].numero;
+                    if (!Object.prototype.hasOwnProperty.call(respostas, numQ)) {
+                        const alvo = document.getElementById("questao-" + numQ);
+                        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "center" });
+                        break;
+                    }
+                }
+            });
+            document.getElementById("btn-refazer-topo").addEventListener("click", refazerBloco);
+
+            renderizarQuestoes();
+            atualizarContador();
+            iniciarCronometro();
+
+            // ======================================================================
+            // PROTOCOLO RED TEAM: PROTEÇÃO INTEGRAL DO CONTEÚDO INÉDITO
+            // ======================================================================
+            const msgSeg = "🔒 PROTOCOLO DE SEGURANÇA:\nEsta ação não é permitida na plataforma Método Missão. Este simulado é 100% inédito e protegido por direitos autorais (Lei nº 9.610/98).";
+
+            document.addEventListener("contextmenu", function (e) {
+                e.preventDefault();
+                alert(msgSeg);
+            });
+
+            document.addEventListener("keydown", function (e) {
+                const k = (e.key || "").toLowerCase();
+                if (
+                    e.key === "F12" ||
+                    (e.ctrlKey && e.shiftKey && (k === "i" || k === "j" || k === "c")) ||
+                    (e.ctrlKey && (k === "u" || k === "s" || k === "c" || k === "p"))
+                ) {
+                    e.preventDefault();
+                    alert(msgSeg);
+                    return false;
+                }
+            });
+
+            document.addEventListener("keyup", function (e) {
+                if (e.key === "PrintScreen" || e.keyCode === 44) {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText("Conteúdo Protegido por Direitos Autorais - Método Missão 2026").catch(function () {});
+                    }
+                    alert(msgSeg);
+                }
+            });
+
+            window.addEventListener("blur", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "blur(15px)";
+            });
+
+            window.addEventListener("focus", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "none";
+            });
+
+            document.addEventListener("selectstart", function (e) {
+                const tag = e.target && e.target.tagName;
+                if (tag !== "INPUT" && tag !== "TEXTAREA") {
+                    e.preventDefault();
+                }
+            });
+
+            document.addEventListener("dragstart", function (e) {
+                e.preventDefault();
+            });
+
+            document.addEventListener("copy", function (e) {
+                e.preventDefault();
+                if (e.clipboardData) {
+                    e.clipboardData.setData("text/plain", "Conteúdo Protegido por Direitos Autorais - Método Missão (metodomissao.com)");
+                }
+            });
+
+            document.addEventListener("cut", function (e) {
+                e.preventDefault();
+            });
+
+            document.addEventListener("visibilitychange", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = document.hidden ? "blur(15px)" : "none";
+            });
+
+            window.addEventListener("pageshow", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "none";
+            });
+
+        })();
+    </script>
+    <script src="protecao-simulado.js"></script>
+</body>
+
+</html>
