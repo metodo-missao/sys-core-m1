@@ -208,7 +208,7 @@
                                 modulo: "Conhecimentos Gerais",
                                 disciplina: "Língua Portuguesa",
                                 peso: "12 questões no edital • Bloco de 20 questões",
-                                topicos: "Significado global, relações intratextuais e intertextuais, recursos gramaticais e semânticos, gêneros verbais e não verbais (charges, tiras e infográficos), hierarquia argumentativa, implícitos, vozes no texto, fato vs. opinião, coesão, norma padrão e variedades linguísticas.",
+                                topicos: "Compreensão e interpretação geral de textos (ideia principal, ideias secundárias e informações implícitas), relação entre trechos do mesmo texto e diálogo com outros textos (intertextualidade), identificação da tese, dos argumentos, das vozes citadas e da diferença entre fato e opinião. Leitura de textos verbais e visuais (charges, tirinhas, quadrinhos, gráficos e infográficos), sentido de palavras e expressões no contexto, uso de conectivos e pronomes na coesão (causa, consequência, oposição e restrição), variedades linguísticas (formal, informal e regional) e domínio da norma padrão escrita: ortografia, pontuação, concordância e regência.",
                                 simulado: "Liberado agora • Gerais • Bloco 1 (Q01 a Q20)",
                                 arquivo: "simulado-pmpr-bloco1-portugues.html",
                                 liberado: true
