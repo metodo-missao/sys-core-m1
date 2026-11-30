@@ -185,9 +185,11 @@
                     titulo: "PMPR • SOLDADO (PR)",
                     status: "Pré-Edital",
                     classeStatus: "status-pre",
-                    detalhesHtml: "<strong>1.000 vagas</strong> autorizadas • Banca: <strong>A definir</strong>",
-                    textoAcao: "Simulados em breve",
-                    liberado: false,
+                    detalhesHtml: "<strong>1.000 vagas</strong> autorizadas • Banca: <strong>FGV</strong>",
+                    textoAcao: "Acessar Mini Simulados Gratuitos →",
+                    liberado: true,
+                    corBordaMenu: "var(--cor-ouro)",
+                    tituloMenu: "1º Mini Simulado Gratuito PMPR (Soldado • FGV) | Blocos de 20 Questões",
                     fundo: "img/fundos/parana.jpg",
                     fundoFallback: "img/fundos/parana.png",
                     altFundo: "Polícia Militar do Paraná",
@@ -196,7 +198,120 @@
                     brasaoFallback: "img/brasoes/pmpr.svg",
                     altBrasao: "Brasão Oficial da Polícia Militar do Paraná",
                     classeBrasao: "ajuste-pmpr",
-                    blocos: []
+                    mapeamentoAnalitico: {
+                        titulo: "Raio-X Analítico do Edital PMPR (Banca FGV)",
+                        subtitulo: "Veja o conteúdo programático das disciplinas e o bloco de 20 questões de cada matéria",
+                        rodape: "Base programática: Edital nº 01/2025 (Soldado PMPR, 60 questões) adaptado ao estilo da banca confirmada FGV.",
+                        materias: [
+                            {
+                                bloco: "basicas",
+                                modulo: "Conhecimentos Gerais",
+                                disciplina: "Língua Portuguesa",
+                                peso: "12 questões no edital • Bloco de 20 questões",
+                                topicos: "Significado global, relações intratextuais e intertextuais, recursos gramaticais e semânticos, gêneros verbais e não verbais (charges, tiras e infográficos), hierarquia argumentativa, implícitos, vozes no texto, fato vs. opinião, coesão, norma padrão e variedades linguísticas.",
+                                simulado: "Liberado agora • Gerais • Bloco 1 (Q01 a Q20)",
+                                arquivo: "simulado-pmpr-bloco1-portugues.html",
+                                liberado: true
+                            },
+                            {
+                                bloco: "basicas",
+                                modulo: "Conhecimentos Gerais",
+                                disciplina: "Raciocínio Matemático",
+                                peso: "07 questões no edital • Bloco de 20 questões",
+                                topicos: "Problemas numéricos, porcentagem, conjuntos e contagem, sistemas, equações, regra de três simples, área, volume e capacidade, média, leitura de tabelas e gráficos, e lógica proposicional (proposições, conectivos, equivalência e implicação).",
+                                simulado: "Em breve • Gerais • Bloco 2 (Q01 a Q20)",
+                                liberado: false
+                            },
+                            {
+                                bloco: "basicas",
+                                modulo: "Conhecimentos Gerais",
+                                disciplina: "Noções de Informática",
+                                peso: "07 questões no edital • Bloco de 20 questões",
+                                topicos: "Operação de arquivos em Windows 10/11 e Linux Ubuntu 20+, navegadores (Firefox, Chrome e Edge), e-mail, redes internas, LibreOffice Writer e Calc (7.5+), periféricos, smartphones Android e segurança da informação (malwares, phishing, ransomware e engenharia social).",
+                                simulado: "Em breve • Gerais • Bloco 3 (Q01 a Q20)",
+                                liberado: false
+                            },
+                            {
+                                bloco: "basicas",
+                                modulo: "Conhecimentos Gerais",
+                                disciplina: "História (Brasil e Paraná)",
+                                peso: "07 questões no edital • Bloco de 20 questões",
+                                topicos: "Brasil Colônia (ocupação do Paraná e Família Real), Brasil Império (tropeirismo, café, emancipação do Paraná e ciclo da erva-mate), Brasil República (Guerra do Contestado, coronelismo, Era Vargas, regime militar, abertura e Nova República/CF 88).",
+                                simulado: "Em breve • Gerais • Bloco 4 (Q01 a Q20)",
+                                liberado: false
+                            },
+                            {
+                                bloco: "basicas",
+                                modulo: "Conhecimentos Gerais",
+                                disciplina: "Geografia (Paraná, Brasil e Mundo)",
+                                peso: "07 questões no edital • Bloco de 20 questões",
+                                topicos: "Demografia e migrações, estrutura produtiva, industrialização, agronegócio, urbanização e estrutura fundiária, formação territorial, federalismo, fronteiras, geopolítica e globalização, cartografia, escalas, coordenadas, projeções, GPS e sensoriamento remoto.",
+                                simulado: "Em breve • Gerais • Bloco 5 (Q01 a Q20)",
+                                liberado: false
+                            },
+                            {
+                                bloco: "especificas",
+                                modulo: "Conhecimentos Específicos • Bloco 1",
+                                disciplina: "Constituição Federal e Direitos Humanos",
+                                peso: "Parte I das Específicas • Bloco de 20 questões",
+                                topicos: "CF/88 (Princípios Fundamentais, Direitos Individuais e Coletivos, Nacionalidade, Direitos Políticos, Administração Pública, Militares dos Estados, Justiça Militar e Estadual, Forças Armadas e Segurança Pública), DUDH/1948, Pacto de São José da Costa Rica e Resolução ONU nº 34/169.",
+                                simulado: "Em breve • Específicas • Bloco 1 (Q01 a Q20)",
+                                liberado: false
+                            },
+                            {
+                                bloco: "especificas",
+                                modulo: "Conhecimentos Específicos • Bloco 2",
+                                disciplina: "Legislação Extravagante e Institucional PMPR",
+                                peso: "Parte II das Específicas • Bloco de 20 questões",
+                                topicos: "11 leis penais/especiais (Hediondos, Tortura, Desarmamento, Drogas, Orcrim, Abuso de Autoridade, Idoso, Racismo, Igualdade Racial, Maria da Penha e ECA) + Lei Orgânica Nacional das PMs (14.751/23), Código da PMPR (Lei PR 1.943/54) e Regulamento de Ética (Dec. PR 5.075/98).",
+                                simulado: "Em breve • Específicas • Bloco 2 (Q01 a Q20)",
+                                liberado: false
+                            }
+                        ]
+                    },
+                    blocos: [
+                        {
+                            titulo: "Gerais • Bloco 1: Língua Portuguesa (Q01 a Q20)",
+                            arquivo: "simulado-pmpr-bloco1-portugues.html",
+                            cor: "var(--cor-sucesso)"
+                        },
+                        {
+                            titulo: "Gerais • Bloco 2: Raciocínio Matemático (Q01 a Q20)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Gerais • Bloco 3: Noções de Informática (Q01 a Q20)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Gerais • Bloco 4: História • Brasil e Paraná (Q01 a Q20)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Gerais • Bloco 5: Geografia • Paraná, Brasil e Mundo (Q01 a Q20)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Específicas • Bloco 1: Constituição Federal e Direitos Humanos (Q01 a Q20)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Específicas • Bloco 2: Legislação Extravagante e Institucional PMPR (Q01 a Q20)",
+                            emBreve: true
+                        },
+                        {
+                            separador: true,
+                            titulo: "Série Pré-Edital Premium • Próximos Mini Simulados Inéditos PMPR (Padrão FGV)"
+                        },
+                        {
+                            titulo: "2º Mini Simulado Completo PMPR • Conhecimentos Gerais e Específicos (FGV)",
+                            premium: true
+                        },
+                        {
+                            titulo: "3º Mini Simulado Completo PMPR • Revisão Estratégica FGV",
+                            premium: true
+                        }
+                    ]
                 }
             ]
         },
