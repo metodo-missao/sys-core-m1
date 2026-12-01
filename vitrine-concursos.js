@@ -525,6 +525,10 @@
                 const styleCat = document.createElement("style");
                 styleCat.id = "mm-vitrine-categorias-css";
                 styleCat.textContent =
+                    ".secao-vitrine{width:100% !important;max-width:820px !important;margin-left:auto !important;margin-right:auto !important;}" +
+                    "#slot-vitrine-base.mm-cards-base{max-width:820px !important;margin-left:auto !important;margin-right:auto !important;}" +
+                    "#slot-vitrine-base.mm-cards-base .card-acao-moderno{max-width:none !important;}" +
+                    ".area-aluno.area-aluno-logado{max-width:820px !important;}" +
                     "#mm-vitrine-categorias{width:100%;display:flex;flex-direction:column;gap:14px;margin-top:6px;}" +
                     ".mm-cat-bloco{width:100%;scroll-margin-top:18px;}" +
                     ".mm-cat-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;" +
@@ -622,12 +626,13 @@
                     ".mm-mapa-dot.ativo{width:20px;background:#ffca28;}" +
                     ".mm-mapa-rodape{margin-top:11px;padding-top:9px;border-top:1px solid rgba(148,163,184,0.18);" +
                     "font-size:11px;color:#94a3b8;text-align:center;line-height:1.4;}" +
-                    ".mm-cat-submenus .secao-topicos{width:100%;max-width:620px;margin-left:auto;margin-right:auto;box-sizing:border-box;}" +
+                    ".mm-cat-submenus .secao-topicos{width:100%;max-width:100%;margin-left:auto;margin-right:auto;box-sizing:border-box;}" +
                     ".mm-cat-submenus .lista-aulas{display:flex !important;flex-direction:column !important;grid-template-columns:1fr !important;gap:12px !important;}" +
                     ".mm-cat-submenus .aula-item{display:flex !important;flex-direction:row !important;align-items:center !important;justify-content:space-between !important;gap:14px !important;width:100% !important;box-sizing:border-box !important;}" +
                     ".mm-cat-submenus .aula-item>span:first-child{flex:1;min-width:0;text-align:left;line-height:1.45;}" +
                     ".mm-cat-submenus .seta-iniciar{white-space:nowrap;flex-shrink:0;}" +
                     "@media(min-width:681px){.mm-cat-conteudo .vitrine-grid.mm-grid-unico{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}}" +
+                    "@media(min-width:900px){.secao-vitrine .medalhao-brasao{width:100px !important;height:100px !important;}.secao-vitrine .capa-marca{font-size:1.25rem !important;letter-spacing:2px !important;}.secao-vitrine .card-titulo{font-size:1.1rem !important;}}" +
                     "@media(max-width:600px){.mm-cat-btn{padding:12px 14px;}.mm-cat-titulo{font-size:13.2px;letter-spacing:0.6px;}" +
                     ".mm-cat-badge{font-size:10px;padding:3px 7px;}" +
                     ".mm-mapa-toggle{padding:11px 12px;}.mm-mapa-pill-ver{display:none;}.mm-mapa-dica{display:none;}" +
