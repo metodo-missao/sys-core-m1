@@ -307,7 +307,7 @@
                         },
                         {
                             separador: true,
-                            titulo: "Acesso Exclusivo Premium • Conhecimentos Específicos e Série Pré-Edital PMPR"
+                            titulo: "Acesso Exclusivo Premium • Conhecimentos Específicos (1º Mini Simulado)"
                         },
                         {
                             titulo: "Específicas • Bloco 1: Constituição Federal e Direitos Humanos (Q01 a Q20 • Inéditas Padrão FGV)",
@@ -320,11 +320,27 @@
                             premium: true
                         },
                         {
-                            titulo: "2º Mini Simulado Completo PMPR • Conhecimentos Gerais e Específicos (Inéditas FGV)",
+                            separador: true,
+                            titulo: "Série Pós-Edital Premium • Mais 5 Simulados Completos até a Prova (Padrão FGV)"
+                        },
+                        {
+                            titulo: "2º Mini Simulado Completo PMPR • Conhecimentos Gerais e Específicos (140 Questões • Pós-Edital • Inéditas FGV)",
                             premium: true
                         },
                         {
-                            titulo: "3º Mini Simulado Completo PMPR • Revisão Estratégica (Inéditas FGV)",
+                            titulo: "3º Mini Simulado Completo PMPR • Conhecimentos Gerais e Específicos (140 Questões • Pós-Edital • Inéditas FGV)",
+                            premium: true
+                        },
+                        {
+                            titulo: "4º Mini Simulado Completo PMPR • Conhecimentos Gerais e Específicos (140 Questões • Pós-Edital • Inéditas FGV)",
+                            premium: true
+                        },
+                        {
+                            titulo: "5º Mini Simulado Completo PMPR • Conhecimentos Gerais e Específicos (140 Questões • Pós-Edital • Inéditas FGV)",
+                            premium: true
+                        },
+                        {
+                            titulo: "6º Mini Simulado Completo PMPR • Conhecimentos Gerais e Específicos (140 Questões • Pós-Edital • Inéditas FGV)",
                             premium: true
                         }
                     ]
