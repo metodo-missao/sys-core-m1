@@ -1024,10 +1024,198 @@
             color: rgba(2, 17, 46, 0.24);
         }
 
+
+        /* ==========================================================================
+           PORTÃO DE ACESSO EXCLUSIVO PREMIUM (BLOQUEIA ACESSO DIRETO VIA URL)
+           ========================================================================== */
+        #simulador-container {
+            display: none;
+        }
+
+        #mm-premium-gate {
+            position: relative;
+            z-index: 10;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+        }
+
+        .mm-gate-card {
+            width: 100%;
+            max-width: 540px;
+            padding: 32px 26px 28px;
+            border-radius: 16px;
+            background: linear-gradient(160deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.5);
+            box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            text-align: center;
+        }
+
+        .mm-gate-marca {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            color: #ffffff;
+            margin-bottom: 18px;
+        }
+
+        .mm-gate-marca i,
+        .mm-gate-marca span {
+            color: #ffca28;
+        }
+
+        .mm-gate-icone {
+            width: 62px;
+            height: 62px;
+            margin: 0 auto 16px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 202, 40, 0.14);
+            border: 1.5px solid rgba(255, 202, 40, 0.55);
+            color: #ffca28;
+            font-size: 25px;
+            box-shadow: 0 0 24px rgba(255, 202, 40, 0.22);
+        }
+
+        .mm-gate-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #ffca28;
+            background: rgba(255, 202, 40, 0.12);
+            border: 1px solid rgba(255, 202, 40, 0.4);
+            margin-bottom: 12px;
+        }
+
+        .mm-gate-titulo {
+            font-size: 20px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.3;
+            margin-bottom: 10px;
+        }
+
+        .mm-gate-texto {
+            font-size: 13.8px;
+            line-height: 1.58;
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .mm-gate-email {
+            font-size: 12px;
+            color: #94a3b8;
+            margin: -10px 0 18px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            background: rgba(2, 12, 34, 0.65);
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            word-break: break-word;
+        }
+
+        .mm-gate-acoes {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .mm-gate-btn-ouro {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: 11px;
+            border: none;
+            background: linear-gradient(135deg, #ffe082 0%, #ffca28 50%, #ffa000 100%);
+            color: #02112e;
+            font-size: 13.5px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: 0 8px 22px rgba(255, 202, 40, 0.3);
+            transition: transform 0.15s ease, filter 0.15s ease;
+        }
+
+        .mm-gate-btn-ouro:hover {
+            transform: translateY(-1px);
+            filter: brightness(1.05);
+        }
+
+        .mm-gate-btn-sec {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 18px;
+            border-radius: 11px;
+            border: 1.5px solid rgba(255, 255, 255, 0.24);
+            background: rgba(255, 255, 255, 0.04);
+            color: #f1f5f9;
+            font-size: 13px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .mm-gate-btn-sec:hover {
+            border-color: #ffca28;
+            color: #ffca28;
+        }
+
+        .mm-gate-voltar {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 8px;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+        .mm-gate-voltar:hover {
+            color: #ffca28;
+        }
+
     </style>
 </head>
 
 <body>
+
+    <!-- PORTÃO DE VERIFICAÇÃO PREMIUM (LIBERADO AUTOMATICAMENTE PARA ASSINANTES) -->
+    <div id="mm-premium-gate" role="region" aria-live="polite">
+        <div class="mm-gate-card" id="mm-gate-conteudo">
+            <div class="mm-gate-marca">
+                <i class="fa-solid fa-shield-halved"></i>
+                MÉTODO <span>MISSÃO</span>
+            </div>
+            <div class="mm-gate-icone">
+                <i class="fa-solid fa-spinner fa-spin"></i>
+            </div>
+            <div class="mm-gate-badge">Acesso Exclusivo Premium</div>
+            <h1 class="mm-gate-titulo">Verificando seu acesso Premium...</h1>
+            <p class="mm-gate-texto">Aguarde um instante enquanto validamos sua assinatura na plataforma Método Missão.</p>
+        </div>
+    </div>
 
     <div id="simulador-container">
 
@@ -1104,7 +1292,11 @@
             <div class="gabarito-mini-grid" id="gabarito-mini-grid"></div>
 
             <div class="res-acoes">
-                <button type="button" id="btn-refazer-topo" class="btn-ouro">
+                <a href="simulado-pmpr-especificas-bloco2.html" class="btn-ouro">
+                    <i class="fa-solid fa-forward-step"></i>
+                    <span>Avançar para Específicas • Bloco 2</span>
+                </a>
+                <button type="button" id="btn-refazer-topo" class="btn-secundario">
                     <i class="fa-solid fa-rotate-right"></i>
                     <span>Refazer Específicas • Bloco 1 (CF/88 e DH)</span>
                 </button>
@@ -1131,7 +1323,7 @@
                 </div>
                 <div class="cabecalho-prova">
                     <div class="cabecalho-prova-linha1">
-                        <span>MINI SIMULADO PRÉ-EDITAL • QUESTÕES 100% INÉDITAS (PADRÃO FGV)</span>
+                        <span>EXCLUSIVO PLANO PREMIUM • QUESTÕES 100% INÉDITAS (PADRÃO FGV)</span>
                         <span>POLÍCIA MILITAR DO PARANÁ (PMPR)</span>
                     </div>
                     <h1>Conhecimentos Específicos • Bloco 1: Constituição Federal e Direitos Humanos (Questões 01 a 20)</h1>
@@ -1272,6 +1464,7 @@
 
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
     <script>
         (function () {
             // ======================================================================
@@ -1889,9 +2082,96 @@
             });
             document.getElementById("btn-refazer-topo").addEventListener("click", refazerBloco);
 
-            renderizarQuestoes();
-            atualizarContador();
-            iniciarCronometro();
+            function iniciarSimuladoLiberado() {
+                const elGate = document.getElementById("mm-premium-gate");
+                const elSim = document.getElementById("simulador-container");
+                if (elGate) elGate.style.display = "none";
+                if (elSim) elSim.style.display = "block";
+                renderizarQuestoes();
+                atualizarContador();
+                iniciarCronometro();
+            }
+
+            function exibirBloqueioPremium(estado, emailUsuario) {
+                const elCard = document.getElementById("mm-gate-conteudo");
+                if (!elCard) return;
+
+                if (estado === "gratuito") {
+                    elCard.innerHTML =
+                        '<div class="mm-gate-marca"><i class="fa-solid fa-shield-halved"></i>MÉTODO <span>MISSÃO</span></div>' +
+                        '<div class="mm-gate-icone"><i class="fa-solid fa-crown"></i></div>' +
+                        '<div class="mm-gate-badge">Conteúdo Exclusivo Premium</div>' +
+                        '<h1 class="mm-gate-titulo">Acesso Restrito aos Alunos Premium</h1>' +
+                        '<p class="mm-gate-texto">O simulado <strong>Específicas • Bloco 1 (CF/88 e Direitos Humanos)</strong> da PMPR é liberado exclusivamente para assinantes do Plano Premium.</p>' +
+                        '<div class="mm-gate-email">Conectado como: <strong>' + emailUsuario + '</strong> • Plano atual: Gratuito</div>' +
+                        '<div class="mm-gate-acoes">' +
+                            '<a href="acesso-premium.html" class="mm-gate-btn-ouro"><i class="fa-solid fa-crown"></i><span>Desbloquear Acesso Premium</span></a>' +
+                            '<a href="index.html" class="mm-gate-btn-sec"><i class="fa-solid fa-arrow-left"></i><span>Voltar aos Simulados Gratuitos</span></a>' +
+                        '</div>';
+                } else if (estado === "erro") {
+                    elCard.innerHTML =
+                        '<div class="mm-gate-marca"><i class="fa-solid fa-shield-halved"></i>MÉTODO <span>MISSÃO</span></div>' +
+                        '<div class="mm-gate-icone"><i class="fa-solid fa-wifi"></i></div>' +
+                        '<div class="mm-gate-badge">Verificação Indisponível</div>' +
+                        '<h1 class="mm-gate-titulo">Não foi possível validar sua assinatura</h1>' +
+                        '<p class="mm-gate-texto">Verifique sua conexão com a internet e tente novamente para acessar o conteúdo Premium.</p>' +
+                        '<div class="mm-gate-acoes">' +
+                            '<button type="button" onclick="window.location.reload()" class="mm-gate-btn-ouro"><i class="fa-solid fa-rotate-right"></i><span>Tentar Novamente</span></button>' +
+                            '<a href="index.html" class="mm-gate-btn-sec"><i class="fa-solid fa-arrow-left"></i><span>Voltar ao Início</span></a>' +
+                        '</div>';
+                } else {
+                    elCard.innerHTML =
+                        '<div class="mm-gate-marca"><i class="fa-solid fa-shield-halved"></i>MÉTODO <span>MISSÃO</span></div>' +
+                        '<div class="mm-gate-icone"><i class="fa-solid fa-lock"></i></div>' +
+                        '<div class="mm-gate-badge">Conteúdo Exclusivo Premium</div>' +
+                        '<h1 class="mm-gate-titulo">Acesso Restrito aos Alunos Premium</h1>' +
+                        '<p class="mm-gate-texto">O simulado <strong>Específicas • Bloco 1 (CF/88 e Direitos Humanos)</strong> da PMPR (questões inéditas no padrão FGV) é exclusivo para assinantes do Plano Premium. Faça login se já é assinante ou libere seu acesso agora.</p>' +
+                        '<div class="mm-gate-acoes">' +
+                            '<a href="acesso-premium.html" class="mm-gate-btn-ouro"><i class="fa-solid fa-crown"></i><span>Assinar Plano Premium</span></a>' +
+                            '<a href="login.html" class="mm-gate-btn-sec"><i class="fa-solid fa-right-to-bracket"></i><span>Já sou Premium • Fazer Login</span></a>' +
+                            '<a href="index.html" class="mm-gate-voltar"><i class="fa-solid fa-arrow-left"></i><span>Voltar aos Simulados Gratuitos</span></a>' +
+                        '</div>';
+                }
+            }
+
+            async function verificarAcessoPremium() {
+                try {
+                    if (!window.supabase || !window.supabase.createClient) {
+                        exibirBloqueioPremium("erro");
+                        return;
+                    }
+                    const cliente = window.supabase.createClient(
+                        "https://kulaumnlntcepiikqpts.supabase.co",
+                        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt1bGF1bW5sbnRjZXBpaWtxcHRzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQzNDU2NDMsImV4cCI6MjA5OTkyMTY0M30.GFPptPiuy1TEao-_n_GQVlfvX7R4gDwTaY8h1ZxU76s"
+                    );
+                    const sessaoResp = await cliente.auth.getSession();
+                    const sessao = sessaoResp && sessaoResp.data && sessaoResp.data.session;
+                    if (!sessao || !sessao.user) {
+                        exibirBloqueioPremium("visitante");
+                        return;
+                    }
+                    const perfilResp = await cliente
+                        .from("profiles")
+                        .select("plano")
+                        .eq("id", sessao.user.id)
+                        .single();
+                    if (perfilResp.error) {
+                        exibirBloqueioPremium("erro");
+                        return;
+                    }
+                    const plano = perfilResp.data && perfilResp.data.plano ? String(perfilResp.data.plano).toLowerCase() : "gratuito";
+                    if (plano === "premium") {
+                        iniciarSimuladoLiberado();
+                    } else {
+                        exibirBloqueioPremium("gratuito", sessao.user.email || "");
+                    }
+                } catch (err) {
+                    console.error("MM-GATE erro:", err);
+                    exibirBloqueioPremium("erro");
+                }
+            }
+
+            verificarAcessoPremium();
 
             // ======================================================================
             // PROTOCOLO RED TEAM: PROTEÇÃO INTEGRAL DO CONTEÚDO INÉDITO

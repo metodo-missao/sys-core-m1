@@ -186,10 +186,10 @@
                     status: "Pré-Edital",
                     classeStatus: "status-pre",
                     detalhesHtml: "<strong>1.000 vagas</strong> autorizadas • Banca: <strong>FGV</strong>",
-                    textoAcao: "Acessar Mini Simulados Gratuitos →",
+                    textoAcao: "Acessar Mini Simulados (5 Blocos Gratuitos) →",
                     liberado: true,
                     corBordaMenu: "var(--cor-ouro)",
-                    tituloMenu: "1º Mini Simulado Gratuito PMPR (Questões Inéditas • Padrão FGV) | Blocos de 20 Questões",
+                    tituloMenu: "1º Mini Simulado PMPR (Questões Inéditas • Padrão FGV) | 5 Gerais Gratuitos + 2 Específicos Premium",
                     fundo: "img/fundos/parana.jpg",
                     fundoFallback: "img/fundos/parana.png",
                     altFundo: "Polícia Militar do Paraná",
@@ -259,9 +259,11 @@
                                 disciplina: "Constituição Federal e Direitos Humanos",
                                 peso: "Parte I das Específicas • Bloco de 20 questões",
                                 topicos: "Constituição Federal de 1988 nos pontos cobrados pelo edital (Princípios Fundamentais, Direitos Individuais e Coletivos, Nacionalidade, Direitos Políticos, Administração Pública, Militares dos Estados, Tribunais e Juízes Militares e Estaduais, Forças Armadas e Segurança Pública), somada à Declaração Universal dos Direitos Humanos (1948), ao Pacto de São José da Costa Rica (arts. 1º ao 32) e ao Código de Conduta da ONU para encarregados da aplicação da lei (Resolução nº 34/169).",
-                                simulado: "Liberado agora • Específicas • Bloco 1 (Q01 a Q20)",
+                                simulado: "Exclusivo Plano Premium • Específicas • Bloco 1 (Q01 a Q20)",
+                                simuladoPremium: "Liberado no seu Plano Premium • Específicas • Bloco 1 (Q01 a Q20)",
                                 arquivo: "simulado-pmpr-especificas-bloco1.html",
-                                liberado: true
+                                liberado: false,
+                                premium: true
                             },
                             {
                                 bloco: "especificas",
@@ -269,9 +271,11 @@
                                 disciplina: "Legislação Extravagante e Institucional PMPR",
                                 peso: "Parte II das Específicas • Bloco de 20 questões",
                                 topicos: "As 11 leis penais e especiais do edital (Crimes Hediondos, Tortura, Estatuto do Desarmamento, Lei de Drogas, Organizações Criminosas, Abuso de Autoridade, Estatuto da Pessoa Idosa, Crimes de Racismo, Estatuto da Igualdade Racial, Lei Maria da Penha e pontos selecionados do ECA), além da Legislação Institucional: Lei Orgânica Nacional das PMs (Lei nº 14.751/2023), Código da PMPR (Lei Estadual nº 1.943/1954) e Regulamento de Ética dos Militares Estaduais (Decreto nº 5.075/1998).",
-                                simulado: "Liberado agora • Específicas • Bloco 2 (Q01 a Q20)",
+                                simulado: "Exclusivo Plano Premium • Específicas • Bloco 2 (Q01 a Q20)",
+                                simuladoPremium: "Liberado no seu Plano Premium • Específicas • Bloco 2 (Q01 a Q20)",
                                 arquivo: "simulado-pmpr-especificas-bloco2.html",
-                                liberado: true
+                                liberado: false,
+                                premium: true
                             }
                         ]
                     },
@@ -302,18 +306,18 @@
                             cor: "var(--cor-sucesso)"
                         },
                         {
+                            separador: true,
+                            titulo: "Acesso Exclusivo Premium • Conhecimentos Específicos e Série Pré-Edital PMPR"
+                        },
+                        {
                             titulo: "Específicas • Bloco 1: Constituição Federal e Direitos Humanos (Q01 a Q20 • Inéditas Padrão FGV)",
                             arquivo: "simulado-pmpr-especificas-bloco1.html",
-                            cor: "var(--cor-sucesso)"
+                            premium: true
                         },
                         {
                             titulo: "Específicas • Bloco 2: Legislação Extravagante e Institucional PMPR (Q01 a Q20 • Inéditas Padrão FGV)",
                             arquivo: "simulado-pmpr-especificas-bloco2.html",
-                            cor: "var(--cor-sucesso)"
-                        },
-                        {
-                            separador: true,
-                            titulo: "Série Pré-Edital Premium • Próximos Mini Simulados Inéditos PMPR (Padrão FGV)"
+                            premium: true
                         },
                         {
                             titulo: "2º Mini Simulado Completo PMPR • Conhecimentos Gerais e Específicos (Inéditas FGV)",
@@ -734,14 +738,20 @@
                     if (indiceAtual >= listaFiltrada.length) indiceAtual = 0;
 
                     const m = listaFiltrada[indiceAtual];
+                    const ehPremium = String(window.MM_PLANO || "").toLowerCase() === "premium";
+                    const liberadoEfetivo = Boolean(m.liberado || (m.premium && ehPremium));
                     const classeMod = m.bloco === "especificas" ? "mm-mapa-mod especificas" : "mm-mapa-mod";
-                    const classeStatus = m.liberado ? "mm-mapa-status liberado" : "mm-mapa-status breve";
-                    const iconeStatus = m.liberado
+                    const classeStatus = liberadoEfetivo ? "mm-mapa-status liberado" : "mm-mapa-status breve";
+                    const iconeStatus = liberadoEfetivo
                         ? '<i class="fa-solid fa-circle-check"></i>'
-                        : '<i class="fa-solid fa-crown"></i>';
-                    const botaoAbrir = (m.liberado && m.arquivo)
-                        ? '<a href="' + m.arquivo + '" class="mm-mapa-btn-abrir">Iniciar agora <i class="fa-solid fa-play"></i></a>'
-                        : "";
+                        : (m.premium ? '<i class="fa-solid fa-lock"></i>' : '<i class="fa-solid fa-crown"></i>');
+                    const textoStatus = (m.premium && ehPremium && m.simuladoPremium) ? m.simuladoPremium : m.simulado;
+                    let botaoAbrir = "";
+                    if (liberadoEfetivo && m.arquivo) {
+                        botaoAbrir = '<a href="' + m.arquivo + '" class="mm-mapa-btn-abrir">Iniciar agora <i class="fa-solid fa-play"></i></a>';
+                    } else if (m.premium && !ehPremium) {
+                        botaoAbrir = '<a href="acesso-premium.html" class="mm-mapa-btn-abrir" style="background:#ffca28;color:#02112e;">Ver Plano Premium <i class="fa-solid fa-crown"></i></a>';
+                    }
 
                     card.innerHTML =
                         '<div class="mm-mapa-card-topo">' +
@@ -752,7 +762,7 @@
                         '<div class="mm-mapa-label">Pontos-chave mapeados no edital:</div>' +
                         '<div class="mm-mapa-topicos">' + m.topicos + '</div>' +
                         '<div class="' + classeStatus + '">' +
-                            '<span class="mm-mapa-status-txt">' + iconeStatus + '<span>' + m.simulado + '</span></span>' +
+                            '<span class="mm-mapa-status-txt">' + iconeStatus + '<span>' + textoStatus + '</span></span>' +
                             botaoAbrir +
                         '</div>';
 
