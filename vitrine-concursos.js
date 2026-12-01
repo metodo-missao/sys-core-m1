@@ -189,7 +189,7 @@
                     textoAcao: "Acessar Mini Simulados (5 Blocos Gratuitos) →",
                     liberado: true,
                     corBordaMenu: "var(--cor-ouro)",
-                    tituloMenu: "1º Mini Simulado PMPR (Questões Inéditas • Padrão FGV) | 5 Gerais Gratuitos + 2 Específicos Premium",
+                    tituloMenu: "1º Mini Simulado PMPR (Questões Inéditas • Padrão FGV)<span style=\"display:block;margin-top:6px;font-size:11.5px;font-weight:600;color:#cbd5e1;text-transform:none;letter-spacing:0.2px;line-height:1.45;text-shadow:none;\">5 blocos de Conhecimentos Gerais (gratuitos) + 2 blocos de Específicas (Premium) • <strong style=\"color:#ffffff;\">Total: 140 questões</strong></span>",
                     fundo: "img/fundos/parana.jpg",
                     fundoFallback: "img/fundos/parana.png",
                     altFundo: "Polícia Militar do Paraná",
