@@ -86,7 +86,7 @@
                     textoAcao: "Acessar 1º Simulado Gratuito →",
                     liberado: true,
                     corBordaMenu: "var(--cor-sucesso)",
-                    tituloMenu: "1º Simulado Gratuito GCM Joinville (Instituto AOCP) | 4 Blocos",
+                    tituloMenu: "1º Simulado Gratuito GCM Joinville (Padrão Instituto AOCP) | 4 Blocos",
                     fundo: "img/fundos/joinville.jpg",
                     altFundo: "Joinville - Pórtico e Moinho",
                     classeFundo: "",
