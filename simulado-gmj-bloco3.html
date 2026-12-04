@@ -4,321 +4,1904 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Método Missão - Simulado Guarda Municipal (Bloco 3: Conhecimentos Específicos)</title>
-
-    <style>
-        /* ==========================================
-           1. PROTOCOLO RED TEAM - PROTEÇÃO CSS
-           ========================================== */
+    <title>1º Simulado GCM Joinville | Bloco 3: Conhecimentos Específicos I (Questões Inéditas • Padrão Instituto AOCP) | Método Missão</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+        /* ==========================================================================
+           PROTEÇÃO CONTRA IMPRESSÃO E IDENTIDADE VISUAL MÉTODO MISSÃO
+           ========================================================================== */
         @media print {
             body {
                 display: none !important;
             }
         }
 
-        body,
-        .questao-bloco,
-        .opcao,
-        .questao-texto-bloco,
-        .feedback-box {
-            -webkit-user-select: none;
-            -moz-user-select: none;
-            -ms-user-select: none;
-            user-select: none;
+        :root {
+            --mm-navy: #02112e;
+            --mm-navy-card: #031842;
+            --mm-gold: #ffca28;
+            --mm-cyan: #38bdf8;
+            --mm-green: #22c55e;
+            --mm-red: #ef4444;
+
+            /* Paleta Padrão da Folha A4: Azul do Método Missão */
+            --folha-fundo: linear-gradient(165deg, #051c4a 0%, #031336 100%);
+            --folha-borda: rgba(56, 189, 248, 0.32);
+            --folha-sombra: 0 20px 44px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            --folha-texto: #f1f5f9;
+            --folha-texto-sec: #cbd5e1;
+            --folha-muted: #94a3b8;
+            --folha-titulo: #ffffff;
+            --folha-destaque: #ffca28;
+            --folha-divisor-questao: rgba(148, 163, 184, 0.28);
+            --folha-traco-coluna: rgba(255, 202, 40, 0.85);
+            --folha-traco-topo: rgba(255, 202, 40, 0.55);
+            --folha-traco-disciplina: #ffca28;
+            --folha-caixa-bg: rgba(2, 12, 34, 0.78);
+            --folha-caixa-borda: rgba(255, 202, 40, 0.34);
+            --folha-caixa-esq: #ffca28;
+            --folha-anuncio-bg: rgba(4, 22, 58, 0.72);
+            --folha-anuncio-borda: rgba(255, 202, 40, 0.45);
+            --folha-selo-bg: #ffca28;
+            --folha-selo-txt: #02112e;
+            --folha-hover: rgba(56, 189, 248, 0.1);
+            --folha-hover-borda: rgba(56, 189, 248, 0.35);
+            --folha-sel-bg: rgba(255, 202, 40, 0.16);
+            --folha-sel-borda: #ffca28;
+            --folha-bolinha-borda: #94a3b8;
+            --folha-bolinha-sel-bg: #ffca28;
+            --folha-bolinha-sel-txt: #02112e;
+            --folha-ok-bg: rgba(22, 163, 74, 0.2);
+            --folha-ok-borda: #22c55e;
+            --folha-err-bg: rgba(220, 38, 38, 0.2);
+            --folha-err-borda: #ef4444;
+            --folha-com-bg: rgba(2, 12, 34, 0.9);
+            --folha-com-borda: #ffca28;
+            --folha-rodape-borda: rgba(255, 202, 40, 0.28);
+            --folha-rodape-marca: rgba(255, 255, 255, 0.86);
+            --folha-rodape-num: #ffca28;
+            --badge-ok-bg: rgba(22, 163, 74, 0.2);
+            --badge-ok-txt: #86efac;
+            --badge-err-bg: rgba(220, 38, 38, 0.2);
+            --badge-err-txt: #fca5a5;
+            --badge-br-bg: rgba(148, 163, 184, 0.18);
+            --badge-br-txt: #cbd5e1;
         }
 
-        /* ==========================================
-           2. ESTILOS GERAIS E MARCA D'ÁGUA
-           ========================================== */
+        /* Paleta Alternativa: Folha Branca (Padrão Caderno de Prova Real A4) */
+        .caderno-paginas.modo-papel {
+            --folha-fundo: #ffffff;
+            --folha-borda: #cbd5e1;
+            --folha-sombra: 0 18px 42px rgba(0, 0, 0, 0.58);
+            --folha-texto: #111827;
+            --folha-texto-sec: #334155;
+            --folha-muted: #64748b;
+            --folha-titulo: #0f172a;
+            --folha-destaque: #0f172a;
+            --folha-divisor-questao: #e2e8f0;
+            --folha-traco-coluna: #111827;
+            --folha-traco-topo: #111827;
+            --folha-traco-disciplina: #111827;
+            --folha-caixa-bg: #f8fafc;
+            --folha-caixa-borda: #cbd5e1;
+            --folha-caixa-esq: #111827;
+            --folha-anuncio-bg: #ffffff;
+            --folha-anuncio-borda: #334155;
+            --folha-selo-bg: #111827;
+            --folha-selo-txt: #ffffff;
+            --folha-hover: #f1f5f9;
+            --folha-hover-borda: #94a3b8;
+            --folha-sel-bg: #eff6ff;
+            --folha-sel-borda: #02112e;
+            --folha-bolinha-borda: #334155;
+            --folha-bolinha-sel-bg: #02112e;
+            --folha-bolinha-sel-txt: #ffffff;
+            --folha-ok-bg: #dcfce7;
+            --folha-ok-borda: #16a34a;
+            --folha-err-bg: #fee2e2;
+            --folha-err-borda: #dc2626;
+            --folha-com-bg: #f8fafc;
+            --folha-com-borda: #02112e;
+            --folha-rodape-borda: #cbd5e1;
+            --folha-rodape-marca: #111827;
+            --folha-rodape-num: #111827;
+            --badge-ok-bg: #dcfce7;
+            --badge-ok-txt: #166534;
+            --badge-err-bg: #fee2e2;
+            --badge-err-txt: #991b1b;
+            --badge-br-bg: #f1f5f9;
+            --badge-br-txt: #475569;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
         body {
-            background-color: #02112e;
-            color: #ffffff;
-            font-family: 'Segoe UI', sans-serif;
-            padding: 30px 20px;
-            display: flex;
-            justify-content: center;
+            background-color: var(--mm-navy);
+            color: #f1f5f9;
+            min-height: 100vh;
+            padding-bottom: 50px;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
         }
 
         body::before {
             content: "";
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
+            inset: 0;
             z-index: 0;
             pointer-events: none;
-            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.05)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='220'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 230 110)' fill='rgba(255,202,40,0.045)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='13px'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 SIMULADO GCM JOINVILLE%3C/text%3E%3C/svg%3E");
             background-repeat: repeat;
         }
 
-        .container {
-            max-width: 850px;
-            width: 100%;
+        /* Largura calibrada para proporção real de folha A4 */
+        #simulador-container {
             position: relative;
-            z-index: 1;
+            z-index: 2;
+            width: 100%;
+            max-width: 880px;
+            margin: 0 auto;
+            padding: 0 14px;
+            transition: filter 0.2s ease;
         }
 
-        .topo-marca {
-            border-bottom: 2px solid #ffca28;
-            padding-bottom: 20px;
-            margin-bottom: 40px;
+        /* ==========================================================================
+           BARRA SUPERIOR E PAINEL FIXO DE CONTROLE
+           ========================================================================== */
+        .hud-topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 16px 0 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
-        .marca-sequencial {
-            font-size: 1.8rem;
+        .hud-marca {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
             font-weight: 900;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
         }
 
-        .ouro {
-            color: #ffca28;
+        .hud-marca i {
+            color: var(--mm-gold);
+            font-size: 16px;
         }
 
-        .subtitulo {
-            font-size: 1.3rem;
-            color: #a5b1c2;
-            margin-left: 15px;
-            border-left: 2px solid #415a77;
-            padding-left: 15px;
+        .hud-marca span {
+            color: var(--mm-gold);
         }
 
-        .questao-bloco {
-            background-color: #031842;
-            padding: 35px;
+        .hud-acoes {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .btn-hud {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 13px;
+            border-radius: 9px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-hud:hover {
+            border-color: var(--mm-gold);
+            color: var(--mm-gold);
+            background: rgba(255, 202, 40, 0.08);
+        }
+
+        .btn-folha-branca {
+            border-color: rgba(255, 202, 40, 0.55);
+            background: rgba(255, 202, 40, 0.1);
+            color: var(--mm-gold);
+        }
+
+        .btn-folha-branca.ativo {
+            background: #ffffff;
+            color: #02112e;
+            border-color: #ffffff;
+        }
+
+        .btn-folha-branca.ativo:hover {
+            background: #f1f5f9;
+            color: #02112e;
+            border-color: var(--mm-gold);
+        }
+
+        /* Barra fixa com contador de questões e cronômetro */
+        .barra-status {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            margin: 14px 0 22px;
+            padding: 11px 16px;
             border-radius: 12px;
-            margin-bottom: 30px;
-            border: 1px solid #0b2c6e;
+            background: rgba(3, 20, 56, 0.96);
+            border: 1px solid rgba(255, 202, 40, 0.4);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .status-esquerda {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .pilula-info {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #e2e8f0;
+        }
+
+        .pilula-info i {
+            color: var(--mm-gold);
+        }
+
+        .pilula-info strong {
+            color: var(--mm-gold);
+        }
+
+        .barra-progresso-wrap {
+            width: 115px;
+            height: 7px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+
+        .barra-progresso-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #ffca28, #22c55e);
+            transition: width 0.25s ease;
+        }
+
+        .btn-atalho-finalizar {
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(134, 239, 172, 0.45);
+            background: linear-gradient(135deg, #22c55e, #15803d);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.15s ease, filter 0.15s ease;
+        }
+
+        .btn-atalho-finalizar:hover {
+            filter: brightness(1.08);
+            transform: translateY(-1px);
+        }
+
+        /* ==========================================================================
+           BOLETIM DE DESEMPENHO (APARECE SOMENTE APÓS FINALIZAR)
+           ========================================================================== */
+        #painel-resultado {
+            display: none;
+            margin-bottom: 24px;
+            padding: 22px;
+            border-radius: 14px;
+            background: linear-gradient(155deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.55);
+            box-shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+        }
+
+        .res-cabecalho {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .res-titulo {
+            font-size: 17px;
+            font-weight: 900;
+            color: var(--mm-gold);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .res-sub {
+            font-size: 13px;
+            color: #cbd5e1;
+            margin-top: 4px;
+        }
+
+        .res-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+            gap: 12px;
+            margin: 18px 0;
+        }
+
+        .res-card {
+            background: rgba(2, 12, 34, 0.72);
+            border: 1px solid rgba(56, 189, 248, 0.22);
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+        }
+
+        .res-card-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .res-card-valor {
+            font-size: 25px;
+            font-weight: 900;
+            color: #ffffff;
+            margin-top: 4px;
+        }
+
+        .res-card-valor.aprovado {
+            color: #4ade80;
+        }
+
+        .res-card-valor.atencao {
+            color: #f87171;
+        }
+
+        .gabarito-mini-titulo {
+            font-size: 12px;
+            font-weight: 800;
+            color: #cbd5e1;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 10px;
+        }
+
+        .gabarito-mini-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .gab-pill {
+            width: 56px;
+            padding: 7px 4px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: transform 0.15s ease;
+        }
+
+        .gab-pill:hover {
+            transform: translateY(-2px);
+        }
+
+        .gab-pill.ok {
+            background: rgba(34, 197, 94, 0.18);
+            border-color: #22c55e;
+            color: #86efac;
+        }
+
+        .gab-pill.err {
+            background: rgba(239, 68, 68, 0.18);
+            border-color: #ef4444;
+            color: #fca5a5;
+        }
+
+        .gab-pill.branco {
+            background: rgba(148, 163, 184, 0.16);
+            border-color: #94a3b8;
+            color: #cbd5e1;
+        }
+
+        .res-acoes {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+
+        /* ==========================================================================
+           PILHA DE FOLHAS A4 COM QUEBRA DE PÁGINA REAL E PADRÃO DE PROVA OFICIAL
+           ========================================================================== */
+        .caderno-paginas {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .folha-a4 {
+            background: var(--folha-fundo);
+            color: var(--folha-texto);
+            border: 1.5px solid var(--folha-borda);
+            border-radius: 4px;
+            box-shadow: var(--folha-sombra);
+            padding: 24px 20px 22px;
+            display: flex;
+            flex-direction: column;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .topo-pagina {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+        }
+
+        .topo-pagina-linha {
+            flex: 1;
+            height: 1px;
+            background: var(--folha-traco-topo);
+        }
+
+        .topo-pagina-dir {
+            color: var(--folha-texto);
+            letter-spacing: 0.3px;
+            text-transform: none;
+            font-weight: 700;
+            font-size: 11.5px;
+        }
+
+        .cabecalho-prova {
+            border: 1.5px solid var(--folha-caixa-borda);
+            border-radius: 5px;
+            padding: 13px 16px;
+            margin-bottom: 18px;
+            background: var(--folha-caixa-bg);
+        }
+
+        .cabecalho-prova-linha1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            padding-bottom: 7px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
+        }
+
+        .cabecalho-prova h1 {
+            font-size: 16.5px;
+            font-weight: 900;
+            letter-spacing: 0.3px;
+            margin-top: 9px;
+            color: var(--folha-titulo);
+            text-transform: uppercase;
+        }
+
+        .cabecalho-prova-meta {
+            margin-top: 5px;
+            font-size: 12.5px;
+            color: var(--folha-texto-sec);
+            line-height: 1.46;
+        }
+
+        .faixa-disciplina {
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            border-bottom: 2px solid var(--folha-traco-disciplina);
+            padding: 0 0 6px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .faixa-disciplina-sub {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--folha-texto-sec);
+            letter-spacing: 0.4px;
+        }
+
+        .faixa-coluna {
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: var(--folha-destaque);
+            border-bottom: 2px solid var(--folha-traco-disciplina);
+            padding: 0 0 5px;
+            margin-bottom: 4px;
+        }
+
+        .grade-colunas {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            position: relative;
+        }
+
+        .coluna-prova {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            min-width: 0;
+        }
+
+        @media (min-width: 800px) {
+            .folha-a4 {
+                padding: 32px 40px 26px;
+            }
+
+            .grade-colunas {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 0 38px;
+                align-items: stretch;
+            }
+
+            .grade-colunas::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 50%;
+                width: 1.5px;
+                background: var(--folha-traco-coluna);
+                transform: translateX(-0.75px);
+                pointer-events: none;
+            }
+
+            .coluna-prova .questao-item:last-child {
+                border-bottom: none;
+                padding-bottom: 2px;
+            }
+        }
+
+        .rodape-pagina {
+            margin-top: 28px;
+            padding-top: 14px;
+            border-top: 1px solid var(--folha-rodape-borda);
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+        }
+
+        .rodape-pagina-marca {
+            grid-column: 2;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 12.5px;
+            font-weight: 900;
+            letter-spacing: 2.2px;
+            text-transform: uppercase;
+            color: var(--folha-rodape-marca);
+        }
+
+        .rodape-pagina-marca i {
+            color: var(--folha-destaque);
+            font-size: 14px;
+        }
+
+        .rodape-pagina-num {
+            grid-column: 3;
+            justify-self: end;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--folha-rodape-num);
+        }
+
+        .questao-item {
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
+            scroll-margin-top: 86px;
+        }
+
+        .questao-topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .questao-num {
+            font-size: 13px;
+            font-weight: 900;
+            color: var(--folha-destaque);
+            letter-spacing: 0.3px;
+        }
+
+        .questao-tag-materia {
+            font-size: 10px;
+            font-weight: 800;
+            color: var(--folha-muted);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .questao-status-badge {
+            display: none;
+            font-size: 10.5px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 99px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .questao-status-badge.ok {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-ok-bg);
+            color: var(--badge-ok-txt);
+            border: 1px solid #22c55e;
+        }
+
+        .questao-status-badge.err {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-err-bg);
+            color: var(--badge-err-txt);
+            border: 1px solid #ef4444;
+        }
+
+        .questao-status-badge.branco {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--badge-br-bg);
+            color: var(--badge-br-txt);
+            border: 1px solid #94a3b8;
+        }
+
+        .questao-enunciado {
+            font-size: 13.2px;
+            line-height: 1.54;
+            color: var(--folha-texto);
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        .questao-citacao {
+            margin: 8px 0 10px;
+            padding: 8px 11px;
+            border-left: 3px solid var(--folha-caixa-esq);
+            background: var(--folha-caixa-bg);
+            font-size: 12.6px;
+            line-height: 1.52;
+            color: var(--folha-texto-sec);
+        }
+
+        .questao-citacao div + div {
+            margin-top: 6px;
+        }
+
+        .alternativas-lista {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .alternativa-btn {
+            width: 100%;
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 7px 9px;
+            border-radius: 6px;
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--folha-texto);
+            text-align: left;
+            font-size: 13px;
+            line-height: 1.46;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .alternativa-btn:hover:not(:disabled) {
+            background: var(--folha-hover);
+            border-color: var(--folha-hover-borda);
+        }
+
+        .alternativa-btn:disabled {
+            cursor: default;
+        }
+
+        .alt-letra {
+            flex-shrink: 0;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            border: 1.5px solid var(--folha-bolinha-borda);
+            background: transparent;
+            color: var(--folha-texto);
+            font-size: 11px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+            transition: all 0.15s ease;
+        }
+
+        .alt-texto {
+            flex: 1;
+            text-align: justify;
+        }
+
+        .alternativa-btn.selecionada {
+            background: var(--folha-sel-bg);
+            border-color: var(--folha-sel-borda);
+        }
+
+        .alternativa-btn.selecionada .alt-letra {
+            background: var(--folha-bolinha-sel-bg);
+            border-color: var(--folha-bolinha-sel-bg);
+            color: var(--folha-bolinha-sel-txt);
+        }
+
+        .alternativa-btn.correta {
+            background: var(--folha-ok-bg) !important;
+            border-color: var(--folha-ok-borda) !important;
+        }
+
+        .alternativa-btn.correta .alt-letra {
+            background: #16a34a !important;
+            border-color: #16a34a !important;
+            color: #ffffff !important;
+        }
+
+        .alternativa-btn.incorreta {
+            background: var(--folha-err-bg) !important;
+            border-color: var(--folha-err-borda) !important;
+        }
+
+        .alternativa-btn.incorreta .alt-letra {
+            background: #dc2626 !important;
+            border-color: #dc2626 !important;
+            color: #ffffff !important;
+        }
+
+        .comentario-box {
+            display: none;
+            margin-top: 11px;
+            padding: 12px 13px;
+            border-radius: 6px;
+            background: var(--folha-com-bg);
+            border: 1px solid var(--folha-divisor-questao);
+            border-left: 4px solid var(--folha-com-borda);
+            font-size: 12.5px;
+            line-height: 1.54;
+            color: var(--folha-texto-sec);
+            text-align: justify;
+        }
+
+        .comentario-box.visivel {
+            display: block;
+        }
+
+        .comentario-titulo {
+            font-size: 11.2px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--folha-destaque);
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .comentario-box p + p {
+            margin-top: 6px;
+        }
+
+        .rodape-finalizacao {
+            margin-top: 28px;
+            padding: 24px 20px;
+            border-radius: 12px;
+            background: linear-gradient(155deg, #062158 0%, #031336 100%);
+            border: 1.5px solid rgba(255, 202, 40, 0.42);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48);
+            text-align: center;
+        }
+
+        .aviso-incompleto {
+            display: none;
+            max-width: 560px;
+            margin: 0 auto 14px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            background: rgba(245, 158, 11, 0.16);
+            border: 1px solid #f59e0b;
+            color: #f1f5f9;
+            font-size: 13.5px;
+            line-height: 1.5;
+        }
+
+        .aviso-incompleto-acoes {
+            margin-top: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn-finalizar-prova {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 15px 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(134, 239, 172, 0.5);
+            background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 0 10px 26px rgba(22, 163, 74, 0.34);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+        }
+
+        .btn-finalizar-prova:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+            box-shadow: 0 14px 32px rgba(22, 163, 74, 0.48);
+        }
+
+        .btn-secundario {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 11px 18px;
+            border-radius: 10px;
+            border: 1px solid rgba(148, 163, 184, 0.35);
+            background: rgba(2, 12, 34, 0.78);
+            color: #f1f5f9;
+            font-size: 13px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .btn-secundario:hover {
+            border-color: var(--mm-gold);
+        }
+
+        .btn-ouro {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 11px 18px;
+            border-radius: 10px;
+            border: none;
+            background: linear-gradient(135deg, #ffd54f, #f59e0b);
+            color: #02112e;
+            font-size: 13px;
+            font-weight: 900;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .rodape-institucional {
+            text-align: center;
+            font-size: 11.5px;
+            color: #8a99ad;
+            margin-top: 26px;
+            line-height: 1.55;
+        }
+
+        @media (max-width: 600px) {
+            .folha-a4 {
+                padding: 18px 15px 18px;
+            }
+            .barra-progresso-wrap {
+                display: none;
+            }
+            .cabecalho-prova h1 {
+                font-size: 15px;
+            }
+            .topo-pagina {
+                font-size: 9.8px;
+                gap: 8px;
+            }
+            .topo-pagina-dir {
+                font-size: 10px;
+            }
+        }
+
+        /* ==========================================================================
+           MARCAS D'ÁGUA NATIVAS SOBRE A FOLHA A4 + ASSINATURA NAS QUESTÕES
+           (Compatível com protecao-simulado.js sem duplicação)
+           ========================================================================== */
+        html, body, .folha-a4, .questao-item, .comentario-box, .alternativa-btn {
+            -webkit-touch-callout: none !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-user-drag: none !important;
+        }
+
+        img {
+            -webkit-touch-callout: none !important;
+            -webkit-user-drag: none !important;
+            pointer-events: none;
+        }
+
+        .folha-a4 {
             position: relative;
             overflow: hidden;
         }
 
-        .questao-bloco::before {
+        .folha-a4::after {
             content: "";
             position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 0;
+            inset: 0;
+            z-index: 5;
             pointer-events: none;
-            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.10)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='215'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 220 107)' fill='rgba(255,255,255,0.045)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='12px' letter-spacing='1'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
             background-repeat: repeat;
         }
 
-        .questao-texto-bloco,
-        .opcoes-container,
-        .btn-verificar,
-        .feedback-box {
-            position: relative;
-            z-index: 1;
+        .caderno-paginas.modo-papel .folha-a4::after {
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='215'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 220 107)' fill='rgba(2,17,46,0.05)' font-family='Segoe UI, Arial, sans-serif' font-weight='800' font-size='12px' letter-spacing='1'%3EM%C3%89TODO MISS%C3%83O %E2%80%A2 METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
         }
 
-        .questao-texto-bloco {
-            color: #ffffff;
-            font-size: 16px;
-            font-weight: 500;
-            line-height: 1.6;
-            margin-bottom: 25px;
-        }
-
-        .questao-titulo-inline {
-            color: #ffca28;
-            font-weight: 700;
-        }
-
-        .opcoes-container {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            margin-bottom: 30px;
-        }
-
-        .opcao {
-            display: flex;
-            align-items: center;
-            padding: 14px 18px;
-            border-radius: 8px;
-            background-color: #02112e;
-            border: 1px solid #0b2c6e;
-            cursor: pointer;
-            transition: border-color 0.2s;
-        }
-
-        .opcao input {
-            margin-right: 15px;
-            width: 20px;
-            height: 20px;
-            cursor: pointer;
-        }
-
-        .opcao.riscada {
-            text-decoration: line-through;
-            opacity: 0.4;
-            background-color: #010a1b !important;
-            border-color: #0b2c6e !important;
-        }
-
-        .btn-tesoura {
-            background: transparent;
-            border: 1px solid #0b2c6e;
-            color: #ffca28;
-            padding: 8px 12px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 14px;
-            transition: all 0.2s;
-        }
-
-        .btn-tesoura:hover {
-            background-color: #0b2c6e;
-        }
-
-        .btn-verificar {
-            background-color: #ffca28;
-            color: #02112e;
-            border: none;
-            padding: 12px 24px;
-            font-size: 0.95rem;
-            font-weight: bold;
-            border-radius: 6px;
-            cursor: pointer;
-        }
-
-        .feedback-box {
-            display: none;
-            background-color: #02112e;
-            border-left: 5px solid #2ecc71;
-            padding: 25px;
-            margin-top: 25px;
-            border: 1px solid #0b2c6e;
-        }
-
-        .gabarito-letra {
-            color: #2ecc71;
-            font-weight: 800;
-            font-size: 1.2rem;
-            margin-bottom: 12px;
-        }
-
-        .status-alerta {
-            font-size: 1.1rem;
-            font-weight: 900;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-        }
-
-        .status-acertou {
-            color: #2ecc71;
-        }
-
-        .status-errou {
-            color: #ff4d4d;
-        }
-
-        .travado {
-            pointer-events: none;
-            opacity: 0.85;
-        }
-
-        .assinatura-suave {
+        .alternativas-lista::before {
+            content: "MÉTODO MISSÃO • METODOMISSAO.COM";
             display: block;
+            width: 100%;
             text-align: right;
-            font-size: 0.75rem;
-            font-weight: 700;
-            color: rgba(255, 255, 255, 0.12);
-            margin-top: -10px;
-            margin-bottom: 20px;
-            padding-right: 5px;
+            font-size: 9.5px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            color: rgba(255, 255, 255, 0.18);
+            margin: -4px 0 2px;
+            padding-right: 4px;
             pointer-events: none;
         }
 
-        .footer-institucional {
-            margin-top: 40px;
-            font-size: 11px;
-            color: #8a99ad;
-            text-align: center;
-            letter-spacing: 0.5px;
-            padding-bottom: 20px;
-            width: 100%;
-            line-height: 1.6;
+        .caderno-paginas.modo-papel .alternativas-lista::before {
+            color: rgba(2, 17, 46, 0.24);
         }
 
-        #alerta-protecao {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(3, 24, 66, 0.98);
-            z-index: 999999;
-            flex-direction: column;
-            justify-content: center;
+
+        /* Caixa do Texto de Apoio (Folha Azul e Modo Claro Folha Branca) */
+        .bloco-texto {
+            border: 1.5px solid var(--folha-caixa-borda);
+            border-left: 4px solid var(--folha-caixa-esq);
+            border-radius: 5px;
+            padding: 14px 16px;
+            margin-bottom: 20px;
+            background: var(--folha-caixa-bg);
+        }
+
+        .bloco-texto-topo {
+            display: flex;
             align-items: center;
-            text-align: center;
-        }
-
-        .alerta-caixa {
-            background-color: #02112e;
-            border: 2px solid #ffca28;
-            padding: 40px;
-            border-radius: 8px;
-            max-width: 400px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
-        }
-
-        .alerta-caixa h2 {
-            color: #ffca28;
-            margin-bottom: 15px;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 10.5px;
+            font-weight: 900;
+            letter-spacing: 0.8px;
             text-transform: uppercase;
+            color: var(--folha-destaque);
+            margin-bottom: 8px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--folha-divisor-questao);
         }
 
-        .alerta-caixa p {
-            color: #ffffff;
-            font-size: 1rem;
-            margin-bottom: 25px;
+        .bloco-texto-titulo {
+            font-size: 14px;
+            font-weight: 900;
+            color: var(--folha-titulo);
+            margin-bottom: 9px;
+            letter-spacing: 0.2px;
         }
 
-        .btn-fechar-alerta {
-            background-color: #ffca28;
-            color: #031842;
-            border: none;
-            padding: 10px 25px;
-            font-weight: bold;
-            border-radius: 4px;
-            cursor: pointer;
-            text-transform: uppercase;
+        .bloco-texto p {
+            font-size: 13px;
+            line-height: 1.58;
+            color: var(--folha-texto);
+            text-align: justify;
+            text-indent: 1.4em;
+            margin-bottom: 8px;
         }
+
+        .bloco-texto p:last-of-type {
+            margin-bottom: 0;
+        }
+
+        .bloco-texto-fonte {
+            margin-top: 9px;
+            padding-top: 7px;
+            border-top: 1px dashed var(--folha-divisor-questao);
+            font-size: 11.2px;
+            font-style: italic;
+            color: var(--folha-muted);
+            text-align: right;
+        }
+
     </style>
 </head>
 
 <body>
-    <div class="container">
-        <div class="topo-marca">
-            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">SIMULADO
-                    GUARDA MUNICIPAL • BLOCO 3</span></div>
+
+    <div id="simulador-container">
+
+        <!-- TOPO MÉTODO MISSÃO -->
+        <header class="hud-topo">
+            <a href="index.html" class="hud-marca">
+                <i class="fa-solid fa-shield-halved"></i>
+                MÉTODO <span>MISSÃO</span>
+            </a>
+
+            <div class="hud-acoes">
+                <button type="button" id="btn-tema-folha" class="btn-hud btn-folha-branca" title="Alternar entre o Modo Noturno (Folha Azul) e o Modo Claro (Folha Branca)">
+                    <i class="fa-solid fa-sun"></i>
+                    <span>Modo Claro (Folha Branca)</span>
+                </button>
+                <a href="index.html" class="btn-hud">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Voltar ao Início</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- BARRA FIXA DE CONTROLE (CONTADOR + CRONÔMETRO) -->
+        <div class="barra-status" role="region" aria-label="Status do Simulado">
+            <div class="status-esquerda">
+                <div class="pilula-info">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Respondidas: <strong id="contador-respondidas">0 / 15</strong></span>
+                </div>
+                <div class="barra-progresso-wrap" aria-hidden="true">
+                    <div class="barra-progresso-fill" id="barra-progresso"></div>
+                </div>
+                <div class="pilula-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Tempo: <strong id="cronometro">00:00</strong></span>
+                </div>
+            </div>
+
+            <button type="button" id="btn-ir-finalizar" class="btn-atalho-finalizar">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <span>Finalizar Bloco</span>
+            </button>
         </div>
 
-        <div id="simulador-container"></div>
+        <!-- BOLETIM DE DESEMPENHO (LIBERADO SOMENTE APÓS CORREÇÃO) -->
+        <section id="painel-resultado" aria-live="polite">
+            <div class="res-cabecalho">
+                <div>
+                    <div class="res-titulo"><i class="fa-solid fa-award" style="margin-right:8px;"></i>Resultado Oficial: GCM Joinville • Bloco 3 (Conhecimentos Específicos I)</div>
+                    <div class="res-sub" id="res-mensagem">Confira seu desempenho e os comentários detalhados no caderno abaixo.</div>
+                </div>
+            </div>
 
-        <footer class="footer-institucional">
-            &copy; 2026 Método Missão. Todos os direitos reservados.<br>
-            Plataforma oficial da metodologia de estudos Método Missão.
+            <div class="res-cards">
+                <div class="res-card">
+                    <div class="res-card-label">Acertos</div>
+                    <div class="res-card-valor" id="res-acertos">0 / 15</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Aproveitamento</div>
+                    <div class="res-card-valor" id="res-percentual">0%</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Em Branco</div>
+                    <div class="res-card-valor" id="res-branco">0</div>
+                </div>
+                <div class="res-card">
+                    <div class="res-card-label">Tempo Total</div>
+                    <div class="res-card-valor" id="res-tempo">00:00</div>
+                </div>
+            </div>
+
+            <div class="gabarito-mini-titulo">Mapa de Gabarito (clique no número para ir à questão comentada):</div>
+            <div class="gabarito-mini-grid" id="gabarito-mini-grid"></div>
+
+            <div class="res-acoes">
+                <a href="simulado-gmj-bloco4.html" class="btn-ouro">
+                    <i class="fa-solid fa-forward-step"></i>
+                    <span>Avançar para o Bloco 4 (Conhecimentos Específicos II)</span>
+                </a>
+                <button type="button" id="btn-refazer-topo" class="btn-secundario">
+                    <i class="fa-solid fa-rotate-right"></i>
+                    <span>Refazer Bloco 3</span>
+                </button>
+                <a href="simulado-gmj-bloco2.html" class="btn-secundario">
+                    <i class="fa-solid fa-backward-step"></i>
+                    <span>Revisar Bloco 2</span>
+                </a>
+                <a href="index.html" class="btn-hud">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Voltar aos Simulados</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- CADERNO DE PROVA DIVIDIDO EM FOLHAS A4 COM QUEBRA DE PÁGINA REAL -->
+        <main class="caderno-paginas" id="folha-prova">
+
+            <!-- ==================== PÁGINA 1 ==================== -->
+            <section class="folha-a4" aria-label="Página 1">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Simulado • GCM Joinville • Questões Inéditas (Padrão Instituto AOCP)</span>
+                </div>
+                <div class="cabecalho-prova">
+                    <div class="cabecalho-prova-linha1">
+                        <span>1º SIMULADO PRÉ-EDITAL • QUESTÕES 100% INÉDITAS (PADRÃO INSTITUTO AOCP)</span>
+                        <span>GUARDA CIVIL MUNICIPAL DE JOINVILLE (SC)</span>
+                    </div>
+                    <h1>Bloco 3: Conhecimentos Específicos I (Questões 21 a 35)</h1>
+                    <p class="cabecalho-prova-meta">
+                        <strong>Aviso importante:</strong> todas as 15 questões deste bloco são <strong>100% inéditas e autorais</strong>, elaboradas no <strong>padrão da banca Instituto AOCP</strong> para preparação <strong>Pré-Edital</strong> da Guarda Civil Municipal de Joinville (SC).
+                    </p>
+                    <p class="cabecalho-prova-meta">
+                        <strong>Modo Prova:</strong> questões sem pesos (5 alternativas: A a E). O gabarito oficial e os comentários jurídicos completos aparecem somente ao clicar em <strong>Finalizar e Corrigir</strong>.
+                    </p>
+                </div>
+                <div class="faixa-disciplina">
+                    <span>CONHECIMENTOS ESPECÍFICOS I • LEGISLAÇÃO INSTITUCIONAL E DIREITO</span>
+                    <span class="faixa-disciplina-sub">Questões 21 a 35</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g1-esq"></div>
+                    <div class="coluna-prova" id="g1-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">1</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 2 ==================== -->
+            <section class="folha-a4" aria-label="Página 2">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Simulado • GCM Joinville • Questões Inéditas (Padrão Instituto AOCP)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g2-esq"></div>
+                    <div class="coluna-prova" id="g2-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">2</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 3 ==================== -->
+            <section class="folha-a4" aria-label="Página 3">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Simulado • GCM Joinville • Questões Inéditas (Padrão Instituto AOCP)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g3-esq"></div>
+                    <div class="coluna-prova" id="g3-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">3</span>
+                </div>
+            </section>
+
+            <!-- ==================== PÁGINA 4 ==================== -->
+            <section class="folha-a4" aria-label="Página 4">
+                <div class="topo-pagina">
+                    <span>MÉTODO MISSÃO</span>
+                    <div class="topo-pagina-linha"></div>
+                    <span class="topo-pagina-dir">1º Simulado • GCM Joinville • Questões Inéditas (Padrão Instituto AOCP)</span>
+                </div>
+                <div class="grade-colunas">
+                    <div class="coluna-prova" id="g4-esq"></div>
+                    <div class="coluna-prova" id="g4-dir"></div>
+                </div>
+
+                <div class="rodape-pagina">
+                    <div class="rodape-pagina-marca">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>MÉTODO MISSÃO</span>
+                    </div>
+                    <span class="rodape-pagina-num">4</span>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- ÁREA DE FINALIZAÇÃO -->
+        <div class="rodape-finalizacao" id="area-finalizar">
+            <div class="aviso-incompleto" id="aviso-incompleto">
+                <div id="aviso-incompleto-texto"></div>
+                <div class="aviso-incompleto-acoes">
+                    <button type="button" id="btn-confirmar-corrigir" class="btn-ouro">Corrigir mesmo assim</button>
+                    <button type="button" id="btn-voltar-revisar" class="btn-secundario">Voltar e revisar</button>
+                </div>
+            </div>
+
+            <button type="button" id="btn-finalizar-prova" class="btn-finalizar-prova">
+                <i class="fa-solid fa-check-double"></i>
+                <span>Finalizar e Corrigir Bloco 3</span>
+            </button>
+        </div>
+
+        <footer class="rodape-institucional">
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
         </footer>
+
     </div>
 
-    <div id="alerta-protecao">
-        <div class="alerta-caixa">
-            <h2>⚠️ Ação Bloqueada</h2>
-            <p>O conteúdo deste simulador é exclusivo e protegido por direitos autorais.</p>
-            <button class="btn-fechar-alerta" onclick="fecharAlerta()">Entendido</button>
-        </div>
-    </div>
+    <script>
+        (function () {
+            // ======================================================================
+            // ALTERNADOR: AZUL DO MÉTODO MISSÃO (PADRÃO) <-> FOLHA BRANCA DE PROVA
+            // ======================================================================
+            const elCaderno = document.getElementById("folha-prova");
+            const btnTema = document.getElementById("btn-tema-folha");
+            const CHAVE_TEMA = "mm_tema_folha_simulado";
 
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="supabase-init.js"></script>
-    <script src="motor-simulado-prova.js"></script>
-    <script src="dados-simulado-gmj-bloco3.js"></script>
+            function aplicarTema(modoPapel) {
+                if (!elCaderno || !btnTema) return;
+                if (modoPapel) {
+                    elCaderno.classList.add("modo-papel");
+                    btnTema.classList.add("ativo");
+                    btnTema.innerHTML = '<i class="fa-solid fa-moon"></i><span>Modo Noturno (Folha Azul)</span>';
+                } else {
+                    elCaderno.classList.remove("modo-papel");
+                    btnTema.classList.remove("ativo");
+                    btnTema.innerHTML = '<i class="fa-solid fa-sun"></i><span>Modo Claro (Folha Branca)</span>';
+                }
+            }
+            try {
+                if (localStorage.getItem(CHAVE_TEMA) === "papel") {
+                    aplicarTema(true);
+                }
+            } catch (e) {}
+
+            if (btnTema) {
+                btnTema.addEventListener("click", function () {
+                    const ativarPapel = !elCaderno.classList.contains("modo-papel");
+                    aplicarTema(ativarPapel);
+                    try {
+                        localStorage.setItem(CHAVE_TEMA, ativarPapel ? "papel" : "missao");
+                    } catch (e) {}
+                });
+            }
+
+            // ======================================================================
+            // BANCO DE QUESTÕES INÉDITAS: GCM JOINVILLE • BLOCO 3 (CONHECIMENTOS ESPECÍFICOS I)
+            // ======================================================================
+            const QUESTOES = [
+                {
+                                "numero": 21,
+                                "materia": "Estatuto da GMJ • LC nº 397/2013",
+                                "destino": "g1-esq",
+                                "enunciado": "De acordo com o Estatuto da Guarda Municipal de Joinville (LC nº 397/2013, com atualizações), a GMJ é uma instituição de caráter civil, uniformizada e armada. Em relação à subordinação e à progressão na carreira, considere o caso de um Guarda Municipal que acaba de completar 3 anos de efetivo exercício. É correto afirmar que:",
+                                "alternativas": [
+                                                "A GMJ é instituição de caráter militar subordinada diretamente à Polícia Militar do Estado, e a progressão funcional é automática por tempo de serviço.",
+                                                "A progressão funcional independe de avaliação de desempenho, bastando o decurso do lapso temporal probatório para ascensão imediata.",
+                                                "A Guarda Municipal de Joinville subordina-se ao Chefe do Poder Executivo Municipal, sendo a progressão na carreira condicionada, entre outros requisitos, à aprovação em avaliação de desempenho.",
+                                                "É competência primária da GMJ a apuração de infrações penais de caráter militar no âmbito do município, garantindo progressão aos que atuam nessa corregedoria.",
+                                                "A atualização recente na legislação municipal retirou o porte de arma da GMJ fora do horário de serviço para os agentes recém-empossados."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C).</strong></p>\n            <p>A Guarda Municipal é corporação de caráter civil subordinada diretamente ao Prefeito (Chefe do Poder Executivo Municipal). Pelo Estatuto (LC nº 397/2013), a progressão na carreira não é meramente temporal: exige requisitos cumulativos, entre os quais a aprovação em avaliação de desempenho, capacitações e ausência de punições disciplinares graves.</p>\n            <p><strong>Erros nas demais:</strong> (A) e (D) confundem o caráter civil da Guarda com o militar; (B) ignora a exigência de avaliação de desempenho; (E) apresenta restrição de porte contrária à legislação vigente e ao entendimento consolidado.</p>\n        "
+                },
+                {
+                                "numero": 22,
+                                "materia": "Estatuto Geral das Guardas • Lei nº 13.022/2014",
+                                "destino": "g1-esq",
+                                "enunciado": "Durante o patrulhamento preventivo em uma praça pública de Joinville, a guarnição da GMJ se depara com um indivíduo depredando um monumento histórico do município. Com base na Lei nº 13.022/2014 (Estatuto Geral das Guardas Municipais), qual deve ser a conduta legal imediata da guarnição?",
+                                "alternativas": [
+                                                "Encaminhar o autor da infração, preso em flagrante delito, ao delegado de polícia, preservando o local do crime, quando possível e sempre que necessário.",
+                                                "Instaurar inquérito policial no próprio local do fato, colhendo os depoimentos das testemunhas e encaminhando o relatório ao Ministério Público.",
+                                                "Acionar a Polícia Militar para efetuar a prisão, pois a Guarda Municipal atua apenas na proteção passiva de prédios, sendo vedada a atuação coercitiva em flagrante.",
+                                                "Aplicar multa administrativa e liberar o indivíduo no local, pois a destruição de patrimônio municipal é infração de menor potencial lesivo eminentemente civil.",
+                                                "Conduzir o indivíduo diretamente ao presídio regional, dispensando a apresentação à autoridade policial judiciária por se tratar de crime contra bem do próprio município."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>O <strong>art. 5º, inciso XIV, da Lei nº 13.022/2014</strong> estabelece como competência específica das guardas municipais <em>\"encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do crime, quando possível e sempre que necessário\"</em>.</p>\n            <p><strong>Erros nas demais:</strong> (B) a Guarda Municipal não exerce função de polícia judiciária nem instaura inquérito policial; (C) diante de flagrante delito, a atuação é plenamente permitida (art. 301 do CPP e Lei nº 13.022/2014); (D) depredar monumento público configura crime de dano qualificado, não mera infração civil; (E) viola o devido processo legal e a obrigatoriedade de apresentação à autoridade policial.</p>\n        "
+                },
+                {
+                                "numero": 23,
+                                "materia": "Direito Constitucional • Art. 144 da CF/88",
+                                "destino": "g1-dir",
+                                "enunciado": "O art. 144 da Constituição Federal de 1988 estabelece a organização da segurança pública no Brasil. Sobre a posição e a função das Guardas Municipais no texto constitucional, assinale a assertiva correta.",
+                                "alternativas": [
+                                                "As Guardas Municipais são órgãos integrantes do rol taxativo de polícias, possuindo natureza jurídica idêntica à da Polícia Militar.",
+                                                "É constitucionalmente obrigatória a criação de Guardas Municipais em todos os municípios da Federação com mais de 50.000 habitantes.",
+                                                "As Guardas Municipais têm a função precípua de apurar infrações penais contra a ordem política e social no âmbito intermunicipal.",
+                                                "Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.",
+                                                "A CF/88 veda expressamente o porte de arma de fogo aos integrantes das Guardas Municipais, devendo a proteção de bens ser exercida sem letalidade."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>Reproduz o <strong>art. 144, § 8º, da Constituição Federal</strong>, que faculta aos Municípios a criação de guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.</p>\n            <p><strong>Erros nas demais:</strong> (A) embora o STF reconheça as Guardas Municipais como integrantes do Sistema de Segurança Pública, sua natureza civil não se confunde com a da Polícia Militar; (B) a criação é facultativa (\"poderão\"), e não obrigatória; (C) descreve atribuição da Polícia Federal (art. 144, § 1º, I); (E) a CF/88 não veda o porte de arma de fogo, tendo o STF reconhecido a constitucionalidade do porte para as Guardas Municipais independentemente do porte populacional do município.</p>\n        "
+                },
+                {
+                                "numero": 24,
+                                "materia": "Direito Constitucional • Art. 5º da CF/88",
+                                "destino": "g1-dir",
+                                "enunciado": "Durante uma abordagem a um veículo, a guarnição da GMJ encontra entorpecentes. O condutor alega que a revista foi ilegal e invoca seus direitos fundamentais. Considerando as disposições do art. 5º da Constituição Federal (Dos Direitos e Garantias Fundamentais), assinale a alternativa correta.",
+                                "alternativas": [
+                                                "A casa é asilo inviolável, ninguém nela podendo penetrar sem consentimento do morador, salvo exclusivamente por determinação judicial durante o dia ou à noite.",
+                                                "É lícita a utilização de provas obtidas por meios ilícitos no processo penal caso o crime investigado seja enquadrado no rol dos crimes hediondos.",
+                                                "A prisão de qualquer pessoa e o local onde se encontre serão comunicados em até 24 horas ao juiz competente, não sendo obrigatória a comunicação à família.",
+                                                "O preso tem o direito à identificação dos responsáveis por sua prisão, sendo vedado, contudo, o direito de permanecer calado se pego em flagrante evidente.",
+                                                "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>Corresponde ao <strong>art. 5º, inciso LXI, da CF/88</strong>.</p>\n            <p><strong>Erros nas demais:</strong> (A) o cumprimento de determinação judicial em domicílio sem consentimento do morador só pode ocorrer <strong>durante o dia</strong> (à noite, apenas em flagrante delito, desastre ou para prestar socorro, conforme o inciso XI); (B) são inadmissíveis no processo as provas obtidas por meios ilícitos (inciso LVI); (C) a comunicação ao juiz competente e à família do preso ou à pessoa por ele indicada deve ser <strong>imediata</strong> (inciso LXII); (D) o direito de permanecer calado é assegurado ao preso independentemente da situação de flagrante (inciso LXIII).</p>\n        "
+                },
+                {
+                                "numero": 25,
+                                "materia": "Direito Administrativo • Poder de Polícia",
+                                "destino": "g2-esq",
+                                "enunciado": "Um Guarda Municipal de Joinville verifica que um quiosque comercial foi instalado irregularmente em uma calçada, bloqueando a via. Em apoio ao setor de posturas, auxilia na emissão de ordem de remoção e na apreensão das mercadorias. Essa atuação direta da Administração Pública, que não depende de prévia autorização do Poder Judiciário, é manifestação do atributo do poder de polícia denominado:",
+                                "alternativas": [
+                                                "Discricionariedade.",
+                                                "Autoexecutoriedade.",
+                                                "Imperatividade.",
+                                                "Presunção de Legitimidade.",
+                                                "Exigibilidade."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B) Autoexecutoriedade.</strong></p>\n            <p>A <strong>autoexecutoriedade</strong> é o atributo que permite à Administração Pública executar diretamente suas decisões administrativas (como remover obstáculos ou apreender mercadorias irregulares), sem precisar de prévia autorização judicial.</p>\n            <p><strong>Erros nas demais:</strong> (A) discricionariedade é a margem de conveniência e oportunidade conferida por lei; (C) imperatividade é o poder de impor obrigações a terceiros independentemente de concordância; (D) presunção de legitimidade indica que o ato se presume conforme a lei até prova em contrário; (E) exigibilidade refere-se aos meios indiretos de coerção (como multas), não à execução material direta.</p>\n        "
+                },
+                {
+                                "numero": 26,
+                                "materia": "Direito Administrativo • Atos Administrativos",
+                                "destino": "g2-esq",
+                                "enunciado": "A anulação e a revogação são formas de desfazimento dos atos administrativos. Suponha que a Corregedoria da GMJ extinga a portaria de promoção de um agente ao constatar que um documento falso foi utilizado na contagem de seus pontos (vício insanável). Neste cenário, a extinção do ato dar-se-á por:",
+                                "alternativas": [
+                                                "Revogação, que produzirá efeitos ex tunc, retroagindo à data da concessão fraudulenta.",
+                                                "Revogação, que produzirá efeitos ex nunc, preservando os pagamentos já realizados até a data do desfazimento.",
+                                                "Cassação, por descumprimento superveniente de requisito legal durante a execução da função.",
+                                                "Anulação, que produzirá efeitos ex nunc, não retroagindo para não prejudicar o funcionamento da corporação.",
+                                                "Anulação, que opera efeitos ex tunc, retroagindo às origens do ato por se tratar de vício de legalidade."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>Quando um ato administrativo nasce com vício de legalidade (como fraude ou uso de documento falso), deve ser <strong>anulado</strong>. A anulação produz efeitos <strong>ex tunc</strong> (retroativos), desfazendo o ato desde a sua origem.</p>\n            <p><strong>Erros nas demais:</strong> (A) e (B) a <strong>revogação</strong> aplica-se apenas a atos válidos por razões de conveniência e oportunidade, com efeitos <em>ex nunc</em> (não retroativos); (C) a <strong>cassação</strong> ocorre quando o beneficiário descumpre posteriormente requisitos exigidos para manter ato originariamente válido; (D) atribui efeito <em>ex nunc</em> à anulação.</p>\n        "
+                },
+                {
+                                "numero": 27,
+                                "materia": "Direito Penal • Crimes contra a Administração",
+                                "destino": "g2-dir",
+                                "enunciado": "Durante um bloqueio de trânsito em apoio aos agentes de mobilidade, um motorista embriagado oferece ao Guarda Municipal a quantia de R$ 1.000,00 para que não seja notificado nem conduzido à delegacia. O Guarda recusa prontamente o valor e dá voz de prisão ao condutor. O crime praticado pelo motorista tipifica-se como:",
+                                "alternativas": [
+                                                "Concussão.",
+                                                "Corrupção passiva.",
+                                                "Corrupção ativa.",
+                                                "Prevaricação.",
+                                                "Tráfico de influência."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C) Corrupção ativa.</strong></p>\n            <p>Pelo <strong>art. 333 do Código Penal</strong>, pratica <strong>corrupção ativa</strong> o particular que <strong>oferece ou promete</strong> vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício (consumando-se o crime com a mera oferta, ainda que recusada pelo agente).</p>\n            <p><strong>Erros nas demais:</strong> (A) concussão (art. 316) é <em>exigir</em> vantagem indevida (crime de funcionário público); (B) corrupção passiva (art. 317) é <em>solicitar ou receber</em> vantagem indevida (crime de funcionário público); (D) prevaricação (art. 319) é retardar ou deixar de praticar ato de ofício para satisfazer interesse ou sentimento pessoal; (E) tráfico de influência (art. 332) envolve obter vantagem a pretexto de influir em ato de funcionário público.</p>\n        "
+                },
+                {
+                                "numero": 28,
+                                "materia": "Legislação Especial • Abuso de Autoridade",
+                                "destino": "g2-dir",
+                                "enunciado": "Nos termos da Lei de Abuso de Autoridade (Lei nº 13.869/2019), os crimes nela previstos exigem a comprovação de dolo específico para a sua configuração material. Assinale a alternativa que apresenta corretamente a finalidade específica listada expressamente pela norma:",
+                                "alternativas": [
+                                                "O mero dolo eventual de assumir o risco de constranger fisicamente o custodiado durante o transporte.",
+                                                "A finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal.",
+                                                "A demonstração inequívoca de vantagem econômica direta auferida pelo agente público ao praticar o abuso.",
+                                                "A mera divergência na interpretação de lei ou na avaliação de fatos e provas apresentada no relatório de ocorrência.",
+                                                "A habitualidade criminosa no exercício das funções e a reincidência específica."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>Conforme o <strong>art. 1º, § 1º, da Lei nº 13.869/2019</strong>, as condutas descritas na lei constituem crime de abuso de autoridade quando praticadas pelo agente com a <strong>finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal</strong>.</p>\n            <p><strong>Erros nas demais:</strong> (A) não se admite dolo eventual nem modalidade culposa; (C) não é exigida vantagem econômica; (D) o próprio art. 1º, § 2º, dispõe que a divergência na interpretação de lei ou na avaliação de fatos e provas <em>não</em> configura abuso de autoridade; (E) habitualidade e reincidência não são requisitos do tipo penal.</p>\n        "
+                },
+                {
+                                "numero": 29,
+                                "materia": "Legislação Especial • Lei Maria da Penha",
+                                "destino": "g3-esq",
+                                "enunciado": "A GMJ é frequentemente acionada em ocorrências de violência doméstica. Conforme a Lei Maria da Penha (Lei nº 11.340/2006), se for constatado risco atual ou iminente à vida da mulher, e o município de ocorrência NÃO for sede de comarca (hipótese técnica prevista em lei), quem possui autorização legal para afastar imediatamente o agressor do lar?",
+                                "alternativas": [
+                                                "O delegado de polícia civil; ou o próprio policial, caso não haja delegado disponível no momento da denúncia.",
+                                                "Exclusivamente o Juiz de Direito, em qualquer hipótese territorial, no prazo máximo e improrrogável de 48 horas.",
+                                                "Qualquer integrante da Guarda Municipal, independente da presença do delegado, desde que homologue no cartório.",
+                                                "O Conselho Tutelar, atuando supletivamente caso a mulher ofendida resida com menores de idade.",
+                                                "Exclusivamente a autoridade policial (delegado), sendo vedada a atuação do policial militar ou civil de rua sob pena de abuso."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>Nos termos do <strong>art. 12-C da Lei nº 11.340/2006</strong>, verificada a existência de risco atual ou iminente à vida ou à integridade física ou psicológica da mulher, o agressor será imediatamente afastado do lar: (I) pela autoridade judicial; (II) pelo <strong>delegado de polícia</strong>, quando o município não for sede de comarca; ou (III) pelo <strong>policial</strong>, quando o município não for sede de comarca e não houver delegado disponível no momento da denúncia, comunicando-se o juiz no prazo máximo de 24 horas.</p>\n            <p><strong>Erros nas demais:</strong> (B) e (E) restringem indevidamente a previsão legal do art. 12-C; (C) e (D) atribuem competência em desacordo com os requisitos expressos do dispositivo.</p>\n        "
+                },
+                {
+                                "numero": 30,
+                                "materia": "Legislação Especial • ECA (Lei nº 8.069/1990)",
+                                "destino": "g3-esq",
+                                "enunciado": "Durante a abordagem a um jovem, o Guarda Municipal de Joinville constata que se trata de um adolescente infrator (15 anos) pego em flagrante de ato infracional assemelhado ao crime de furto simples, sem violência ou grave ameaça. Nos moldes do Estatuto da Criança e do Adolescente (ECA - Lei nº 8.069/1990), a internação provisória ou definitiva deste adolescente:",
+                                "alternativas": [
+                                                "É obrigatória e imediata, independentemente do tipo de infração, garantindo-se sua remoção para estabelecimento de segurança máxima.",
+                                                "É medida drástica, aplicável obrigatoriamente se a vítima for um idoso, transferindo a competência para o conselho de segurança.",
+                                                "Só é permitida em casos de flagrante de crime hediondo, devendo nos demais atos ser encaminhado diretamente ao conselho tutelar para soltura.",
+                                                "Está sujeita aos princípios de brevidade e excepcionalidade, sendo incabível em regra para infrações cometidas sem violência ou grave ameaça à pessoa.",
+                                                "Será determinada em até 72 horas pelo Ministério Público, independentemente do histórico infracional ou gravidade do ato, em caráter pedagógico."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>Pelo <strong>art. 121 do ECA</strong>, a internação sujeita-se aos princípios de <strong>brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento</strong>. Pelo <strong>art. 122</strong>, somente se admite a medida de internação quando o ato infracional for cometido mediante grave ameaça ou violência à pessoa, por reiteração no cometimento de outras infrações graves ou por descumprimento reiterado e injustificável de medida anteriormente imposta. Assim, um furto simples isolado, sem violência ou grave ameaça, não autoriza em regra a internação.</p>\n            <p><strong>Erros nas demais:</strong> (A), (B), (C) e (E) contrariam as hipóteses taxativas do art. 122 e a reserva de jurisdição (apenas a autoridade judiciária pode decretar a internação).</p>\n        "
+                },
+                {
+                                "numero": 31,
+                                "materia": "Segurança Pública • SUSP (Lei nº 13.675/2018)",
+                                "destino": "g3-dir",
+                                "enunciado": "No contexto das políticas do Sistema Único de Segurança Pública (SUSP - Lei nº 13.675/2018), as Guardas Municipais desempenham um papel cooperativo. Assinale a alternativa que reflete corretamente as diretrizes do SUSP:",
+                                "alternativas": [
+                                                "O SUSP proíbe a integração de banco de dados entre os estados e municípios, restringindo o compartilhamento de informações aos órgãos federais.",
+                                                "É princípio do SUSP a centralização exclusiva das operações de segurança nas polícias militares, cabendo às Guardas atuar apenas no recolhimento de impostos.",
+                                                "As Guardas Municipais são reconhecidas como integrantes operacionais do SUSP, pautando-se pelo uso comedido da força e pela resolução pacífica de conflitos.",
+                                                "O SUSP veda expressamente a criação de gabinetes de gestão integrada nos municípios de grande porte, visando reduzir custos administrativos.",
+                                                "A formação e capacitação dos integrantes das Guardas não devem constar na matriz curricular nacional do SUSP, por tratarem de legislação puramente local."
+                                ],
+                                "correta": 2,
+                                "comentario": "\n            <p><strong>Gabarito: (C).</strong></p>\n            <p>A <strong>Lei nº 13.675/2018</strong> inclui expressamente as Guardas Municipais como <strong>integrantes operacionais do SUSP</strong> (art. 9º, § 2º, VII). Entre os princípios e diretrizes do sistema (arts. 4º e 5º) figuram o uso comedido e proporcional da força e a atuação voltada à resolução pacífica de conflitos.</p>\n            <p><strong>Erros nas demais:</strong> contrariam fundamentos centrais do SUSP, como a interoperabilidade de dados, a atuação integrada, o fomento a conselhos e gabinetes de gestão integrada e a formação padronizada.</p>\n        "
+                },
+                {
+                                "numero": 32,
+                                "materia": "Legislação de Trânsito • CTB e Guarda Municipal",
+                                "destino": "g3-dir",
+                                "enunciado": "Na fiscalização do trânsito na área central de Joinville, um condutor é flagrado pela guarnição utilizando o celular enquanto dirige e sem cinto de segurança. Nos termos do Código de Trânsito Brasileiro (CTB) e considerando o poder de autuação:",
+                                "alternativas": [
+                                                "As Guardas Municipais não possuem competência, em nenhuma hipótese, para lavrar autos de infração de trânsito.",
+                                                "A competência municipal no trânsito restringe-se apenas às autuações de estacionamento rotativo em vias sem sinalização vertical.",
+                                                "As infrações de uso de celular e falta de cinto são exclusivas de radares eletrônicos, sendo vedada a autuação presencial e flagrante pelo agente de rua.",
+                                                "A Guarda Municipal pode lavrar o auto de infração se houver convênio ou designação da autoridade municipal de trânsito competente para fiscalização viária.",
+                                                "O agente só pode autuar mediante prévia autorização da Polícia Rodoviária Federal através de canal de rádio direto durante a ocorrência."
+                                ],
+                                "correta": 3,
+                                "comentario": "\n            <p><strong>Gabarito: (D).</strong></p>\n            <p>Conforme o <strong>art. 24 do CTB</strong> e o entendimento consolidado pelo STF, compete aos órgãos e entidades executivos de trânsito dos Municípios fiscalizar, autuar e aplicar penalidades por infrações de circulação, estacionamento e parada. A Guarda Municipal, quando designada pela autoridade municipal de trânsito ou mediante convênio, pode lavrar autos de infração viária, incluindo o uso de celular ao volante e a falta do cinto de segurança.</p>\n            <p><strong>Erros nas demais:</strong> (A) e (B) negam ou restringem indevidamente a competência municipal; (C) admite-se a autuação presencial pelo agente de trânsito; (E) não há subordinação à PRF em vias urbanas municipais.</p>\n        "
+                },
+                {
+                                "numero": 33,
+                                "materia": "Legislação Especial • Estatuto da Pessoa Idosa",
+                                "destino": "g4-esq",
+                                "enunciado": "De acordo com o Estatuto da Pessoa Idosa (Lei nº 10.741/2003), nos casos em que uma pessoa idosa de 82 anos sofre agressões físicas por parte de familiares dentro de sua residência, deve-se atentar que os crimes previstos nesta lei, cuja pena máxima privativa de liberdade não ultrapasse 4 (quatro) anos, têm uma peculiaridade processual:",
+                                "alternativas": [
+                                                "Aplica-se o procedimento dos Juizados Especiais Cíveis e Criminais (Lei nº 9.099/1995).",
+                                                "A competência desloca-se automaticamente para a Justiça Federal, por ferir tratado internacional de Direitos Humanos.",
+                                                "Somente admitem representação formal do próprio ofendido, não sendo possível a ação penal pública incondicionada.",
+                                                "Não admitem fiança, dada a vulnerabilidade presumida absoluta da vítima com mais de 80 anos.",
+                                                "A pena será aumentada pela metade, independente de qualificadoras ou outras agravantes genéricas."
+                                ],
+                                "correta": 0,
+                                "comentario": "\n            <p><strong>Gabarito: (A).</strong></p>\n            <p>O <strong>art. 94 da Lei nº 10.741/2003</strong> estabelece que <em>\"aos crimes previstos nesta Lei, cuja pena máxima privativa de liberdade não ultrapasse 4 (quatro) anos, aplica-se o procedimento previsto na Lei nº 9.099, de 26 de setembro de 1995\"</em> (ressaltando-se que o STF, na ADI 3.096, interpretou a norma no sentido de aplicar-se apenas o rito sumaríssimo para garantir celeridade, sem estender benefícios despenalizadores aos crimes com pena superior a 2 anos).</p>\n            <p><strong>Erros nas demais:</strong> (B) a competência é em regra da Justiça Estadual; (C) pelo art. 95, os crimes do Estatuto são de ação penal pública incondicionada; (D) e (E) criam regras inexistentes no texto legal.</p>\n        "
+                },
+                {
+                                "numero": 34,
+                                "materia": "Legislação Municipal • Lei Orgânica de Joinville",
+                                "destino": "g4-esq",
+                                "enunciado": "A Lei Orgânica do Município de Joinville é a norma fundamental que dita a organização político-administrativa da cidade. No que tange à atuação do Poder Executivo em situações emergenciais e à relação com os órgãos de segurança, a LOM preconiza que a Guarda Municipal:",
+                                "alternativas": [
+                                                "Apoia-se nas diretrizes exclusivas da Câmara de Vereadores, não devendo reportar-se ao Prefeito durante decretação de calamidade pública.",
+                                                "É financiada por um fundo federal intransferível, operando administrativamente desvinculada das secretarias do município.",
+                                                "Será gerida temporariamente pelo Governador do Estado caso seja declarada situação de emergência ambiental no município.",
+                                                "Exerce a fiscalização tributária municipal de grandes empresas, atuando diretamente em penhoras fiscais.",
+                                                "Tem como base os princípios da razoabilidade e moralidade administrativa aplicados pela Lei Orgânica a toda a administração local."
+                                ],
+                                "correta": 4,
+                                "comentario": "\n            <p><strong>Gabarito: (E).</strong></p>\n            <p>Como órgão integrante do Poder Executivo Municipal e da Administração Direta, a Guarda Municipal submete-se aos princípios constitucionais e aos previstos na Lei Orgânica do Município, entre eles legalidade, impessoalidade, <strong>moralidade</strong>, publicidade, eficiência e <strong>razoabilidade</strong>.</p>\n            <p><strong>Erros nas demais:</strong> (A), (B), (C) e (D) contrariam a autonomia municipal, a subordinação ao Poder Executivo local e as atribuições institucionais da Guarda Municipal.</p>\n        "
+                },
+                {
+                                "numero": 35,
+                                "materia": "Legislação Municipal • LC nº 678/2024 e LC nº 397/2013",
+                                "destino": "g4-dir",
+                                "enunciado": "As alterações promovidas pela Lei Complementar nº 678/2024 modernizaram aspectos gerenciais e operacionais da Guarda Municipal de Joinville (atualizando a LC nº 397/2013). Dentre os princípios institucionais que regem a conduta dos Guardas e balizam a atuação em operações conjuntas, destaca-se:",
+                                "alternativas": [
+                                                "O compromisso inegociável de sigilo absoluto das ocorrências, impedindo a partilha de informações mesmo com outros órgãos de segurança em caso de flagrante.",
+                                                "A atuação integrada com os demais órgãos de segurança pública e a priorização das ações preventivas e comunitárias.",
+                                                "O dever de substituir e assumir a titularidade de investigações em andamento pela Polícia Civil no perímetro central da cidade.",
+                                                "O estabelecimento de patrulhamento de fronteiras estaduais, ampliando o poder de polícia da corporação para os limites litorâneos do estado.",
+                                                "A primazia pelo uso letal em ocorrências de trânsito em oposição às técnicas de negociação de conflito."
+                                ],
+                                "correta": 1,
+                                "comentario": "\n            <p><strong>Gabarito: (B).</strong></p>\n            <p>Alinhada ao SUSP e ao Estatuto Geral das Guardas Municipais, a legislação da GMJ destaca como eixos de atuação o <strong>patrulhamento preventivo</strong>, o <strong>policiamento comunitário</strong>, o uso proporcional da força e a <strong>atuação integrada</strong> com os demais órgãos de segurança pública e de fiscalização municipal.</p>\n            <p><strong>Erros nas demais:</strong> (A) contraria a interoperabilidade e cooperação entre órgãos; (C) a titularidade investigativa é da Polícia Civil; (D) a atuação da Guarda limita-se ao território municipal; (E) contraria o princípio do uso progressivo e proporcional da força.</p>\n        "
+                }
+];
+
+            const LETRAS = ["A", "B", "C", "D", "E"];
+            const respostas = {};
+            let finalizado = false;
+            let segundos = 0;
+            let timerId = null;
+
+            const elContador = document.getElementById("contador-respondidas");
+            const elBarra = document.getElementById("barra-progresso");
+            const elCronometro = document.getElementById("cronometro");
+            const elPainelRes = document.getElementById("painel-resultado");
+            const elAviso = document.getElementById("aviso-incompleto");
+            const elAvisoTexto = document.getElementById("aviso-incompleto-texto");
+            const btnFinalizar = document.getElementById("btn-finalizar-prova");
+            const btnAtalho = document.getElementById("btn-ir-finalizar");
+
+            function formatarTempo(totalSeg) {
+                const m = String(Math.floor(totalSeg / 60)).padStart(2, "0");
+                const s = String(totalSeg % 60).padStart(2, "0");
+                return m + ":" + s;
+            }
+
+            function iniciarCronometro() {
+                if (timerId) clearInterval(timerId);
+                segundos = 0;
+                elCronometro.textContent = "00:00";
+                timerId = setInterval(function () {
+                    segundos++;
+                    elCronometro.textContent = formatarTempo(segundos);
+                }, 1000);
+            }
+
+            function atualizarContador() {
+                const qtd = Object.keys(respostas).length;
+                elContador.textContent = qtd + " / " + QUESTOES.length;
+                elBarra.style.width = ((qtd / QUESTOES.length) * 100) + "%";
+            }
+
+            function criarElementoQuestao(q) {
+                const art = document.createElement("article");
+                art.className = "questao-item";
+                art.id = "questao-" + q.numero;
+
+                const numFmt = String(q.numero).padStart(2, "0");
+
+                let itensHtml = "";
+                if (q.itens && q.itens.length) {
+                    itensHtml = '<div class="questao-citacao">' +
+                        q.itens.map(function (item) { return "<div>" + item + "</div>"; }).join("") +
+                        "</div>";
+                }
+
+                let enunciadoPosHtml = q.enunciadoPos
+                    ? '<p class="questao-enunciado">' + q.enunciadoPos + "</p>"
+                    : "";
+
+                const altsHtml = q.alternativas.map(function (texto, idx) {
+                    return (
+                        '<button type="button" class="alternativa-btn" data-q="' + q.numero + '" data-idx="' + idx + '">' +
+                        '<span class="alt-letra">' + LETRAS[idx] + "</span>" +
+                        '<span class="alt-texto">' + texto + "</span>" +
+                        "</button>"
+                    );
+                }).join("");
+
+                art.innerHTML =
+                    '<div class="questao-topo">' +
+                        '<span class="questao-num">QUESTÃO ' + numFmt + "</span>" +
+                        '<span class="questao-tag-materia">' + (q.materia || "") + "</span>" +
+                        '<span class="questao-status-badge" id="badge-q-' + q.numero + '"></span>' +
+                    "</div>" +
+                    '<p class="questao-enunciado">' + q.enunciado + "</p>" +
+                    itensHtml +
+                    enunciadoPosHtml +
+                    '<div class="alternativas-lista">' + altsHtml + "</div>" +
+                    '<div class="comentario-box" id="com-q-' + q.numero + '">' +
+                        '<div class="comentario-titulo"><i class="fa-solid fa-book-open"></i> Comentário Jurídico • Conhecimentos Específicos I</div>' +
+                        q.comentario +
+                    "</div>";
+
+                return art;
+            }
+
+            function renderizarQuestoes() {
+                document.querySelectorAll(".questao-item").forEach(function (el) {
+                    el.remove();
+                });
+
+                QUESTOES.forEach(function (q) {
+                    const col = document.getElementById(q.destino);
+                    if (col) {
+                        col.appendChild(criarElementoQuestao(q));
+                    }
+                });
+
+                document.querySelectorAll(".alternativa-btn").forEach(function (btn) {
+                    btn.addEventListener("click", function () {
+                        if (finalizado) return;
+                        const numQ = Number(btn.getAttribute("data-q"));
+                        const idx = Number(btn.getAttribute("data-idx"));
+                        respostas[numQ] = idx;
+
+                        const grupoBtns = document.querySelectorAll('.alternativa-btn[data-q="' + numQ + '"]');
+                        grupoBtns.forEach(function (b) { b.classList.remove("selecionada"); });
+                        btn.classList.add("selecionada");
+
+                        elAviso.style.display = "none";
+                        atualizarContador();
+                    });
+                });
+            }
+
+            function executarCorrecao() {
+                finalizado = true;
+                if (timerId) clearInterval(timerId);
+                elAviso.style.display = "none";
+                btnFinalizar.style.display = "none";
+                btnAtalho.style.display = "none";
+                document.getElementById("area-finalizar").style.display = "none";
+
+                let acertos = 0;
+                let brancos = 0;
+                const miniGrid = document.getElementById("gabarito-mini-grid");
+                miniGrid.innerHTML = "";
+
+                QUESTOES.forEach(function (q) {
+                    const marcada = Object.prototype.hasOwnProperty.call(respostas, q.numero) ? respostas[q.numero] : null;
+                    const btns = document.querySelectorAll('.alternativa-btn[data-q="' + q.numero + '"]');
+                    const badge = document.getElementById("badge-q-" + q.numero);
+                    const com = document.getElementById("com-q-" + q.numero);
+
+                    btns.forEach(function (b) {
+                        b.disabled = true;
+                        const idx = Number(b.getAttribute("data-idx"));
+                        if (idx === q.correta) {
+                            b.classList.add("correta");
+                        } else if (marcada !== null && idx === marcada && marcada !== q.correta) {
+                            b.classList.add("incorreta");
+                        }
+                    });
+
+                    const pill = document.createElement("button");
+                    pill.type = "button";
+                    const numFmt = String(q.numero).padStart(2, "0");
+
+                    if (marcada === null) {
+                        brancos++;
+                        badge.className = "questao-status-badge branco";
+                        badge.innerHTML = '<i class="fa-regular fa-circle"></i> Em branco • Gab: ' + LETRAS[q.correta];
+                        pill.className = "gab-pill branco";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    } else if (marcada === q.correta) {
+                        acertos++;
+                        badge.className = "questao-status-badge ok";
+                        badge.innerHTML = '<i class="fa-solid fa-check"></i> Acertou';
+                        pill.className = "gab-pill ok";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    } else {
+                        badge.className = "questao-status-badge err";
+                        badge.innerHTML = '<i class="fa-solid fa-xmark"></i> Errou • Gab: ' + LETRAS[q.correta];
+                        pill.className = "gab-pill err";
+                        pill.textContent = numFmt + " (" + LETRAS[q.correta] + ")";
+                    }
+
+                    pill.addEventListener("click", function () {
+                        const alvo = document.getElementById("questao-" + q.numero);
+                        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+                    });
+                    miniGrid.appendChild(pill);
+
+                    com.classList.add("visivel");
+                });
+
+                const pct = Math.round((acertos / QUESTOES.length) * 100);
+                const elAcertos = document.getElementById("res-acertos");
+                const elPct = document.getElementById("res-percentual");
+                const elBranco = document.getElementById("res-branco");
+                const elTempo = document.getElementById("res-tempo");
+                const elMsg = document.getElementById("res-mensagem");
+
+                elAcertos.textContent = acertos + " / " + QUESTOES.length;
+                elPct.textContent = pct + "%";
+                elPct.className = "res-card-valor " + (pct >= 60 ? "aprovado" : "atencao");
+                elBranco.textContent = brancos;
+                elTempo.textContent = formatarTempo(segundos);
+
+                if (pct >= 80) {
+                    elMsg.textContent = "Excelente desempenho no padrão Instituto AOCP! Revise os comentários das questões em que teve dúvida para manter a precisão.";
+                } else if (pct >= 60) {
+                    elMsg.textContent = "Bom ritmo de treino! Aproveite os comentários abaixo para fixar a legislação institucional, constitucional, penal e especial.";
+                } else {
+                    elMsg.textContent = "Hora de reforçar a matéria! Leia cada comentário abaixo com atenção para consolidar a base jurídica da prova.";
+                }
+
+                elPainelRes.style.display = "block";
+                elPainelRes.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+
+            function tentarFinalizar() {
+                if (finalizado) return;
+                const respondidas = Object.keys(respostas).length;
+                const faltam = QUESTOES.length - respondidas;
+                if (faltam > 0) {
+                    elAvisoTexto.innerHTML =
+                        "<strong>Atenção:</strong> você deixou <strong>" + faltam +
+                        (faltam === 1 ? " questão</strong> em branco." : " questões</strong> em branco.") +
+                        " No dia da prova não há penalidade por chute. Deseja revisar antes de corrigir?";
+                    elAviso.style.display = "block";
+                    elAviso.scrollIntoView({ behavior: "smooth", block: "center" });
+                } else {
+                    executarCorrecao();
+                }
+            }
+
+            function refazerBloco() {
+                finalizado = false;
+                Object.keys(respostas).forEach(function (k) { delete respostas[k]; });
+                elPainelRes.style.display = "none";
+                elAviso.style.display = "none";
+                document.getElementById("area-finalizar").style.display = "block";
+                btnFinalizar.style.display = "inline-flex";
+                btnAtalho.style.display = "inline-flex";
+                renderizarQuestoes();
+                atualizarContador();
+                iniciarCronometro();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+
+            btnFinalizar.addEventListener("click", tentarFinalizar);
+            btnAtalho.addEventListener("click", function () {
+                document.getElementById("area-finalizar").scrollIntoView({ behavior: "smooth", block: "center" });
+            });
+            document.getElementById("btn-confirmar-corrigir").addEventListener("click", executarCorrecao);
+            document.getElementById("btn-voltar-revisar").addEventListener("click", function () {
+                elAviso.style.display = "none";
+                for (let i = 0; i < QUESTOES.length; i++) {
+                    const numQ = QUESTOES[i].numero;
+                    if (!Object.prototype.hasOwnProperty.call(respostas, numQ)) {
+                        const alvo = document.getElementById("questao-" + numQ);
+                        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "center" });
+                        break;
+                    }
+                }
+            });
+            document.getElementById("btn-refazer-topo").addEventListener("click", refazerBloco);
+
+            renderizarQuestoes();
+            atualizarContador();
+            iniciarCronometro();
+
+            // ======================================================================
+            // PROTOCOLO RED TEAM: PROTEÇÃO INTEGRAL DO CONTEÚDO INÉDITO
+            // ======================================================================
+            const msgSeg = "🔒 PROTOCOLO DE SEGURANÇA:\nEsta ação não é permitida na plataforma Método Missão. Este simulado é 100% inédito e protegido por direitos autorais (Lei nº 9.610/98).";
+
+            document.addEventListener("contextmenu", function (e) {
+                e.preventDefault();
+                alert(msgSeg);
+            });
+
+            document.addEventListener("keydown", function (e) {
+                const k = (e.key || "").toLowerCase();
+                if (
+                    e.key === "F12" ||
+                    (e.ctrlKey && e.shiftKey && (k === "i" || k === "j" || k === "c")) ||
+                    (e.ctrlKey && (k === "u" || k === "s" || k === "c" || k === "p"))
+                ) {
+                    e.preventDefault();
+                    alert(msgSeg);
+                    return false;
+                }
+            });
+
+            document.addEventListener("keyup", function (e) {
+                if (e.key === "PrintScreen" || e.keyCode === 44) {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText("Conteúdo Protegido por Direitos Autorais - Método Missão 2026").catch(function () {});
+                    }
+                    alert(msgSeg);
+                }
+            });
+
+            window.addEventListener("blur", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "blur(15px)";
+            });
+
+            window.addEventListener("focus", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "none";
+            });
+
+            document.addEventListener("selectstart", function (e) {
+                const tag = e.target && e.target.tagName;
+                if (tag !== "INPUT" && tag !== "TEXTAREA") {
+                    e.preventDefault();
+                }
+            });
+
+            document.addEventListener("dragstart", function (e) {
+                e.preventDefault();
+            });
+
+            document.addEventListener("copy", function (e) {
+                e.preventDefault();
+                if (e.clipboardData) {
+                    e.clipboardData.setData("text/plain", "Conteúdo Protegido por Direitos Autorais - Método Missão (metodomissao.com)");
+                }
+            });
+
+            document.addEventListener("cut", function (e) {
+                e.preventDefault();
+            });
+
+            document.addEventListener("visibilitychange", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = document.hidden ? "blur(15px)" : "none";
+            });
+
+            window.addEventListener("pageshow", function () {
+                const c = document.getElementById("simulador-container");
+                if (c) c.style.filter = "none";
+            });
+
+        })();
+    </script>
     <script src="protecao-simulado.js"></script>
 </body>
 
