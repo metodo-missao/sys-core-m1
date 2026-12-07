@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Método Missão - Direitos e Garantias Fundamentais (Premium)</title>
+    <title>Método Missão • Direito Constitucional: Direitos e Garantias Fundamentais (Arts. 5º ao 10 e 14 ao 17)</title>
 
     <style>
         /* ==========================================
@@ -34,7 +34,7 @@
         body {
             background-color: #02112e;
             color: #ffffff;
-            font-family: 'Segoe UI', sans-serif;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
             padding: 30px 20px;
             display: flex;
             justify-content: center;
@@ -62,12 +62,17 @@
 
         .topo-marca {
             border-bottom: 2px solid #ffca28;
-            padding-bottom: 20px;
-            margin-bottom: 40px;
+            padding-bottom: 18px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
         .marca-sequencial {
-            font-size: 1.8rem;
+            font-size: 1.65rem;
             font-weight: 900;
         }
 
@@ -76,11 +81,31 @@
         }
 
         .subtitulo {
-            font-size: 1.3rem;
+            font-size: 1.15rem;
             color: #a5b1c2;
-            margin-left: 15px;
+            margin-left: 12px;
             border-left: 2px solid #415a77;
-            padding-left: 15px;
+            padding-left: 12px;
+        }
+
+        .btn-voltar-topo {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-voltar-topo:hover {
+            border-color: #ffca28;
+            color: #ffca28;
         }
 
         .questao-bloco,
@@ -104,10 +129,11 @@
             height: 100%;
             z-index: 0;
             pointer-events: none;
-            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.05)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.10)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
             background-repeat: repeat;
         }
 
+        .conteudo-aula,
         .questao-texto-bloco,
         .opcoes-container,
         .btn-verificar,
@@ -152,11 +178,9 @@
             width: 20px;
             height: 20px;
             cursor: pointer;
+            flex-shrink: 0;
         }
 
-        /* ==========================================
-           ESTILOS DA TESOURINHA
-           ========================================== */
         .opcao.riscada {
             text-decoration: line-through;
             opacity: 0.4;
@@ -199,6 +223,14 @@
             border: 1px solid #0b2c6e;
         }
 
+        .feedback-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .feedback-box p:last-child {
+            margin-bottom: 0;
+        }
+
         .gabarito-letra {
             color: #2ecc71;
             font-weight: 800;
@@ -231,7 +263,7 @@
             text-align: right;
             font-size: 0.75rem;
             font-weight: 700;
-            color: rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.12);
             margin-top: -10px;
             margin-bottom: 20px;
             padding-right: 5px;
@@ -249,9 +281,6 @@
             line-height: 1.6;
         }
 
-        /* ==========================================
-           3. ESTILO DO ALERTA PROFISSIONAL
-           ========================================== */
         #alerta-protecao {
             display: none;
             position: fixed;
@@ -299,84 +328,57 @@
             text-transform: uppercase;
         }
 
-        /* ==========================================
-           4. INFO DO TOTAL DE QUESTÕES
-           ========================================== */
-        .info-simulado {
-            background-color: #031842;
-            border: 1px solid #0b2c6e;
-            padding: 15px;
-            border-radius: 8px;
-            text-align: center;
-            color: #a5b1c2;
-            font-weight: 600;
-            margin-bottom: 30px;
-            font-size: 0.95rem;
-        }
-
-        .info-destaque {
-            color: #ffca28;
-            font-weight: 800;
-            font-size: 1.1rem;
+        .container[data-aula-premium="true"] {
+            display: none;
         }
     </style>
 </head>
 
 <body>
-    <div class="container">
+    <div class="container" data-aula-premium="true">
         <div class="topo-marca">
-            <div class="marca-sequencial">MÉTODO<span class="ouro">MISSÃO</span> <span class="subtitulo">QUESTÕES
-                    AUTORAIS</span></div>
+            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">DIREITO CONSTITUCIONAL</span></div>
+            <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
         </div>
 
-        <!-- =========================================================================
-     ESPAÇO 1: MINI-AULA EM HTML — DIREITOS E GARANTIAS (ART. 5º AO 17)
-     ========================================================================= -->
-        <div class="mini-aula-bloco"
-            style="background-color: #031842; padding: 30px; border-radius: 12px; margin-bottom: 30px; border: 1px solid #0b2c6e; line-height: 1.6;">
-            <h2 style="color: #ffca28; font-size: 1.4rem; margin-top: 0; margin-bottom: 15px; font-weight: 800;">
-                🧠 RESUMO DIRECIONADO — DIREITOS E GARANTIAS FUNDAMENTAIS
-                <br>
-                (ART. 5º AO 17 DA CF/88 — CARREIRAS POLICIAIS)
-            </h2>
-
-            <p style="color: #ffffff; margin-bottom: 12px;">
-                Os Direitos e Garantias são o "coração" das provas policiais. Bancas de concursos, cobram a letra fria
-                misturada com <strong>casos práticos da atividade de segurança</strong>. Cuidado extremo com a troca de
-                palavras (ex: autorização vs. prévio aviso) e com as regras que envolvem a carreira militar.
-            </p>
-
-            <ul style="color: #ffffff; padding-left: 20px; margin-bottom: 0;">
-                <li style="margin-bottom: 8px;">
-                    <strong style="color: #ffca28;">Inviolabilidades (Art. 5º):</strong> Domicílio pode ser violado à
-                    noite <strong>apenas</strong> por flagrante, desastre ou socorro (ordem judicial é <strong>só de
-                        dia</strong>). As comunicações telefônicas exigem ordem <strong>judicial</strong> para
-                    investigação criminal.
-                </li>
-                <li style="margin-bottom: 8px;">
-                    <strong style="color: #ffca28;">Remédios e Crimes:</strong> O <em>Habeas Corpus</em> (locomoção) e o
-                    <em>Habeas Data</em> (informação pessoal) são gratuitos. Na prova, lembre: <strong>Racismo e Grupos
-                        Armados</strong> são imprescritíveis; os <strong>3T (Tortura, Tráfico, Terrorismo) +
-                        Hediondos</strong> são inafiançáveis e insuscetíveis de graça.
-                </li>
-                <li style="margin-bottom: 8px;">
-                    <strong style="color: #ffca28;">Direito de Reunião:</strong> Independe de autorização! A banca
-                    sempre tenta colocar que precisa pedir permissão. A CF exige apenas o <strong>prévio aviso</strong>.
-                </li>
-                <li style="margin-bottom: 0;">
-                    <strong style="color: #ffca28;">Regras aos Militares (Arts. 14 e 142):</strong> Militar não faz
-                    greve e não se sindicaliza. Para eleições: se tiver <strong>menos de 10 anos</strong> de serviço,
-                    afasta-se da atividade. Se tiver <strong>mais de 10 anos</strong>, é agregado pela autoridade e
-                    passa à inatividade no ato da <em>diplomação</em> (a banca vai dizer "posse" para te enganar).
-                </li>
-            </ul>
+        <!-- ESPAÇO 1: MINI-AULA REVISADA (ARTS. 5º AO 10 E 14 AO 17) -->
+        <div class="mini-aula-bloco" style="line-height: 1.65;">
+            <div class="conteudo-aula">
+                <h2 style="color: #ffca28; font-size: 1.35rem; margin-top: 0; margin-bottom: 14px; font-weight: 800;">
+                    RESUMO DIRECIONADO • DIREITOS E GARANTIAS FUNDAMENTAIS (ARTS. 5º AO 10 E 14 AO 17 DA CF/88)
+                </h2>
+                <p style="color: #ffffff; margin-bottom: 14px;">
+                    Este bloco reúne os pontos mais exigidos em carreiras policiais sobre direitos individuais e coletivos, direitos sociais, direitos políticos e partidos políticos. Revise os detalhes abaixo antes de resolver as 10 questões:
+                </p>
+                <ul style="color: #ffffff; padding-left: 20px; margin-bottom: 0;">
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Inviolabilidades, Reunião e Associações (Art. 5º, XI, XII, XVI e XIX):</strong> ingresso em domicílio sem consentimento à noite somente em <strong>flagrante delito, desastre ou para prestar socorro</strong>; por determinação judicial, <strong>apenas durante o dia</strong>. Interceptação telefônica exige ordem judicial para <strong>investigação criminal ou instrução processual penal</strong>. Reunião em local aberto ao público independe de autorização, exigindo apenas <strong>prévio aviso</strong>. Associação só é suspensa por decisão judicial, e dissolvida compulsoriamente por <strong>decisão judicial transitada em julgado</strong>.
+                    </li>
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Crimes, Penas e Direitos do Preso (Art. 5º, XLII a XLVII e LXI a LXVI):</strong> <strong>racismo</strong> e <strong>ação de grupos armados</strong> contra a ordem constitucional são inafiançáveis e <strong>imprescritíveis</strong>; <strong>tortura, tráfico, terrorismo e hediondos</strong> são inafiançáveis e <strong>insuscetíveis de graça ou anistia</strong>. Pena de morte é vedada, salvo <strong>guerra declarada</strong>. A prisão e o local onde se encontre o preso comunicam-se <strong>imediatamente</strong> ao juiz e à família ou pessoa indicada; a prisão ilegal é imediatamente <strong>relaxada</strong> pela autoridade judiciária.
+                    </li>
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Remédios Constitucionais (Art. 5º, LXVIII a LXXIII e LXXVII):</strong> <em>habeas corpus</em> (locomoção) e <em>habeas data</em> (acesso/retificação de dados pessoais) são <strong>gratuitos</strong>. No mandado de segurança coletivo, exige-se constituição e funcionamento há pelo menos <strong>1 ano</strong> para associações. Na ação popular (proposta por cidadão), o autor é isento de custas e sucumbência, <strong>salvo comprovada má-fé</strong>.
+                    </li>
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Direitos Sociais, Sindicatos e Greve (Arts. 6º ao 10):</strong> o art. 6º inclui expressamente <strong>moradia, alimentação e transporte</strong>. O art. 7º proíbe trabalho noturno, perigoso ou insalubre a menores de 18 e qualquer trabalho a menores de 16, <strong>salvo aprendiz a partir de 14 anos</strong>; a prescrição trabalhista é de 5 anos (limite de 2 anos após a extinção do contrato) para urbanos e rurais. Nos sindicatos (art. 8º), vigora a <strong>unicidade sindical</strong> em base não inferior a um Município, a liberdade de filiação e a estabilidade do dirigente desde o <strong>registro da candidatura</strong> até 1 ano após o mandato.
+                    </li>
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Direitos Políticos e Militares (Arts. 14 a 16):</strong> estrangeiros e <strong>conscritos</strong> (durante o serviço militar obrigatório) são inalistáveis. Militar com <strong>menos de 10 anos</strong> de serviço afasta-se da atividade; com <strong>mais de 10 anos</strong>, é agregado e passa à inatividade no ato da <strong>diplomação</strong>. Idades mínimas: 35 (Presidente/Vice/Senador), 30 (Governador/Vice), 21 (Deputados/Prefeito/Vice/Juiz de Paz) e 18 (Vereador). É <strong>vedada a cassação</strong> de direitos políticos (art. 15). A lei que altera o processo eleitoral <strong>entra em vigor na data da publicação</strong>, mas não se aplica à eleição que ocorra até <strong>1 ano</strong> da vigência (art. 16).
+                    </li>
+                    <li style="margin-bottom: 0;">
+                        <strong style="color: #ffca28;">Partidos Políticos (Art. 17):</strong> possuem caráter nacional, autonomia interna e vedação ao recebimento de recursos estrangeiros e ao uso de organização paramilitar; são <strong>vedadas coligações nas eleições proporcionais</strong>; adquirem personalidade jurídica na forma da lei civil e registram seus estatutos no TSE; o acesso ao fundo partidário e ao rádio/TV depende de cláusula de desempenho.
+                    </li>
+                </ul>
+            </div>
         </div>
 
+        <!-- O motor injetará dinamicamente todos os blocos de questões aqui -->
         <div id="simulador-container"></div>
 
+        <!-- Rodapé Institucional -->
         <footer class="footer-institucional">
-            &copy; 2026 Método Missão. Todos os direitos reservados.<br>
-            Plataforma oficial da metodologia de estudos Método Missão.
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
         </footer>
     </div>
 
@@ -389,10 +391,152 @@
         </div>
     </div>
 
+    <!-- SCRIPTS DO SISTEMA -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="supabase-init.js"></script>
     <script src="motor-simulador.js"></script>
-    <script src="dados-constitucional-direitos-fundamentais.js"></script>
+    <script>
+        const QUESTOES = [
+            {
+                        "numero": 1,
+                        "enunciado": "Às 23h15, durante patrulhamento de rotina, uma equipe policial recebeu dois acionamentos simultâneos: na Casa 1, vizinhos ouviram disparos e gritos de socorro; na Casa 2, havia mandado judicial de busca e apreensão expedido naquela tarde para apurar furto qualificado ocorrido semanas antes, sem flagrante em curso. Paralelamente, o delegado de outro caso solicitou interceptação telefônica para instruir procedimento administrativo disciplinar. À luz do art. 5º, incisos XI e XII, da Constituição Federal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A equipe pode ingressar à noite tanto na Casa 1 quanto na Casa 2 sem consentimento do morador, pois a determinação judicial afasta o limite diurno; já a interceptação telefônica exige ordem judicial para investigação criminal ou instrução processual penal.",
+                                    "A equipe deve aguardar o dia para ingressar na Casa 1 por faltar ordem judicial, mas pode cumprir de imediato o mandado na Casa 2; quanto à interceptação telefônica, ela depende de ordem judicial e aplica-se somente à esfera criminal.",
+                                    "A equipe pode entrar à noite na Casa 1 por flagrante ou socorro, mas deve aguardar o dia para cumprir o mandado na Casa 2; já a interceptação telefônica exige ordem judicial apenas para investigação criminal ou instrução processual penal.",
+                                    "A equipe pode entrar à noite na Casa 1 por flagrante ou socorro e deve aguardar o dia na Casa 2; quanto à interceptação telefônica, o juiz pode determiná-la diretamente para investigação criminal, instrução penal ou processo administrativo disciplinar.",
+                                    "A equipe pode entrar à noite na Casa 1 apenas mediante autorização prévia do morador ou do delegado, enquanto na Casa 2 o mandado judicial vale a qualquer hora; já a interceptação telefônica depende sempre de decisão judicial."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>Pelo <strong>art. 5º, inciso XI, da CF/88</strong>, a casa é asilo inviolável do indivíduo, admitindo ingresso sem consentimento do morador a qualquer hora (dia ou noite) em caso de <strong>flagrante delito, desastre ou para prestar socorro</strong> (Casa 1), e <strong>somente durante o dia</strong> por determinação judicial (Casa 2). Já pelo <strong>art. 5º, inciso XII</strong>, a interceptação das comunicações telefônicas depende de <strong>ordem judicial</strong>, nas hipóteses e na forma que a lei estabelecer, para fins de <strong>investigação criminal ou instrução processual penal</strong> (não cabe ordem originária para processo administrativo disciplinar, ainda que posteriormente admitida prova emprestada).</p><p><strong>Erros nas demais:</strong> (A) permite indevidamente cumprimento noturno de mandado judicial sem consentimento; (B) inverte a regra da Casa 1 (flagrante e socorro dispensam mandado e horário diurno) com a da Casa 2; (D) estende indevidamente a ordem de interceptação telefônica ao processo administrativo disciplinar; (E) condiciona o flagrante/socorro ao consentimento ou ao delegado e estende o mandado judicial ao período noturno.</p>"
+            },
+            {
+                        "numero": 2,
+                        "enunciado": "Um grupo de moradores convocou manifestação pacífica e sem armas em praça pública, enviando prévio aviso à autoridade competente. Na mesma semana, o Ministério Público requereu judicialmente a dissolução compulsória de uma associação civil suspeita de desvio de finalidade e a suspensão imediata de suas atividades. Considerando o disposto no art. 5º, incisos XVI a XXI, da Constituição Federal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A reunião em local aberto ao público independe de autorização, exigindo prévio aviso e não frustração de reunião anterior; já a suspensão de atividades da associação exige decisão judicial, e a dissolução compulsória exige trânsito em julgado.",
+                                    "A reunião em local aberto ao público independe de autorização, exigindo apenas prévio aviso à autoridade competente; quanto à associação, tanto a suspensão de atividades quanto a dissolução compulsória dependem de decisão judicial transitada em julgado.",
+                                    "A reunião pacífica em local aberto ao público independe de autorização e dispensa qualquer aviso prévio à autoridade competente; já a associação pode ter suas atividades suspensas por decisão judicial ou por ato fundamentado do Poder Executivo.",
+                                    "A reunião sem armas em praça pública exige autorização prévia da autoridade policial para não frustrar outro evento convocado; já a dissolução compulsória da associação exige decisão judicial transitada em julgado, dispensada na simples suspensão.",
+                                    "A criação de associações civis independe de autorização estatal, mas a dissolução compulsória pode ser decretada liminarmente pelo juiz antes do trânsito em julgado quando houver interesse público relevante, sendo livre a reunião com prévio aviso."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>Pelo <strong>art. 5º, inciso XVI, da CF/88</strong>, todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, <strong>independentemente de autorização</strong>, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido <strong>prévio aviso</strong> à autoridade competente. Pelo <strong>art. 5º, inciso XIX</strong>, as associações só podem ser compulsoriamente dissolvidas ou ter suas atividades suspensas por <strong>decisão judicial</strong>, exigindo-se, no primeiro caso (dissolução compulsória), o <strong>trânsito em julgado</strong>.</p><p><strong>Erros nas demais:</strong> (B) exige trânsito em julgado também para a simples suspensão de atividades; (C) dispensa o prévio aviso e admite suspensão pelo Poder Executivo; (D) troca \"prévio aviso\" por \"autorização prévia\"; (E) admite dissolução compulsória liminar antes do trânsito em julgado.</p>"
+            },
+            {
+                        "numero": 3,
+                        "enunciado": "A respeito dos mandados constitucionais de criminalização e das penas vedadas previstos no art. 5º, incisos XLII a XLVII, da Constituição Federal de 1988, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A prática do racismo, a tortura e o tráfico ilícito de entorpecentes constituem crimes inafiançáveis e imprescritíveis, vedando-se a pena de morte em qualquer hipótese, salvo se declarada guerra externa por decreto legislativo.",
+                                    "A tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos são inafiançáveis e imprescritíveis, admitindo-se a concessão de anistia por lei complementar e vedando-se penas de caráter perpétuo e de banimento.",
+                                    "A ação de grupos armados contra a ordem constitucional e o racismo são inafiançáveis e imprescritíveis, sendo vedada de forma absoluta a pena de morte em todo o território nacional, ainda que em caso de guerra declarada.",
+                                    "A ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático é inafiançável e insuscetível de graça ou anistia, mas prescritível; já as penas de trabalhos forçados e cruéis são vedadas.",
+                                    "Racismo e ação de grupos armados contra a ordem constitucional são inafiançáveis e imprescritíveis; tortura, tráfico, terrorismo e hediondos são inafiançáveis e insuscetíveis de graça ou anistia; pena de morte só em guerra declarada."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>O <strong>art. 5º da CF/88</strong> distingue os regimes: são <strong>inafiançáveis e imprescritíveis</strong> o <strong>racismo</strong> (XLII) e a <strong>ação de grupos armados</strong>, civis ou militares, contra a ordem constitucional e o Estado Democrático (XLIV). São <strong>inafiançáveis e insuscetíveis de graça ou anistia</strong> a <strong>tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos</strong> (XLIII). Pelo inciso <strong>XLVII, alínea \"a\"</strong>, não haverá pena de morte, <strong>salvo em caso de guerra declarada</strong> (art. 84, XIX).</p><p><strong>Erros nas demais:</strong> (A) e (B) atribuem imprescritibilidade à tortura, ao tráfico, ao terrorismo e aos hediondos, além de admitir anistia em (B); (C) desconsidera a exceção constitucional da guerra declarada; (D) trata a ação de grupos armados como prescritível.</p>"
+            },
+            {
+                        "numero": 4,
+                        "enunciado": "Durante abordagem noturna, um cidadão é preso em flagrante por suspeita de roubo e conduzido à delegacia. Ao chegar, solicita que sua família seja avisada, pede assistência de advogado e opta por ficar em silêncio. Na lavratura do auto, verifica-se vício insanável que torna a prisão ilegal. Conforme o art. 5º, incisos LXI a LXVI, da Constituição Federal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A prisão e o local onde o detido se encontre devem ser comunicados ao juiz competente e à família em até 24 horas; o preso tem direito ao silêncio e à assistência de advogado, devendo a prisão ilegal ser relaxada pelo juiz mediante fiança.",
+                                    "A prisão e o local do detido comunicam-se imediatamente ao juiz e à família ou pessoa indicada; asseguram-se o silêncio, assistência familiar e de advogado e identificação dos responsáveis, relaxando-se de imediato a prisão ilegal.",
+                                    "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária ou policial competente, mas o exercício do direito ao silêncio pelo autuado em flagrante não afasta a assistência de advogado.",
+                                    "A prisão ilegal será imediatamente relaxada pela autoridade judiciária nos crimes afiançáveis, sendo assegurada ao preso a identificação dos responsáveis por sua prisão e por seu interrogatório, além da comunicação imediata ao juiz.",
+                                    "A prisão será comunicada imediatamente ao juiz competente, podendo a comunicação à família ser adiada por até 24 horas por conveniência da investigação; o preso será informado de seus direitos, entre os quais o de permanecer calado."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>Aplica os incisos do <strong>art. 5º da CF/88</strong>: comunicação <strong>imediata</strong> da prisão e do local onde se encontre o preso ao juiz competente e à família ou à pessoa por ele indicada (<strong>LXII</strong>); informação de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado (<strong>LXIII</strong>); identificação dos responsáveis por sua prisão ou por seu interrogatório policial (<strong>LXIV</strong>); e <strong>relaxamento imediato</strong> da prisão ilegal pela autoridade judiciária (<strong>LXV</strong>).</p><p><strong>Erros nas demais:</strong> (A) troca comunicação \"imediata\" por 24 horas e condiciona o relaxamento de prisão ilegal à fiança; (C) inclui \"autoridade policial\" como apta a expedir ordem de prisão (o inciso LXI exige autoridade <em>judiciária</em>); (D) restringe o relaxamento de prisão ilegal aos crimes afiançáveis; (E) admite o adiamento da comunicação à família, contrariando o inciso LXII.</p>"
+            },
+            {
+                        "numero": 5,
+                        "enunciado": "Considere três demandas distintas: (I) um cidadão teve negado administrativamente o acesso a informações sobre sua pessoa constantes de banco de dados governamental; (II) uma associação legalmente constituída há 8 meses pretende impetrar mandado de segurança coletivo em favor de seus associados; (III) um eleitor no gozo dos direitos políticos deseja anular contrato lesivo ao patrimônio público. À luz do art. 5º, incisos LXVIII a LXXIII e LXXVII, da Constituição Federal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Na situação I, cabe mandado de segurança individual gratuito; na situação II, a associação já possui legitimidade para o mandado de segurança coletivo; na situação III, cabe ação popular, isenta de custas salvo comprovada má-fé.",
+                                    "Na situação I, cabe habeas data gratuito; na situação II, a associação não tem legitimidade porque a Constituição exige funcionamento há pelo menos 2 anos; na situação III, cabe ação popular, isenta de custas judiciais em qualquer hipótese.",
+                                    "Na situação I, cabe habeas data gratuito; na situação II, a associação tem legitimidade por já estar legalmente constituída, dispensado prazo mínimo; na situação III, cabe ação popular proposta por qualquer cidadão ou estrangeiro residente.",
+                                    "Na situação I, cabe habeas data (ação gratuita); na situação II, a associação não tem legitimidade por não contar ao menos 1 ano de funcionamento; na situação III, cabe ação popular, isenta de custas salvo comprovada má-fé.",
+                                    "Na situação I, cabe habeas data, sujeito ao recolhimento de custas; na situação II, a associação não tem legitimidade por faltar o prazo de 1 ano, exigência igualmente aplicável aos sindicatos; na situação III, cabe ação popular."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>• <strong>Situação I (art. 5º, LXXII e LXXVII):</strong> cabe <strong><em>habeas data</em></strong> para assegurar o conhecimento de informações relativas à pessoa do impetrante constantes de registros ou bancos de dados governamentais ou de caráter público, sendo ação <strong>gratuita</strong> (assim como o <em>habeas corpus</em>).<br>• <strong>Situação II (art. 5º, LXX, \"b\"):</strong> a associação precisa estar legalmente constituída e em funcionamento <strong>há pelo menos um ano</strong> (com 8 meses, ainda não tem legitimidade).<br>• <strong>Situação III (art. 5º, LXXIII):</strong> qualquer <strong>cidadão</strong> (eleitor no gozo dos direitos políticos) pode propor <strong>ação popular</strong> para anular ato lesivo ao patrimônio público, ficando o autor, <strong>salvo comprovada má-fé</strong>, isento de custas judiciais e do ônus da sucumbência.</p><p><strong>Erros nas demais:</strong> (A) troca <em>habeas data</em> por mandado de segurança e ignora o prazo de 1 ano; (B) dobra o prazo da associação (1 ano, não 2) e suprime a ressalva da má-fé na ação popular; (C) ignora o requisito temporal de 1 ano e amplia indevidamente a ação popular a estrangeiros; (E) cobra custas no <em>habeas data</em> e estende o prazo de 1 ano aos sindicatos (o STF entende que a exigência de 1 ano aplica-se apenas às associações).</p>"
+            },
+            {
+                        "numero": 6,
+                        "enunciado": "Sobre os Direitos Sociais e os direitos dos trabalhadores urbanos e rurais previstos nos arts. 6º e 7º da Constituição Federal de 1988, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O art. 6º prevê transporte, moradia e alimentação como direitos sociais; o art. 7º proíbe trabalho noturno, perigoso ou insalubre a menores de 18 e qualquer trabalho a menores de 16, salvo aprendiz a partir de 14 anos.",
+                                    "O art. 6º prevê expressamente moradia, transporte e lazer como direitos sociais, e o art. 7º proíbe trabalho noturno, perigoso ou insalubre a menores de 18 anos e qualquer trabalho a menores de 14, salvo aprendiz a partir de 12 anos.",
+                                    "O art. 7º fixa prazo prescricional de cinco anos para os trabalhadores urbanos e de dois anos para os trabalhadores rurais quanto aos créditos trabalhistas, até o limite de cinco anos após a extinção do contrato de trabalho.",
+                                    "O art. 7º assegura licença à gestante de 120 dias sem prejuízo do emprego e do salário, bem como assistência gratuita aos filhos e dependentes desde o nascimento até os 6 anos de idade em creches e pré-escolas.",
+                                    "O art. 6º contempla educação, saúde, trabalho e segurança como direitos sociais, e o art. 7º permite a vinculação do salário mínimo como indexador contratual desde que autorizada por lei complementar federal."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>O <strong>art. 6º, <em>caput</em>, da CF/88</strong> lista expressamente: educação, saúde, <strong>alimentação</strong> (EC nº 64/2010), trabalho, <strong>moradia</strong> (EC nº 26/2000), <strong>transporte</strong> (EC nº 90/2015), lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. Pelo <strong>art. 7º, inciso XXXIII</strong>, proíbe-se trabalho noturno, perigoso ou insalubre a <strong>menores de 18 anos</strong> e qualquer trabalho a <strong>menores de 16 anos</strong>, <strong>salvo na condição de aprendiz, a partir de 14 anos</strong>.</p><p><strong>Erros nas demais:</strong> (B) altera as idades finais para 14 e 12 anos; (C) pelo art. 7º, XXIX, a prescrição é idêntica para urbanos e rurais: <strong>cinco anos</strong>, até o limite de <strong>dois anos</strong> após a extinção do contrato; (D) a assistência em creches e pré-escolas vai até os <strong>5 anos</strong> de idade (art. 7º, XXV, redação da EC nº 53/2006), não até 6; (E) o art. 7º, IV, <strong>veda a vinculação</strong> do salário mínimo para qualquer fim.</p>"
+            },
+            {
+                        "numero": 7,
+                        "enunciado": "A respeito da associação sindical, do direito de greve e da participação profissional disciplinados nos arts. 8º, 9º e 10 da Constituição Federal de 1988, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A fundação de sindicato independe de autorização estatal, mas é permitida a criação de mais de uma organização sindical da mesma categoria no mesmo Município quando houver dissidência formal de trabalhadores, sendo livre a filiação.",
+                                    "É vedada a dispensa do empregado sindicalizado a partir da posse no cargo de direção ou representação sindical até 1 ano após o final do mandato, salvo falta grave; e é obrigatória a participação dos sindicatos nas negociações coletivas.",
+                                    "Veda-se mais de um sindicato da mesma categoria na mesma base territorial, não inferior à área de um Município; ninguém é obrigado a filiar-se; e a lei definirá serviços essenciais e necessidades inadiáveis na greve.",
+                                    "Ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato, o aposentado filiado tem direito a votar, mas não a ser votado nas organizações sindicais, e a lei definirá os serviços essenciais no exercício da greve.",
+                                    "É assegurada a participação dos trabalhadores e empregadores nos colegiados de órgãos públicos em que seus interesses sejam discutidos, e o direito de greve do art. 9º aplica-se igualmente aos militares estaduais em atividades administrativas."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>Combina os <strong>arts. 8º e 9º da CF/88</strong>: <strong>unicidade sindical</strong> na mesma base territorial, <strong>não inferior à área de um Município</strong> (art. 8º, II); <strong>liberdade de filiação</strong> (ninguém é obrigado a filiar-se ou manter-se filiado, art. 8º, V); e previsão de que a lei definirá os <strong>serviços ou atividades essenciais</strong> e disporá sobre o atendimento das <strong>necessidades inadiáveis da comunidade</strong> em caso de greve (art. 9º, § 1º).</p><p><strong>Erros nas demais:</strong> (A) contraria a unicidade sindical do art. 8º, II; (B) pelo art. 8º, VIII, a estabilidade começa a partir do <strong>registro da candidatura</strong> (e não da posse) até 1 ano após o final do mandato; (D) pelo art. 8º, VII, o aposentado filiado tem direito a <strong>votar e ser votado</strong>; (E) embora o art. 10 assegure a participação nos colegiados, militares são proibidos de fazer greve e de se sindicalizar (art. 142, § 3º, IV, c/c art. 42, § 1º).</p>"
+            },
+            {
+                        "numero": 8,
+                        "enunciado": "Nas eleições municipais, três militares desejam concorrer ao cargo de vereador: o Soldado Bruno (19 anos e 6 anos de serviço na PM), o Sargento Carlos (32 anos e 12 anos de serviço na PM) e o jovem Felipe (18 anos, prestando serviço militar obrigatório como conscrito). Na eleição geral seguinte, um cidadão de 28 anos pretende concorrer a Governador. Considerando o art. 14, §§ 1º, 2º, 3º e 8º, da Constituição Federal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Felipe pode alistar-se facultativamente como eleitor; Bruno será agregado pela autoridade superior; Carlos deverá afastar-se da atividade; e o cidadão de 28 anos não pode concorrer a Governador por não atingir a idade mínima de 30 anos.",
+                                    "Felipe é inalistável durante o serviço militar obrigatório; Bruno e Carlos são ambos inelegíveis por integrarem a Polícia Militar da ativa; e o cidadão de 28 anos pode concorrer a Governador, cuja idade mínima constitucional é de 25 anos.",
+                                    "Felipe é inalistável durante o serviço militar obrigatório; Bruno deverá afastar-se da atividade; Carlos será agregado e, se eleito, passará automaticamente para a inatividade no ato da posse; e a idade mínima para Governador é de 30 anos.",
+                                    "Felipe é inalistável durante o serviço militar obrigatório; Bruno deverá afastar-se da atividade; Carlos será agregado e passará à inatividade na diplomação; mas Bruno não pode concorrer a vereador porque a idade mínima é de 21 anos.",
+                                    "Felipe não pode alistar-se durante o serviço militar obrigatório; Bruno deve afastar-se da atividade; Carlos será agregado e, se eleito, passará à inatividade na diplomação; e o cidadão de 28 anos não atinge os 30 anos para Governador."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>Aplica o <strong>art. 14 da CF/88</strong>:<br>• <strong>Conscritos (§ 2º):</strong> não podem alistar-se como eleitores os estrangeiros e, <strong>durante o período do serviço militar obrigatório, os conscritos</strong> (Felipe).<br>• <strong>Militar com menos de 10 anos de serviço (§ 8º, I, caso de Bruno, 6 anos):</strong> deverá <strong>afastar-se da atividade</strong>.<br>• <strong>Militar com mais de 10 anos de serviço (§ 8º, II, caso de Carlos, 12 anos):</strong> será <strong>agregado</strong> pela autoridade superior e, se eleito, passará automaticamente, <strong>no ato da diplomação</strong> (não na posse), para a <strong>inatividade</strong>.<br>• <strong>Idades mínimas (§ 3º, VI):</strong> 35 anos (Presidente, Vice-Presidente e Senador), <strong>30 anos</strong> (Governador e Vice-Governador), 21 anos (Deputado Federal, Estadual ou Distrital, Prefeito, Vice-Prefeito e juiz de paz) e <strong>18 anos</strong> (Vereador).</p><p><strong>Erros nas demais:</strong> (A) erra conscritos e inverte menos/mais de 10 anos; (B) militares alistáveis são elegíveis nos termos do § 8º e a idade mínima para Governador é 30 anos; (C) troca \"diplomação\" por \"posse\"; (D) erra a idade mínima para vereador (18 anos, e não 21).</p>"
+            },
+            {
+                        "numero": 9,
+                        "enunciado": "Sobre inelegibilidades, perda ou suspensão dos direitos políticos e o princípio da anualidade eleitoral previstos nos arts. 14, §§ 4º a 7º, 15 e 16 da Constituição Federal de 1988, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Admite-se a cassação de direitos políticos nos casos de condenação criminal transitada em julgado e improbidade administrativa; e a lei que alterar o processo eleitoral entra em vigor na data da publicação, sem aplicar-se à eleição em até um ano.",
+                                    "O cônjuge e os parentes consanguíneos ou afins, até o segundo grau, do Prefeito são inelegíveis no território de jurisdição do titular, ainda que já sejam titulares de mandato eletivo e candidatos à reeleição; e é vedada a cassação de direitos políticos.",
+                                    "É vedada a cassação de direitos políticos, mas a lei que alterar o processo eleitoral somente entrará em vigor um ano após a data de sua publicação, não se aplicando às eleições realizadas durante esse período de vacância.",
+                                    "Veda-se a cassação de direitos políticos, cabendo suspensão na condenação criminal definitiva enquanto durarem seus efeitos; e a lei que alterar o processo eleitoral vigora na publicação, sem aplicar-se à eleição em até um ano.",
+                                    "Os analfabetos são inalistáveis e inelegíveis, e o Presidente da República, os Governadores e os Prefeitos precisam renunciar aos mandatos seis meses antes do pleito tanto para concorrer à reeleição quanto para disputar outros cargos."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>• <strong>Art. 15, <em>caput</em> e inciso III, da CF/88:</strong> é <strong>vedada a cassação</strong> de direitos políticos, cuja perda ou suspensão só ocorre nos cinco casos previstos no art. 15, entre eles a <strong>condenação criminal transitada em julgado, enquanto durarem seus efeitos</strong>.<br>• <strong>Art. 16 da CF/88 (anualidade eleitoral):</strong> a lei que alterar o processo eleitoral <strong>entrará em vigor na data de sua publicação</strong>, <strong>não se aplicando</strong> à eleição que ocorra até <strong>um ano</strong> da data de sua vigência (vigência imediata, mas eficácia adiada para eleições realizadas em até 1 ano).</p><p><strong>Erros nas demais:</strong> (A) usa o termo proibido \"cassação\"; (B) suprime a ressalva expressa do art. 14, § 7º (<em>\"salvo se já titular de mandato eletivo e candidato à reeleição\"</em>); (C) confunde vigência (imediata na publicação) com aplicabilidade (após 1 ano); (E) analfabetos são <em>alistáveis</em> (voto facultativo, art. 14, § 1º, II, \"a\"), embora inelegíveis (§ 4º), e a renúncia 6 meses antes (§ 6º) é exigida apenas para concorrer a <em>outros cargos</em>, não para reeleição.</p>"
+            },
+            {
+                        "numero": 10,
+                        "enunciado": "A respeito do regime constitucional dos Partidos Políticos previsto no art. 17 da Constituição Federal de 1988, considerando as emendas constitucionais vigentes, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Os partidos políticos adquirem personalidade jurídica mediante registro direto de seus estatutos no Tribunal Superior Eleitoral, devendo observar caráter nacional e vedação à utilização de organização paramilitar.",
+                                    "Os partidos têm autonomia interna, vedadas coligações nas eleições proporcionais, devendo observar caráter nacional, proibição de recursos de entidade ou governo estrangeiros e vedação ao uso de organização paramilitar.",
+                                    "Os partidos políticos podem celebrar livremente coligações nas eleições majoritárias e proporcionais, sem obrigatoriedade de vinculação entre candidaturas nacionais, estaduais e municipais, vedada organização paramilitar.",
+                                    "O acesso aos recursos do fundo partidário e à propaganda gratuita no rádio e na televisão é assegurado a todos os partidos com estatuto registrado no TSE, independentemente do atendimento de cláusula de desempenho.",
+                                    "O parlamentar eleito pelo sistema proporcional que se desfiliar do partido pelo qual foi eleito perderá automaticamente o mandato em qualquer hipótese, mesmo havendo anuência expressa do partido ou justa causa legal."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>Reúne as regras vigentes do <strong>art. 17 da CF/88</strong>: caráter nacional (<strong>inciso I</strong>); proibição de recebimento de recursos financeiros de entidade ou governo estrangeiros ou de subordinação a estes (<strong>inciso II</strong>); autonomia partidária com expressa <strong>vedação à celebração de coligações nas eleições proporcionais</strong> (<strong>§ 1º</strong>, EC nº 97/2017); e proibição de utilização pelos partidos de <strong>organização paramilitar</strong> (<strong>§ 4º</strong>).</p><p><strong>Erros nas demais:</strong> (A) pelo art. 17, § 2º, os partidos adquirem personalidade jurídica <strong>na forma da lei civil</strong> e, <em>após</em>, registram seus estatutos no TSE; (C) afirma serem permitidas coligações nas eleições proporcionais (vedadas desde a EC nº 97/2017); (D) pelo § 3º, o acesso ao fundo partidário e ao tempo gratuito de rádio/TV exige cumprimento da cláusula de desempenho; (E) pelo § 6º (EC nº 111/2021), não há perda de mandato se houver <strong>anuência do partido</strong> ou outra hipótese de <strong>justa causa</strong> prevista em lei.</p>"
+            }
+];
+
+        iniciarAula({
+            premium: true,
+            tituloAula: "Direito Constitucional • Direitos e Garantias Fundamentais (Arts. 5º ao 10 e 14 ao 17)",
+            prefixoTitulo: "Direito Constitucional • Direitos e Garantias Fundamentais (Arts. 5º ao 10 e 14 ao 17)",
+            questoes: QUESTOES
+        });
+    </script>
+
 </body>
 
 </html>
