@@ -216,3 +216,59 @@ window.MM_MODULOS = {
         iniciarObservador();
     }
 })();
+
+/* ==========================================================================
+   6. CONTROLE MODULAR DE AULAS PREMIUM NO MENU (SEM ALTERAR O index.html)
+   - Fecha imediatamente as aulas listadas para visitantes e plano gratuito.
+   - Define data-destino-premium para o script MM-LOGIN blindado do index.html
+     desbloquear automaticamente para assinantes do Plano Premium.
+   ========================================================================== */
+(function () {
+    try {
+        var AULAS_FECHAR_NO_MENU = [
+            'questoes-imputabilidade-penal.html',
+            'questoes-concurso-de-pessoas.html',
+            'questoes-das-penas.html',
+            'questoes-medidas-seguranca.html',
+            'questoes-acao-penal.html'
+        ];
+
+        function aplicarCadeadoMenuPenal() {
+            // Se o MM-LOGIN já confirmou plano premium, não fecha os links
+            if (String(window.MM_PLANO || '').toLowerCase() === 'premium') return;
+
+            var menuPenal = document.getElementById('menu-aulas-penal');
+            if (!menuPenal) return;
+
+            AULAS_FECHAR_NO_MENU.forEach(function (arquivo) {
+                var link = menuPenal.querySelector('a.aula-item[href="' + arquivo + '"]');
+                if (!link || link.dataset.mmPremiumLock === '1') return;
+
+                var spans = link.querySelectorAll('span');
+                if (spans.length >= 2) {
+                    var tituloLimpo = spans[0].textContent
+                        .replace(/^\s*[\uD83D\uDCDD\uD83D\uDD12]+\s*/, '')
+                        .trim();
+                    spans[0].textContent = '\uD83D\uDD12 ' + tituloLimpo;
+                    spans[1].textContent = 'VER PLANO PREMIUM \uD83D\uDC51';
+                    spans[1].style.color = '#ffcc00';
+                }
+
+                link.setAttribute('data-destino-premium', arquivo);
+                link.setAttribute('href', 'acesso-premium.html');
+                link.style.borderLeft = '4px solid #ffcc00';
+                link.style.backgroundColor = '#041d4d';
+                link.style.opacity = '0.85';
+                link.dataset.mmPremiumLock = '1';
+            });
+        }
+
+        // Executa de forma síncrona agora (antes do script assíncrono MM-LOGIN)
+        aplicarCadeadoMenuPenal();
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', aplicarCadeadoMenuPenal);
+        }
+    } catch (errLock) {
+        console.error('MM-MODULOS | erro ao aplicar trava de menu:', errLock);
+    }
+})();

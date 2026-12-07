@@ -193,6 +193,24 @@ let respondidas = 0;
 let acertos = 0;
 
 // ==========================================
+// TRAVA AUTOMÁTICA DE ACESSO DIRETO PARA AULAS PREMIUM
+// Impede abertura direta via URL/favoritos por visitantes ou plano gratuito
+// ==========================================
+const MM_AULAS_PREMIUM_DIRETAS = {
+    'questoes-imputabilidade-penal.html': 'Direito Penal • Da Imputabilidade Penal (Arts. 26 a 28)',
+    'questoes-concurso-de-pessoas.html': 'Direito Penal • Do Concurso de Pessoas (Arts. 29 a 31)',
+    'questoes-das-penas.html': 'Direito Penal • Das Penas (Arts. 32 a 95)',
+    'questoes-medidas-seguranca.html': 'Direito Penal • Das Medidas de Segurança (Arts. 96 a 99)',
+    'questoes-acao-penal.html': 'Direito Penal • Da Ação Penal (Arts. 100 a 106)'
+};
+
+const MM_PAGINA_ATUAL = (window.location.pathname.split('/').pop() || '').toLowerCase();
+const MM_EXIGE_TRAVA_DIRETA = Object.prototype.hasOwnProperty.call(MM_AULAS_PREMIUM_DIRETAS, MM_PAGINA_ATUAL);
+let mmAcessoPremiumLiberado = !MM_EXIGE_TRAVA_DIRETA;
+let mmQuestoesPendentes = null;
+let mmUsouIniciarAula = false;
+
+// ==========================================
 // REGISTRO DE DESEMPENHO NO SUPABASE (ISOLADO)
 // Ignora páginas de simulados (simulado-*.html)
 // ==========================================
@@ -263,6 +281,10 @@ function normalizarQuestoesAula(listaBruta, prefixoTitulo) {
 
 // Renderiza as questões na tela (compatível com todas as aulas antigas e novas)
 function renderizarSimulador(listaQuestoes) {
+    if (MM_EXIGE_TRAVA_DIRETA && !mmAcessoPremiumLiberado) {
+        mmQuestoesPendentes = listaQuestoes;
+        return;
+    }
     const questoes = normalizarQuestoesAula(listaQuestoes);
     totalQuestoes = questoes.length;
     respondidas = 0;
@@ -398,6 +420,7 @@ function renderizarPortaoPremiumAula(estado, tituloAula, emailUsuario) {
 }
 
 async function iniciarAula(config) {
+    mmUsouIniciarAula = true;
     const cfg = config || {};
     const listaFormatada = normalizarQuestoesAula(cfg.questoes || [], cfg.prefixoTitulo || '');
     const containerPrincipal = document.querySelector('.container');
@@ -438,6 +461,7 @@ async function iniciarAula(config) {
 
         const plano = (perfil && perfil.plano) ? String(perfil.plano).toLowerCase() : 'gratuito';
         if (plano === 'premium') {
+            mmAcessoPremiumLiberado = true;
             const gate = document.getElementById('mm-aula-premium-gate');
             if (gate) gate.style.display = 'none';
             if (containerPrincipal) {
@@ -642,3 +666,76 @@ document.addEventListener('visibilitychange', function () {
 window.addEventListener('pageshow', function () {
     alterarDesfoqueAula(false);
 });
+
+// ==========================================
+// ATIVAÇÃO IMEDIATA DA TRAVA DIRETA (PARA AULAS PREMIUM ANTIGAS)
+// ==========================================
+(function () {
+    if (!MM_EXIGE_TRAVA_DIRETA) return;
+
+    const tituloAulaDireta = MM_AULAS_PREMIUM_DIRETAS[MM_PAGINA_ATUAL] || 'esta aula Premium';
+
+    function esconderConteudoImediato() {
+        const cont = document.querySelector('.container');
+        if (cont && !mmAcessoPremiumLiberado) {
+            cont.style.display = 'none';
+        }
+    }
+
+    // Esconde o conteúdo imediatamente antes da pintura da tela
+    esconderConteudoImediato();
+    renderizarPortaoPremiumAula('carregando', tituloAulaDireta);
+
+    async function verificarTravaDireta() {
+        if (mmUsouIniciarAula) return;
+        try {
+            if (typeof supabaseClient === 'undefined' || !supabaseClient || !supabaseClient.auth) {
+                renderizarPortaoPremiumAula('erro', tituloAulaDireta);
+                return;
+            }
+
+            const { data: sessaoData } = await supabaseClient.auth.getSession();
+            const sessao = sessaoData && sessaoData.session;
+            if (!sessao || !sessao.user) {
+                renderizarPortaoPremiumAula('visitante', tituloAulaDireta);
+                return;
+            }
+
+            const { data: perfil, error } = await supabaseClient
+                .from('profiles')
+                .select('plano')
+                .eq('id', sessao.user.id)
+                .single();
+
+            if (error) {
+                renderizarPortaoPremiumAula('erro', tituloAulaDireta);
+                return;
+            }
+
+            const plano = (perfil && perfil.plano) ? String(perfil.plano).toLowerCase() : 'gratuito';
+            if (plano === 'premium') {
+                mmAcessoPremiumLiberado = true;
+                const gate = document.getElementById('mm-aula-premium-gate');
+                if (gate) gate.style.display = 'none';
+                const cont = document.querySelector('.container');
+                if (cont) {
+                    cont.removeAttribute('data-aula-premium');
+                    cont.style.display = 'block';
+                }
+                if (mmQuestoesPendentes) {
+                    const pendentes = mmQuestoesPendentes;
+                    mmQuestoesPendentes = null;
+                    renderizarSimulador(pendentes);
+                }
+            } else {
+                renderizarPortaoPremiumAula('gratuito', tituloAulaDireta, sessao.user.email || '');
+            }
+        } catch (err) {
+            console.error('MM-AULA-TRAVA-DIRETA erro:', err);
+            renderizarPortaoPremiumAula('erro', tituloAulaDireta);
+        }
+    }
+
+    // Aguarda um micro-tick para respeitar eventual chamada síncrona de iniciarAula() em páginas novas
+    setTimeout(verificarTravaDireta, 0);
+})();
