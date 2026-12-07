@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Método Missão - Simulados Premium</title>
+    <title>Método Missão • Direito Penal: Da Aplicação da Lei Penal (Arts. 1º a 12)</title>
 
     <style>
         /* ==========================================
@@ -34,7 +34,7 @@
         body {
             background-color: #02112e;
             color: #ffffff;
-            font-family: 'Segoe UI', sans-serif;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
             padding: 30px 20px;
             display: flex;
             justify-content: center;
@@ -62,12 +62,17 @@
 
         .topo-marca {
             border-bottom: 2px solid #ffca28;
-            padding-bottom: 20px;
-            margin-bottom: 40px;
+            padding-bottom: 18px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
         .marca-sequencial {
-            font-size: 1.8rem;
+            font-size: 1.65rem;
             font-weight: 900;
         }
 
@@ -76,11 +81,31 @@
         }
 
         .subtitulo {
-            font-size: 1.3rem;
+            font-size: 1.15rem;
             color: #a5b1c2;
-            margin-left: 15px;
+            margin-left: 12px;
             border-left: 2px solid #415a77;
-            padding-left: 15px;
+            padding-left: 12px;
+        }
+
+        .btn-voltar-topo {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-voltar-topo:hover {
+            border-color: #ffca28;
+            color: #ffca28;
         }
 
         .questao-bloco,
@@ -108,6 +133,7 @@
             background-repeat: repeat;
         }
 
+        .conteudo-aula,
         .questao-texto-bloco,
         .opcoes-container,
         .btn-verificar,
@@ -152,11 +178,9 @@
             width: 20px;
             height: 20px;
             cursor: pointer;
+            flex-shrink: 0;
         }
 
-        /* ==========================================
-           ESTILOS DA TESOURINHA
-           ========================================== */
         .opcao.riscada {
             text-decoration: line-through;
             opacity: 0.4;
@@ -197,6 +221,14 @@
             padding: 25px;
             margin-top: 25px;
             border: 1px solid #0b2c6e;
+        }
+
+        .feedback-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .feedback-box p:last-child {
+            margin-bottom: 0;
         }
 
         .gabarito-letra {
@@ -249,9 +281,6 @@
             line-height: 1.6;
         }
 
-        /* ==========================================
-           3. ESTILO DO ALERTA PROFISSIONAL
-           ========================================== */
         #alerta-protecao {
             display: none;
             position: fixed;
@@ -304,31 +333,49 @@
 <body>
     <div class="container">
         <div class="topo-marca">
-            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">QUESTÕES AUTORAIS</span></div>
+            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">DIREITO PENAL</span></div>
+            <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
         </div>
 
-        <!-- ESPAÇO 1: MINI-AULA EM HTML -->
-        <div class="mini-aula-bloco" style="line-height: 1.6;">
-            <h2 style="color: #ffca28; font-size: 1.4rem; margin-top: 0; margin-bottom: 15px; font-weight: 800;">🧠 RESUMO DIRECIONADO — DA APLICAÇÃO DA LEI PENAL (CARREIRAS POLICIAIS)</h2>
-            <p style="color: #ffffff; margin-bottom: 12px;">A matéria de <strong>Aplicação da Lei Penal</strong> estabelece as regras básicas do Código Penal sobre a vigência da norma no tempo e no espaço. Memorize os conceitos indispensáveis para provas policiais:</p>
-            <ul style="color: #ffffff; padding-left: 20px; margin-bottom: 0;">
-                <li style="margin-bottom: 8px;"><strong style="color: #ffca28;">Anterioridade e Legalidade (Art. 1º, CP):</strong> Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.</li>
-                <li style="margin-bottom: 8px;"><strong style="color: #ffca28;">Lei Penal no Tempo (Art. 2º, CP):</strong> A regra é a irretroatividade da lei penal gravosa. A lei posterior mais benéfica (<em>novatio legis in melius</em> ou <em>abolitio criminis</em>) **retroage sempre**, mesmo após o trânsito em julgado (Súmula 611/STF).</li>
-                <li style="margin-bottom: 8px;"><strong style="color: #ffca28;">Tempo do Crime (Art. 4º, CP):</strong> Adota-se a <strong>Teoria da Atividade</strong> (momento da ação ou omissão, ainda que outro seja o momento do resultado).</li>
-                <li style="margin-bottom: 8px;"><strong style="color: #ffca28;">Lugar do Crime (Art. 6º, CP):</strong> Adota-se a <strong>Teoria Mista / Ubiquidade</strong> (tanto o lugar da ação/omissão quanto o do resultado ou onde este deveria produzir-se).
-                    <br><small style="color: #a5b1c2;">Mnemônico: <strong>LUTA</strong> (Lugar = Ubiquidade | Tempo = Atividade).</small>
-                </li>
-                <li style="margin-bottom: 0;"><strong style="color: #ffca28;">Territorialidade e Extraterritorialidade (Arts. 5º e 7º, CP):</strong> Regra da Territorialidade Mitigada. Fique atento às hipóteses de Extraterritorialidade Incondicionada (ex.: crimes contra a vida/liberdade do Presidente da República, patrimônio público, etc.).</li>
-            </ul>
+        <!-- ESPAÇO 1: MINI-AULA REVISADA -->
+        <div class="mini-aula-bloco" style="line-height: 1.65;">
+            <div class="conteudo-aula">
+                <h2 style="color: #ffca28; font-size: 1.35rem; margin-top: 0; margin-bottom: 14px; font-weight: 800;">
+                    RESUMO DIRECIONADO • DA APLICAÇÃO DA LEI PENAL (ARTS. 1º A 12 DO CP)
+                </h2>
+                <p style="color: #ffffff; margin-bottom: 14px;">
+                    Os artigos 1º a 12 do Código Penal fixam as regras de validade da lei penal no tempo e no espaço. Revise os pontos essenciais antes de resolver o bloco:
+                </p>
+                <ul style="color: #ffffff; padding-left: 20px; margin-bottom: 0;">
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Legalidade e Anterioridade (Art. 1º):</strong> não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. Apenas lei em sentido estrito pode criar crimes ou agravar penas, sendo vedados Medida Provisória, decreto, costume incriminador e analogia <em>in malam partem</em>.
+                    </li>
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Lei Penal no Tempo (Art. 2º e Súmulas 611 e 711/STF):</strong> a lei mais gravosa não retroage; já a lei mais benéfica (<em>novatio legis in melius</em>) e a <em>abolitio criminis</em> <strong>retroagem sempre</strong>, alcançando inclusive sentenças já transitadas em julgado (aplicação pelo juízo da execução, Súmula 611/STF). No crime permanente ou continuado, aplica-se a lei mais grave se sua vigência for anterior à cessação da permanência ou continuidade (Súmula 711/STF).
+                    </li>
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Leis Excepcionais e Temporárias (Art. 3º):</strong> são autorrevogáveis e <strong>ultrativas</strong>, continuando a reger os fatos praticados durante sua vigência mesmo depois de encerrado o prazo ou cessadas as circunstâncias excepcionais.
+                    </li>
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Tempo e Lugar do Crime (Arts. 4º e 6º):</strong> para o <strong>tempo do crime</strong> adota-se a <strong>Teoria da Atividade</strong> (momento da ação ou omissão); para o <strong>lugar do crime</strong> adota-se a <strong>Teoria da Ubiquidade (ou Mista)</strong> (lugar da ação/omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado).
+                        <br><small style="color: #a5b1c2;">Mnemônico: <strong>LUTA</strong> (Lugar = Ubiquidade | Tempo = Atividade).</small>
+                    </li>
+                    <li style="margin-bottom: 9px;">
+                        <strong style="color: #ffca28;">Territorialidade e Extraterritorialidade (Arts. 5º e 7º):</strong> adota-se a territorialidade mitigada. São território por extensão (§ 1º): embarcações e aeronaves brasileiras públicas ou a serviço do governo, onde quer que estejam, e as privadas brasileiras em alto-mar ou espaço aéreo correspondente. Na <strong>extraterritorialidade incondicionada</strong> (art. 7º, I), pune-se o agente pela lei brasileira ainda que absolvido ou condenado no estrangeiro.
+                    </li>
+                    <li style="margin-bottom: 0;">
+                        <strong style="color: #ffca28;">Pena Cumprida no Exterior e Prazos (Arts. 8º, 10 e 11):</strong> a pena cumprida no estrangeiro <strong>atenua</strong> a imposta no Brasil, quando diversas, ou nela é <strong>computada</strong>, quando idênticas. No prazo penal, <strong>inclui-se o dia do começo</strong> e conta-se pelo calendário comum; desprezam-se as frações de dia na pena privativa de liberdade e na medida de segurança, e as frações da moeda na pena de multa.
+                    </li>
+                </ul>
+            </div>
         </div>
 
         <!-- O motor injetará dinamicamente todos os blocos de questões aqui -->
         <div id="simulador-container"></div>
 
-        <!-- Rodapé de Propriedade Padronizado -->
+        <!-- Rodapé Institucional -->
         <footer class="footer-institucional">
-            &copy; 2026 Método Missão. Todos os direitos reservados.<br>
-            Plataforma oficial da metodologia de estudos Método Missão.
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
         </footer>
     </div>
 
@@ -345,7 +392,146 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="supabase-init.js"></script>
     <script src="motor-simulador.js"></script>
-    <script src="dados-aplicacao-lei-penal.js"></script>
+    <script>
+        const QUESTOES = [
+            {
+                        "numero": 1,
+                        "enunciado": "No dia 10 de maio, um adolescente de 17 anos e 11 meses efetua disparo de arma de fogo contra a vítima, que é socorrida com vida e vem a falecer no hospital em 20 de maio, quando o autor já havia completado 18 anos de idade. Considerando a regra do art. 4º do Código Penal sobre o tempo do crime, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O autor responderá por homicídio nos termos do Código Penal, pois o ordenamento brasileiro adota a Teoria do Resultado para o tempo do crime, considerando-o praticado na data do óbito.",
+                                    "O autor responderá como adulto, visto que o art. 4º do Código Penal adota a Teoria da Ubiquidade, permitindo fixar o tempo do crime tanto na data da conduta quanto na data do resultado.",
+                                    "O autor não responderá criminalmente pelo Código Penal, sujeitando-se ao Estatuto da Criança e do Adolescente, pois o art. 4º adota a Teoria da Atividade, considerando praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.",
+                                    "A definição do tempo do crime varia conforme a natureza do delito: aplica-se a Teoria da Atividade aos crimes formais e a Teoria do Resultado aos crimes materiais, como o homicídio.",
+                                    "Embora se adote a Teoria da Atividade para o tempo do crime, a imputabilidade penal é aferida na data da consumação do resultado lesivo, o que atrai a incidência do Código Penal."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>O <strong>art. 4º do Código Penal</strong> adota a <strong>Teoria da Atividade</strong> para o tempo do crime: considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado. Como o disparo ocorreu quando o agente tinha 17 anos, ele era inimputável à época da conduta (art. 27 do CP), respondendo por ato infracional segundo o ECA.</p><p><strong>Erros nas demais:</strong> (A) o art. 4º não adota a Teoria do Resultado; (B) a Teoria da Ubiquidade aplica-se ao <em>lugar</em> do crime (art. 6º), e não ao tempo; (D) a Teoria da Atividade vale para crimes formais e materiais indistintamente; (E) a imputabilidade é aferida justamente ao tempo da ação ou omissão (art. 26 e art. 27 c/c art. 4º do CP).</p>"
+            },
+            {
+                        "numero": 2,
+                        "enunciado": "Após o trânsito em julgado de sentença condenatória por determinado delito, entra em vigor nova lei penal que reduz substancialmente a pena cominada ao fato, mantendo, porém, o caráter criminoso da conduta. À luz do art. 2º do Código Penal e da jurisprudência sumulada do STF, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Por já haver sentença condenatória transitada em julgado, a nova lei mais benéfica não poderá retroagir, em respeito à garantia constitucional da coisa julgada.",
+                                    "A aplicação da lei posterior mais favorável ao condenado exige o ajuizamento de revisão criminal perante o Tribunal de Justiça, sendo incompetente o juízo da execução penal.",
+                                    "A redução de pena promovida pela nova lei caracteriza abolitio criminis, extinguindo automaticamente a punibilidade e todos os efeitos penais e civis da condenação.",
+                                    "Caso a lei nova seja mais benéfica em um aspecto e mais gravosa em outro, o juiz deverá combinar os dispositivos mais favoráveis de ambas as normas para criar uma terceira regra aplicada ao caso.",
+                                    "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado, competindo ao juízo da execução a sua aplicação."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>Conforme o <strong>art. 2º, parágrafo único, do Código Penal</strong>, a lei posterior mais benéfica (<em>novatio legis in melius</em>) retroage para alcançar fatos anteriores, mesmo que já decididos por sentença condenatória transitada em julgado. Pela <strong>Súmula 611 do STF</strong>, após o trânsito em julgado, compete ao juízo da execução penal aplicar a lei mais benigna.</p><p><strong>Erros nas demais:</strong> (A) a coisa julgada não impede a retroatividade benéfica; (B) dispensa-se revisão criminal, pois o pedido é feito diretamente ao juízo da execução; (C) na redução de pena há <em>novatio legis in melius</em>, e mesmo na <em>abolitio criminis</em> os efeitos civis (como o dever de indenizar) subsistem; (D) a Súmula 501 do STJ proíbe a combinação de leis penais (<em>lex tertia</em>).</p>"
+            },
+            {
+                        "numero": 3,
+                        "enunciado": "Durante grave estado de calamidade pública, o Congresso Nacional editou lei penal excepcional tipificando o desvio de donativos destinados a desabrigados. Um servidor praticou o delito durante a vigência dessa norma, mas seu julgamento só ocorreu meses após o encerramento da calamidade e a consequente cessação da vigência da lei excepcional. Nos termos do art. 3º do Código Penal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A lei excepcional continua aplicável ao fato praticado durante a sua vigência, mesmo depois de cessadas as circunstâncias que a determinaram, em razão de sua ultratividade.",
+                                    "Com o fim do estado de calamidade pública, opera-se automaticamente a abolitio criminis, extinguindo-se a punibilidade do servidor por força da retroatividade da norma mais benéfica.",
+                                    "A ultratividade prevista no art. 3º do Código Penal alcança apenas as leis temporárias com prazo certo de duração, não se aplicando às leis excepcionais, cujo término depende de evento futuro e incerto.",
+                                    "A punição do servidor após o término da calamidade somente será admitida se o resultado lesivo tiver ocorrido antes da cessação da lei e a sentença condenatória já houver sido prolatada nesse período.",
+                                    "A lei excepcional não possui autorrevogabilidade, permanecendo em vigor até que lei ordinária posterior a revogue expressamente, sob pena de violação ao princípio da legalidade."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>Nos termos do <strong>art. 3º do Código Penal</strong>, a lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência. Essas normas possuem duas características marcantes: <strong>autorrevogabilidade</strong> e <strong>ultratividade</strong>.</p><p><strong>Erros nas demais:</strong> (B) não ocorre <em>abolitio criminis</em>, pois o art. 3º constitui exceção legítima à retroatividade benéfica; (C) o dispositivo abrange tanto a lei temporária quanto a lei excepcional; (D) basta que o fato tenha sido praticado durante a vigência, não sendo exigida sentença prolatada no período; (E) tanto a lei temporária quanto a excepcional são autorrevogáveis.</p>"
+            },
+            {
+                        "numero": 4,
+                        "enunciado": "Um grupo envia uma encomenda com artefato explosivo a partir de cidade brasileira localizada na fronteira, com o objetivo de atingir uma vítima em país vizinho. A bomba é interceptada ainda no exterior antes de detonar. Considerando a regra do art. 6º do Código Penal sobre o lugar do crime, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O crime não é considerado praticado no Brasil, pois o art. 6º do Código Penal adota a Teoria do Resultado, fixando o lugar do crime apenas onde ocorre a consumação.",
+                                    "Como o artefato foi interceptado no exterior antes da detonação, afasta-se a aplicação da lei penal brasileira, pois a tentativa exige a produção de resultado parcial em território nacional.",
+                                    "A regra do art. 6º do Código Penal aplica-se exclusivamente para definir a comarca competente nos crimes praticados inteiramente dentro do território brasileiro, adotando-se a Teoria da Atividade para crimes à distância.",
+                                    "Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado, razão pela qual se aplica a lei brasileira ao caso.",
+                                    "Nos crimes à distância, o Código Penal adota a Teoria da Atividade de forma simétrica ao art. 4º, reputando o crime cometido somente no país em que teve início a execução, desconsiderando o local do resultado."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>O <strong>art. 6º do Código Penal</strong> adota a <strong>Teoria da Ubiquidade (ou Mista)</strong> para o lugar do crime: considera-se praticado o delito tanto onde ocorreu a ação ou omissão, no todo ou em parte, quanto onde se produziu ou deveria produzir-se o resultado. Como parte da conduta ocorreu no Brasil, aplica-se a lei penal brasileira (crime à distância).</p><p><strong>Erros nas demais:</strong> (A) e (E) trocam a Teoria da Ubiquidade pela do Resultado ou pela da Atividade; (B) o art. 6º alcança expressamente a tentativa (\"ou deveria produzir-se o resultado\") e a execução iniciada no país; (C) para fixar a competência interna entre comarcas brasileiras, o art. 70 do CPP adota como regra a Teoria do Resultado, enquanto o art. 6º do CP resolve o conflito internacional nos crimes à distância.</p>"
+            },
+            {
+                        "numero": 5,
+                        "enunciado": "Em relação ao princípio da legalidade (reserva legal e anterioridade) consagrado no art. 1º do Código Penal e no art. 5º, inciso XXXIX, da Constituição Federal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Admite-se a edição de Medida Provisória para criar tipos penais incriminadores ou majorar penas em situações de relevância e urgência, desde que convertida em lei no prazo constitucional.",
+                                    "A lei penal incriminadora deve ser anterior ao fato praticado e emanada do Poder Legislativo em sentido estrito, sendo vedado o uso de analogia in malam partem ou de costumes para criar crimes ou agravar penas.",
+                                    "O princípio da reserva legal proíbe de forma absoluta o emprego da analogia no Direito Penal, inclusive quando utilizada em benefício do réu (in bonam partem).",
+                                    "As normas penais em branco heterogêneas, cujo complemento provém de ato administrativo do Poder Executivo, são consideradas inconstitucionais por violarem o princípio da reserva legal.",
+                                    "O costume reiterado e aceito pela sociedade pode revogar formalmente um tipo penal previsto em lei ordinária, operando a chamada abolitio criminis consuetudinária."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>Pelo <strong>art. 1º do Código Penal</strong> e pelo <strong>art. 5º, XXXIX, da CF/88</strong>, não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. Apenas lei em sentido estrito pode criar delitos ou agravar sanções, vedando-se costumes incriminadores e analogia prejudicial ao réu (<em>in malam partem</em>).</p><p><strong>Erros nas demais:</strong> (A) o art. 62, § 1º, I, \"b\", da CF/88 veda expressamente Medida Provisória sobre Direito Penal; (C) admite-se a analogia <em>in bonam partem</em> (em favor do réu) em normas penais não incriminadoras; (D) normas penais em branco heterogêneas (como a portaria da ANVISA que lista substâncias entorpecentes) são válidas e constitucionais; (E) o costume não revoga formalmente uma lei penal (art. 2º da LINDB).</p>"
+            },
+            {
+                        "numero": 6,
+                        "enunciado": "Em janeiro, um agente inicia a prática de sequestro e cárcere privado (crime permanente), mantendo a vítima em cativeiro até março do mesmo ano. Em fevereiro, enquanto a vítima ainda estava privada de liberdade, entra em vigor nova lei que aumenta a pena prevista para esse delito. À luz do Código Penal e da Súmula 711 do STF, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Deverá ser aplicada a lei vigente em janeiro, data em que se iniciou a execução do delito, sob pena de retroatividade inconstitucional de lei penal mais gravosa.",
+                                    "A lei nova mais grave não pode incidir sobre o caso porque o art. 4º do Código Penal fixa o tempo do crime no momento do primeiro ato executório, afastando leis supervenientes.",
+                                    "O juiz deverá aplicar a pena da lei antiga ao período entre janeiro e fevereiro e a pena da lei nova apenas aos dias posteriores à sua vigência, somando os resultados.",
+                                    "A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente se a sua vigência é anterior à cessação da continuidade ou da permanência.",
+                                    "A incidência da lei penal mais grave durante o curso do delito restringe-se exclusivamente aos crimes hediondos, não alcançando crimes permanentes comuns."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>Nos termos da <strong>Súmula 711 do STF</strong>, a lei penal mais grave aplica-se ao crime continuado ou ao crime permanente se a sua vigência for anterior à cessação da continuidade ou da permanência. No crime permanente, a consumação prolonga-se no tempo; assim, ao manter a vítima em cativeiro já sob a vigência da lei nova, o agente pratica o delito sob essa norma, não havendo retroatividade ilícita.</p><p><strong>Erros nas demais:</strong> (A) e (B) ignoram que a ação delituosa prosseguiu após a entrada em vigor da lei nova; (C) o crime permanente é delito único, não se fracionando a aplicação de duas leis distintas; (E) a Súmula 711 do STF aplica-se a qualquer crime permanente ou continuado, hediondo ou não.</p>"
+            },
+            {
+                        "numero": 7,
+                        "enunciado": "Sobre a contagem de prazos penais e o tratamento legal das frações de pena previstos nos arts. 10 e 11 do Código Penal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "No prazo penal, o dia do começo inclui-se no cômputo do prazo, contando-se os dias, os meses e os anos pelo calendário comum; além disso, desprezam-se, nas penas privativas de liberdade e nas medidas de segurança, as frações de dia.",
+                                    "No prazo penal, exclui-se o dia do começo e inclui-se o do vencimento, prorrogando-se o término para o primeiro dia útil seguinte caso recaia em domingo ou feriado.",
+                                    "Tanto nos prazos penais materiais quanto nos prazos processuais penais, a contagem realiza-se exclusivamente em dias úteis, por aplicação subsidiária do Código de Processo Civil.",
+                                    "Nas penas privativas de liberdade desprezam-se as frações de dia, mas na pena de multa as frações da moeda devem ser arredondadas para cima para preservar a integralidade da sanção.",
+                                    "O prazo penal fixado em meses é sempre contado à razão fixa de trinta dias por mês, desconsiderando-se as variações de 28, 29 ou 31 dias do calendário comum."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>Pelo <strong>art. 10 do Código Penal</strong>, o dia do começo inclui-se no cômputo do prazo penal, contando-se os dias, os meses e os anos pelo calendário comum (sem prorrogação por feriado ou fim de semana). Pelo <strong>art. 11</strong>, desprezam-se as frações de dia nas penas privativas de liberdade e nas medidas de segurança, bem como as frações da unidade monetária na pena de multa.</p><p><strong>Erros nas demais:</strong> (B) descreve a regra do prazo <em>processual penal</em> (art. 798, § 1º e § 3º, do CPP), não do prazo penal material; (C) no Direito Penal e no Processo Penal os prazos correm em dias corridos, não em dias úteis; (D) o art. 11 manda desprezar (e não arredondar para cima) as frações da moeda na multa; (E) o mês é contado pelo calendário comum (de data a data, subtraindo-se um dia em razão da inclusão do dia inicial).</p>"
+            },
+            {
+                        "numero": 8,
+                        "enunciado": "Quanto ao princípio da territorialidade e às regras sobre embarcações e aeronaves previstas no art. 5º do Código Penal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Consideram-se extensão do território nacional as embarcações e aeronaves brasileiras de propriedade privada, onde quer que se encontrem, inclusive quando atracadas em porto estrangeiro.",
+                                    "Aplica-se a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de natureza pública ou a serviço de governo estrangeiro quando em pouso ou porto no Brasil.",
+                                    "O Código Penal brasileiro adota o princípio da territorialidade absoluta, não admitindo exceções decorrentes de convenções, tratados ou regras de direito internacional.",
+                                    "As embarcações estrangeiras de propriedade privada em mar territorial brasileiro são regidas exclusivamente pela lei da bandeira do país de origem, sendo inaplicável a lei penal brasileira.",
+                                    "Consideram-se extensão do território nacional as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro, onde quer que se encontrem, bem como as aeronaves e embarcações brasileiras mercantes ou de propriedade privada que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>Corresponde ao <strong>art. 5º, § 1º, do Código Penal</strong>: são extensão do território nacional as embarcações e aeronaves brasileiras públicas ou a serviço do governo brasileiro, onde quer que estejam, e as brasileiras mercantes ou privadas em alto-mar ou no espaço aéreo correspondente.</p><p><strong>Erros nas demais:</strong> (A) embarcações e aeronaves brasileiras <em>privadas</em> em porto estrangeiro não são extensão do território nacional (podendo ensejar extraterritorialidade condicionada do art. 7º, II, \"c\"); (B) aeronaves e embarcações <em>públicas estrangeiras</em> gozam de imunidade, aplicando-se o § 2º apenas às estrangeiras <em>de propriedade privada</em> em território ou mar territorial brasileiro; (C) o Brasil adota a territorialidade <em>temperada/mitigada</em> (art. 5º, <em>caput</em>); (D) contraria expressamente o art. 5º, § 2º, que manda aplicar a lei brasileira às embarcações privadas estrangeiras em porto ou mar territorial do Brasil.</p>"
+            },
+            {
+                        "numero": 9,
+                        "enunciado": "O art. 7º do Código Penal disciplina as hipóteses de extraterritorialidade da lei penal brasileira, diferenciando os casos de extraterritorialidade incondicionada (inciso I) dos de extraterritorialidade condicionada (inciso II). Assinale a alternativa que apresenta uma hipótese de <strong>extraterritorialidade incondicionada</strong>:",
+                        "alternativas": [
+                                    "Crime praticado por brasileiro no estrangeiro contra cidadão estrangeiro, fora das hipóteses de proteção a bens jurídicos estatais.",
+                                    "Crime contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público.",
+                                    "Crime que, por tratado ou convenção, o Brasil se obrigou a reprimir, praticado inteiramente no território de outro país.",
+                                    "Crime praticado em aeronave ou embarcação brasileira, mercante ou de propriedade privada, quando em território estrangeiro e aí não seja julgado.",
+                                    "Crime cometido por estrangeiro contra brasileiro fora do Brasil, desde que não tenha sido pedida ou tenha sido negada a extradição."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>A hipótese consta no <strong>art. 7º, inciso I, alínea \"b\", do Código Penal</strong> (princípio real ou da defesa). Por tratar-se de <strong>extraterritorialidade incondicionada</strong>, o agente é punido segundo a lei brasileira ainda que absolvido ou condenado no estrangeiro (art. 7º, § 1º).</p><p><strong>Erros nas demais:</strong> (A) é extraterritorialidade <em>condicionada</em> (art. 7º, II, \"b\"); (C) é <em>condicionada</em> (art. 7º, II, \"a\"); (D) é <em>condicionada</em> (art. 7º, II, \"c\"); (E) é <em>condicionada</em> com requisitos adicionais do art. 7º, § 3º (chamada pela doutrina de hipercondicionada).</p>"
+            },
+            {
+                        "numero": 10,
+                        "enunciado": "Um brasileiro praticou no exterior crime sujeito à extraterritorialidade incondicionada da lei brasileira, foi julgado pela justiça estrangeira e cumpriu integralmente a pena imposta fora do país. Processado no Brasil pelo mesmo fato, sobreveio nova condenação. De acordo com o art. 8º do Código Penal, a pena cumprida no estrangeiro:",
+                        "alternativas": [
+                                    "Extingue automaticamente a punibilidade no Brasil, impedindo a instauração da ação penal em razão da proibição absoluta do bis in idem.",
+                                    "Atenua a pena imposta no Brasil quando as penas forem idênticas, ou nela é integralmente computada quando forem de naturezas diversas.",
+                                    "Atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.",
+                                    "Somente poderá ser considerada pelo juiz brasileiro se a sentença penal estrangeira for previamente homologada pelo Supremo Tribunal Federal.",
+                                    "Deve ser desconsiderada na dosimetria da pena brasileira nas hipóteses de extraterritorialidade incondicionada, prevalecendo integralmente a soberania nacional."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>Conforme o <strong>art. 8º do Código Penal</strong>, a pena cumprida no estrangeiro <strong>atenua</strong> a pena imposta no Brasil pelo mesmo crime, quando diversas (ex.: multa no exterior e reclusão no Brasil), ou nela é <strong>computada</strong>, quando idênticas (detração entre penas da mesma espécie).</p><p><strong>Erros nas demais:</strong> (A) e (E) contrariam o art. 7º, § 1º, e o art. 8º: na extraterritorialidade incondicionada há processo no Brasil mesmo após condenação estrangeira, mas a pena já cumprida lá é abatida ou atenuada; (B) inverte os verbos legais (\"atenua\" é para diversas; \"computa\" é para idênticas); (D) o art. 8º independe de homologação prévia e, nos casos em que a homologação de sentença estrangeira é exigida (art. 9º do CP), a competência atual é do STJ (art. 105, I, \"i\", da CF/88), e não do STF.</p>"
+            }
+];
+
+        iniciarAula({
+            premium: false,
+            prefixoTitulo: "Direito Penal • Da Aplicação da Lei Penal (Arts. 1º a 12)",
+            questoes: QUESTOES
+        });
+    </script>
 
 </body>
 
