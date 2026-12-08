@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Método Missão - Lei Maria da Penha (Premium)</title>
+    <title>Método Missão • Lei Maria da Penha: Disposições Preliminares e Formas de Violência (Arts. 1º ao 7º)</title>
 
     <style>
         /* ==========================================
@@ -34,7 +34,7 @@
         body {
             background-color: #02112e;
             color: #ffffff;
-            font-family: 'Segoe UI', sans-serif;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
             padding: 30px 20px;
             display: flex;
             justify-content: center;
@@ -62,12 +62,17 @@
 
         .topo-marca {
             border-bottom: 2px solid #ffca28;
-            padding-bottom: 20px;
-            margin-bottom: 40px;
+            padding-bottom: 18px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
         .marca-sequencial {
-            font-size: 1.8rem;
+            font-size: 1.65rem;
             font-weight: 900;
         }
 
@@ -76,15 +81,35 @@
         }
 
         .subtitulo {
-            font-size: 1.3rem;
+            font-size: 1.15rem;
             color: #a5b1c2;
-            margin-left: 15px;
+            margin-left: 12px;
             border-left: 2px solid #415a77;
-            padding-left: 15px;
+            padding-left: 12px;
         }
 
-        .mini-aula-bloco,
-        .questao-bloco {
+        .btn-voltar-topo {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-voltar-topo:hover {
+            border-color: #ffca28;
+            color: #ffca28;
+        }
+
+        .questao-bloco,
+        .mini-aula-bloco {
             background-color: #031842;
             padding: 35px;
             border-radius: 12px;
@@ -104,15 +129,15 @@
             height: 100%;
             z-index: 0;
             pointer-events: none;
-            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.05)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.10)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
             background-repeat: repeat;
         }
 
+        .conteudo-aula,
         .questao-texto-bloco,
         .opcoes-container,
         .btn-verificar,
-        .feedback-box,
-        .conteudo-aula {
+        .feedback-box {
             position: relative;
             z-index: 1;
         }
@@ -153,9 +178,9 @@
             width: 20px;
             height: 20px;
             cursor: pointer;
+            flex-shrink: 0;
         }
 
-        /* TESOURINHA */
         .opcao.riscada {
             text-decoration: line-through;
             opacity: 0.4;
@@ -198,6 +223,14 @@
             border: 1px solid #0b2c6e;
         }
 
+        .feedback-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .feedback-box p:last-child {
+            margin-bottom: 0;
+        }
+
         .gabarito-letra {
             color: #2ecc71;
             font-weight: 800;
@@ -230,7 +263,7 @@
             text-align: right;
             font-size: 0.75rem;
             font-weight: 700;
-            color: rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.12);
             margin-top: -10px;
             margin-bottom: 20px;
             padding-right: 5px;
@@ -248,9 +281,6 @@
             line-height: 1.6;
         }
 
-        /* ==========================================
-           3. ESTILO DO ALERTA PROFISSIONAL
-           ========================================== */
         #alerta-protecao {
             display: none;
             position: fixed;
@@ -299,32 +329,151 @@
         }
 
         /* ==========================================
-           4. INFO DO TOTAL DE QUESTÕES (CONTADOR)
+           ESTILOS DA MINI-AULA ESTRUTURADA
            ========================================== */
-        .info-simulado {
-            background-color: #031842;
-            border: 1px solid #0b2c6e;
-            padding: 18px;
-            border-radius: 8px;
-            text-align: center;
-            color: #a5b1c2;
-            font-weight: 500;
-            margin-bottom: 30px;
-            font-size: 1rem;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 10px;
+        .aula-tag-topo {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #ffca28;
+            background: rgba(255, 202, 40, 0.12);
+            border: 1px solid rgba(255, 202, 40, 0.35);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
         }
 
-        .info-destaque {
+        .aula-secao-titulo {
             color: #ffca28;
+            font-size: 1.02rem;
             font-weight: 800;
-            font-size: 1.2rem;
-            background-color: #02112e;
-            padding: 4px 12px;
-            border-radius: 6px;
-            border: 1px solid #ffca28;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin: 22px 0 10px 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.25);
+        }
+
+        .aula-card-destaque {
+            background: rgba(2, 17, 46, 0.82);
+            border: 1px solid #0b2c6e;
+            border-left: 4px solid #ffca28;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin: 12px 0 16px 0;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .aula-grid-preambulo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .aula-mini-card {
+            background: rgba(2, 17, 46, 0.78);
+            border: 1px solid #0b2c6e;
+            border-radius: 8px;
+            padding: 13px 15px;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+        }
+
+        .aula-mini-card strong.card-label {
+            display: block;
+            color: #ffca28;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 5px;
+        }
+
+        .aula-tabela-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 12px 0 16px 0;
+            border-radius: 8px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .aula-tabela {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(2, 17, 46, 0.85);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .aula-tabela th {
+            background: rgba(255, 202, 40, 0.14);
+            color: #ffca28;
+            text-align: left;
+            padding: 10px 12px;
+            font-weight: 800;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.3);
+        }
+
+        .aula-tabela td {
+            padding: 10px 12px;
+            color: #e2e8f0;
+            border-bottom: 1px solid rgba(11, 44, 110, 0.8);
+            vertical-align: top;
+        }
+
+        .aula-tabela tr:last-child td {
+            border-bottom: none;
+        }
+
+        .aula-radar {
+            background: rgba(46, 204, 113, 0.08);
+            border: 1px solid rgba(46, 204, 113, 0.35);
+            border-left: 4px solid #2ecc71;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-top: 18px;
+            font-size: 0.93rem;
+            line-height: 1.58;
+            color: #e2e8f0;
+        }
+
+        .aula-radar-titulo {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .aula-radar ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .aula-radar li {
+            margin-bottom: 6px;
+        }
+
+        .aula-radar li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            .aula-grid-preambulo {
+                grid-template-columns: 1fr;
+            }
+            .aula-tabela {
+                font-size: 0.84rem;
+            }
+            .aula-tabela th, .aula-tabela td {
+                padding: 8px 9px;
+            }
         }
     </style>
 </head>
@@ -332,60 +481,113 @@
 <body>
     <div class="container">
         <div class="topo-marca">
-            <div class="marca-sequencial">MÉTODO<span class="ouro">MISSÃO</span> <span class="subtitulo">QUESTÕES
-                    AUTORAIS</span></div>
+            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">LEGISLAÇÃO PENAL ESPECIAL</span></div>
+            <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
         </div>
 
-        <!-- =========================================================================
-     ESPAÇO 1: MINI-AULA EM HTML — LEI MARIA DA PENHA (PRELIMINARES E FORMAS)
-     ========================================================================= -->
-        <div class="mini-aula-bloco">
+        <!-- ESPAÇO 1: MINI-AULA ESTRUTURADA (PADRÃO OFICIAL) -->
+        <div class="mini-aula-bloco" style="line-height: 1.65;">
             <div class="conteudo-aula">
-                <h2 style="color: #ffca28; font-size: 1.4rem; margin-top: 0; margin-bottom: 15px; font-weight: 800;">
-                    🧠 RESUMO DIRECIONADO — LEI MARIA DA PENHA
-                    <br>
-                    (ART. 1º AO 7º — CARREIRAS POLICIAIS)
+                <span class="aula-tag-topo">Resumo Estratégico • Carreiras Policiais • Atualizado 2026</span>
+                <h2 style="color: #ffca28; font-size: 1.38rem; margin-top: 0; margin-bottom: 12px; font-weight: 800;">
+                    LEI MARIA DA PENHA: DISPOSIÇÕES PRELIMINARES E FORMAS DE VIOLÊNCIA (ARTS. 1º AO 7º)
                 </h2>
 
-                <p style="color: #ffffff; margin-bottom: 12px; line-height: 1.6;">
-                    A Lei nº 11.340/06 cria mecanismos para coibir a violência contra a mulher. A banca policial adora testar o candidato nas sutilezas da <strong>configuração do vínculo</strong> e nas <strong>5 formas de violência</strong> (Física, Psicológica, Sexual, Patrimonial e Moral).
-                </p>
+                <div class="aula-card-destaque">
+                    <strong style="color: #ffca28;">Base normativa e natureza (Arts. 1º e 6º):</strong> a <strong>Lei nº 11.340/2006</strong> cria mecanismos para <strong>coibir e prevenir</strong> a violência doméstica e familiar contra a mulher, nos termos do <strong>§ 8º do art. 226 da CF/88</strong>, da Convenção sobre a Eliminação de Todas as Formas de Violência contra a Mulher (CEDAW), da <strong>Convenção de Belém do Pará</strong> e de outros tratados ratificados pelo Brasil, além de dispor sobre os Juizados Especializados e medidas de assistência e proteção. Pelo <strong>Art. 6º</strong>, a violência doméstica e familiar contra a mulher constitui <strong>uma das formas de violação dos direitos humanos</strong>.
+                </div>
 
-                <ul style="color: #ffffff; padding-left: 20px; margin-bottom: 0; line-height: 1.6;">
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Configuração do Vínculo (Art. 5º):</strong> A violência pode ocorrer no âmbito da <strong>unidade doméstica</strong> (mesmo sem vínculo familiar, ex: empregada doméstica), da <strong>família</strong> (laços naturais ou por afinidade, ex: cunhado) ou em <strong>relação íntima de afeto</strong> (ex-namorados). <em>Atenção: A lei expressamente dispensa a coabitação (Súmula 600 do STJ).</em>
-                    </li>
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Orientação Sexual:</strong> O Parágrafo único do Art. 5º assegura que as relações pessoais independem de orientação sexual (aplica-se entre casais homoafetivos femininos).
-                    </li>
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Violência Psicológica (Art. 7º, II):</strong> Qualquer conduta que cause dano emocional, diminuição da autoestima, ou controle (ex: proibir de ver amigas, acessar e-mails, <em>gaslighting</em> - fazer a mulher achar que está louca).
-                    </li>
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Violência Patrimonial (Art. 7º, IV):</strong> Retenção, subtração ou destruição (total ou parcial) de objetos, <strong>instrumentos de trabalho</strong>, documentos, bens ou valores da mulher.
-                    </li>
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Violência Moral (Art. 7º, V):</strong> Consiste exclusivamente em qualquer conduta que configure <strong>calúnia, difamação ou injúria</strong> (crimes contra a honra). Não confunda com violência psicológica!
-                    </li>
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Violência Sexual (Art. 7º, III):</strong> Além do estupro, inclui <strong>impedir o uso de método contraceptivo</strong> ou forçar matrimônio/gravidez/aborto.
-                    </li>
-                </ul>
+                <h3 class="aula-secao-titulo">1. Princípios, Deveres e Âmbitos de Incidência (Arts. 2º ao 5º)</h3>
+                <div class="aula-grid-preambulo">
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 2º • Universalidade</strong>
+                        Toda mulher, sem distinção de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade ou religião, tem asseguradas condições para viver sem violência, preservar sua saúde física e mental e seu aperfeiçoamento <strong>moral, intelectual e social</strong>.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 3º • Dever Compartilhado</strong>
+                        Cabe à <strong>família, à sociedade e ao poder público</strong> (§ 2º) criar condições para o exercício efetivo dos direitos da mulher. O poder público (§ 1º) desenvolve políticas contra negligência, discriminação, exploração, violência, crueldade e opressão.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 4º • Regra de Interpretação</strong>
+                        Na interpretação da Lei, consideram-se os <strong>fins sociais</strong> a que ela se destina e, especialmente, as <strong>condições peculiares das mulheres</strong> em situação de violência doméstica e familiar.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 5º, caput e I • Unidade Doméstica</strong>
+                        Alcança qualquer <strong>ação ou omissão</strong> baseada no gênero. A <strong>unidade doméstica</strong> é o espaço de convívio permanente de pessoas, <strong>com ou sem vínculo familiar</strong>, inclusive as esporadicamente agregadas (alcançando empregada doméstica de convívio contínuo).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 5º, II • Âmbito da Família</strong>
+                        Comunidade formada por indivíduos que são ou se consideram aparentados, unidos por <strong>laços naturais</strong> (sangue), <strong>por afinidade</strong> (sogra, cunhado) ou por <strong>vontade expressa</strong>.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 5º, III e § único • Afeto e Orientação</strong>
+                        Qualquer <strong>relação íntima de afeto</strong> em que o agressor conviva <strong>ou tenha convivido</strong> com a ofendida, <strong>independentemente de coabitação</strong> (<strong>Súmula 600/STJ</strong>). As relações pessoais <strong>independem de orientação sexual</strong>.
+                    </div>
+                </div>
+
+                <h3 class="aula-secao-titulo">2. Formas de Violência (Art. 7º - Rol Exemplificativo: "entre outras")</h3>
+                <div class="aula-tabela-wrap">
+                    <table class="aula-tabela">
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Modalidade (Art. 7º)</th>
+                                <th style="width: 44%;">Núcleo Legal Exato</th>
+                                <th style="width: 32%;">Troca Frequente em Prova</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>I - Física</strong></td>
+                                <td>Qualquer conduta que ofenda sua <strong>integridade ou saúde corporal</strong>.</td>
+                                <td>Exigir marcas visíveis, hematomas ou agressão direta (privar de remédio ou alimento também ofende a saúde corporal).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>II - Psicológica</strong><br><small style="color:#a5b1c2;">Lei nº 13.772/2018</small></td>
+                                <td>Dano emocional, diminuição da autoestima ou controle de ações, crenças e decisões (ameaça, isolamento, vigilância constante, perseguição contumaz, chantagem, <strong>violação de sua intimidade</strong>, limitação do ir e vir).</td>
+                                <td>Confundir com violência moral ou omitir a <em>violação da intimidade</em>, inserida expressamente em 2018.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>III - Sexual</strong></td>
+                                <td>Constranger a presenciar, manter ou participar de relação sexual não desejada; induzir a comercializar/utilizar a sexualidade; <strong>impedir uso de método contraceptivo</strong>; forçar a matrimônio, gravidez, aborto ou prostituição; limitar direitos sexuais e reprodutivos.</td>
+                                <td>Restringir ao estupro físico ou classificar a sabotagem de anticoncepcional como violência física ou psicológica.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>IV - Patrimonial</strong></td>
+                                <td><strong>Retenção, subtração, destruição parcial ou total</strong> de objetos, <strong>instrumentos de trabalho</strong>, <strong>documentos pessoais</strong>, bens, valores e direitos ou recursos econômicos (inclusive os destinados a satisfazer suas necessidades).</td>
+                                <td>Tratar destruição de documento (RG, passaporte) ou retenção de instrumento de trabalho como mero ilícito cível ou violência psicológica.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>V - Moral</strong></td>
+                                <td>Qualquer conduta que configure <strong>calúnia, difamação ou injúria</strong> (crimes contra a honra).</td>
+                                <td>Confundir xingamentos e falsas acusações (violência moral) com controle emocional e isolamento (violência psicológica).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>VI - Vicária</strong><br><small style="color:#ffca28; font-weight:700;">Novo • Lei nº 15.384/2026</small></td>
+                                <td>Qualquer forma de violência praticada contra <strong>descendente, ascendente, dependente, enteado, parente, pessoa sob guarda ou responsabilidade direta da mulher ou pessoa de sua rede de apoio</strong>, <strong>com vistas a atingi-la</strong>.</td>
+                                <td>Afirmar que existem apenas 5 formas expressas no Art. 7º ou limitar a violência vicária somente a filhos biológicos menores.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="aula-radar">
+                    <div class="aula-radar-titulo">🎯 Radar de Prova • 4 Pontos Decisivos nos Arts. 1º ao 7º</div>
+                    <ul>
+                        <li><strong>Rol do Art. 7º é exemplificativo ("entre outras"):</strong> hoje o texto traz <strong>6 incisos expressos</strong> (com a inclusão da <strong>violência vicária</strong> pela Lei nº 15.384/2026), mas não fecha a porta a outras formas.</li>
+                        <li><strong>Sujeito ativo e passivo:</strong> a vítima é mulher (alcançando mulheres trans, segundo o STJ), mas o agressor pode ser <strong>homem ou mulher</strong> (ex.: sogra, mãe, companheira em união homoafetiva), desde que presente a motivação baseada no gênero.</li>
+                        <li><strong>Dispensa de coabitação (Súmula 600/STJ):</strong> ex-namorados que nunca moraram juntos entram no Art. 5º, III. Por outro lado, o STJ diferencia a empregada doméstica de convívio contínuo da diarista puramente eventual sem convivência doméstica.</li>
+                        <li><strong>Atenção à letra do Art. 2º:</strong> o aperfeiçoamento garantido à mulher é <strong>moral, intelectual e social</strong> (não inclui "cultural" nesse trio final; "cultura" aparece na lista de critérios do início do Art. 2º e no rol de direitos do Art. 3º).</li>
+                    </ul>
+                </div>
             </div>
         </div>
 
-        <!-- CONTADOR DE QUESTÕES VISÍVEL -->
-        <div class="info-simulado">
-            <span style="color: #a5b1c2;">Progresso do Bloco:</span>
-            <span class="info-destaque">10 QUESTÕES DISPONÍVEIS</span>
-        </div>
-
-        <!-- O motor injetará dinamicamente todos os blocos de questões exatamente aqui -->
+        <!-- O motor injetará dinamicamente todos os blocos de questões aqui -->
         <div id="simulador-container"></div>
 
+        <!-- Rodapé Institucional -->
         <footer class="footer-institucional">
-            &copy; 2026 Método Missão. Todos os direitos reservados.<br>
-            Plataforma oficial da metodologia de estudos Método Missão.
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
         </footer>
     </div>
 
@@ -398,21 +600,150 @@
         </div>
     </div>
 
-    <!-- =========================================================================
-     ÁREA DE SCRIPTS CORRETA E LIMPA
-     ========================================================================= -->
-
-    <!-- 1. Carrega a biblioteca do Supabase -->
+    <!-- SCRIPTS DO SISTEMA -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-    <!-- 2. Carrega a sua configuração de banco -->
     <script src="supabase-init.js"></script>
-
-    <!-- 3. Carrega o Motor Novo (com tesourinha e bloqueios Red Team) -->
     <script src="motor-simulador.js"></script>
+    <script>
+        const QUESTOES = [
+            {
+                        "numero": 1,
+                        "enunciado": "Sobre os fundamentos normativos, os objetivos expressos no Art. 1º e a qualificação jurídica estabelecida no Art. 6º da Lei nº 11.340/2006 (Lei Maria da Penha), assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A Lei cria mecanismos para coibir e prevenir a violência doméstica contra a mulher com base exclusiva no art. 226, § 8º, da Constituição Federal, dispensando tratados internacionais e tratando o fenômeno como ilícito cível.",
+                                    "A Lei fundamenta-se na Convenção de Belém do Pará e no Pacto de San José da Costa Rica, cria os Juizados Especializados e classifica a violência doméstica como infração penal de menor potencial ofensivo.",
+                                    "A Lei cria mecanismos para coibir e prevenir a violência doméstica contra a mulher, com base no art. 226, § 8º, da CF e em tratados ratificados pelo Brasil, qualificando-a como violação dos direitos humanos.",
+                                    "A Lei prevê a criação dos Juizados de Violência Doméstica com base no art. 226, § 8º, da Constituição e no Estatuto de Roma, ressalvando que a violência familiar só viola direitos humanos quando há lesão grave.",
+                                    "A Lei restringe seu objeto à repressão penal posterior da violência contra a mulher, deixando medidas de prevenção e assistência a leis estaduais e qualificando o fenômeno como conflito privado de família."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>Pelo <strong>Art. 1º da Lei nº 11.340/2006</strong>, a lei cria mecanismos para <strong>coibir e prevenir</strong> a violência doméstica e familiar contra a mulher, nos termos do <strong>§ 8º do art. 226 da Constituição Federal</strong>, da Convenção sobre a Eliminação de Todas as Formas de Violência contra a Mulher (CEDAW), da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher (Convenção de Belém do Pará) e de outros tratados internacionais ratificados pelo Brasil, além de dispor sobre os Juizados Especializados e medidas de assistência e proteção. Pelo <strong>Art. 6º</strong>, a violência doméstica e familiar contra a mulher constitui <strong>uma das formas de violação dos direitos humanos</strong>.</p><p><strong>Erros nas demais:</strong> (A) ignora os tratados internacionais expressos no Art. 1º e o Art. 6º; (B) troca a CEDAW pelo Pacto de San José e contraria o Art. 6º; (D) cita o Estatuto de Roma (não mencionado no Art. 1º) e condiciona indevidamente o Art. 6º a lesão corporal grave; (E) o Art. 1º abrange prevenção, coibição, assistência e proteção, e o Art. 6º afasta a ideia de mero conflito privado.</p>"
+            },
+            {
+                        "numero": 2,
+                        "enunciado": "A respeito dos direitos assegurados às mulheres e da repartição de responsabilidades previstos nos Arts. 2º e 3º da Lei nº 11.340/2006, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Toda mulher, sem distinção de classe, raça, etnia, orientação sexual, renda, cultura, escolaridade, idade ou religião, tem assegurado o aperfeiçoamento moral, intelectual e social, sendo dever da família, da sociedade e do poder público.",
+                                    "Toda mulher tem asseguradas oportunidades para viver sem violência e para seu aperfeiçoamento moral, intelectual, cultural e religioso, cabendo privativamente ao poder público, com apoio facultativo da família, criar tais condições.",
+                                    "As garantias do Art. 2º aplicam-se às mulheres maiores de 18 anos residentes no Brasil, cabendo ao poder público desenvolver políticas que as resguardem apenas contra violência física e sexual, deixando a negligência à seara cível.",
+                                    "O Art. 3º atribui em primeiro lugar à família e, apenas subsidiariamente, ao poder público o dever de criar condições para o exercício efetivo dos direitos à vida, à segurança, à saúde e à moradia, isentando a sociedade desse encargo.",
+                                    "O poder público desenvolverá políticas para resguardar as mulheres de negligência, discriminação, exploração, violência, crueldade e opressão no âmbito doméstico, mas o Art. 2º ressalva restrições conforme renda e nível educacional."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>Combina com precisão o <strong>Art. 2º</strong> e o <strong>Art. 3º, § 2º, da Lei nº 11.340/2006</strong>: toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos direitos fundamentais inerentes à pessoa humana, sendo-lhe asseguradas oportunidades para viver sem violência, preservar sua saúde física e mental e seu aperfeiçoamento <strong>moral, intelectual e social</strong>. Pelo <strong>Art. 3º, § 2º</strong>, cabe à <strong>família, à sociedade e ao poder público</strong> criar as condições necessárias ao exercício efetivo desses direitos.</p><p><strong>Erros nas demais:</strong> (B) altera o trio final do Art. 2º (não há \"cultural e religioso\" no aperfeiçoamento) e torna privativo do poder público um dever compartilhado; (C) exclui menores de 18 anos (contrariando \"independentemente de idade\") e restringe o rol do Art. 3º, § 1º; (D) cria ordem subsidiária e exclui a sociedade; (E) inventa ressalva por renda e nível educacional contra a letra expressa do Art. 2º.</p>"
+            },
+            {
+                        "numero": 3,
+                        "enunciado": "Uma mulher idosa e acamada depende de seu companheiro para receber alimentação diária e medicação contínua para controle cardíaco. Motivado por desprezo ligado à condição feminina da vítima, o companheiro passa deliberadamente a suspender o fornecimento dos remédios e das refeições por dias, sem jamais desferir golpes ou agressões diretas, provocando grave debilitação física. À luz dos Arts. 4º e 5º, caput, da Lei nº 11.340/2006, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A conduta não se enquadra na Lei Maria da Penha, pois o Art. 5º, caput, exige conduta comissiva positiva que produza lesão física visível, aplicando-se exclusivamente o Estatuto da Pessoa Idosa.",
+                                    "Na interpretação da Lei Maria da Penha, o Art. 4º determina a prevalência absoluta da interpretação restritiva penal, o que impede estender o conceito do Art. 5º a condutas praticadas por omissão.",
+                                    "A situação caracteriza violência doméstica apenas se o companheiro tiver causado simultaneamente dano patrimonial e dano moral, requisitos cumulativos previstos no caput do Art. 5º da Lei.",
+                                    "A conduta atrai a Lei Maria da Penha somente se comprovado que a vítima não possuía parentes próximos capazes de socorrê-la, visto que o Art. 4º subordina a lei à insuficiência da rede familiar.",
+                                    "A conduta configura violência doméstica, pois o Art. 5º abrange qualquer ação ou omissão baseada no gênero que cause lesão ou sofrimento, interpretando-se a Lei conforme seus fins sociais."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>Pelo <strong>Art. 5º, <em>caput</em>, da Lei nº 11.340/2006</strong>, configura violência doméstica e familiar contra a mulher <strong>qualquer ação ou omissão baseada no gênero</strong> que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial. Além disso, o <strong>Art. 4º</strong> determina que, na interpretação da Lei, serão considerados os <strong>fins sociais</strong> a que ela se destina e, especialmente, as <strong>condições peculiares das mulheres em situação de violência doméstica e familiar</strong>.</p><p><strong>Erros nas demais:</strong> (A) e (B) negam a previsão expressa de <em>omissão</em> no Art. 5º e distorcem o critério teleológico do Art. 4º; (C) não se exigem cumulativamente todas as espécies de dano para incidir a lei; (D) o Art. 4º não condiciona a proteção à ausência de outros parentes.</p>"
+            },
+            {
+                        "numero": 4,
+                        "enunciado": "Durante dois anos, Patrícia manteve relacionamento amoroso estável com Daniel, encontrando-se com ele em hotéis e nas residências de amigos, sem que jamais tenham morado juntos. Três meses após o término do namoro, inconformado com a decisão de Patrícia, Daniel a aborda na saída do trabalho e a agride fisicamente. Considerando o Art. 5º, inciso III, da Lei nº 11.340/2006 e a jurisprudência sumulada do STJ, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A Lei Maria da Penha não se aplica ao caso, pois a ausência de coabitação durante o namoro afasta o vínculo exigido pelo Art. 5º, inciso III, devendo o fato seguir o rito comum do Juizado Especial Criminal.",
+                                    "A Lei Maria da Penha incide no caso, pois abrange qualquer relação íntima de afeto em que o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação (Súmula 600 do STJ).",
+                                    "A Lei Maria da Penha incide apenas quando a relação íntima de afeto ainda está vigente na data da agressão, cessando sua competência após o rompimento definitivo do namoro sem filhos em comum.",
+                                    "A Lei Maria da Penha aplica-se ao caso somente se o namoro for reconhecido judicialmente como união estável com objetivo de constituição de família, requisito indispensável para o inciso III do Art. 5º.",
+                                    "A Lei Maria da Penha somente se aplica a relacionamentos sem coabitação quando a agressão ocorre no interior da residência da vítima, ficando excluídos episódios praticados em via pública ou no trabalho."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>O <strong>Art. 5º, inciso III, da Lei nº 11.340/2006</strong> abrange expressamente <em>\"qualquer relação íntima de afeto, na qual o agressor conviva <strong>ou tenha convivido</strong> com a ofendida, <strong>independentemente de coabitação</strong>\"</em>. A dispensa da coabitação também está consolidada na <strong>Súmula 600 do STJ</strong>: <em>\"Para a configuração da violência doméstica e familiar prevista no artigo 5º da Lei n. 11.340/2006 (Lei Maria da Penha) não se exige a coabitação entre autor e vítima.\"</em></p><p><strong>Erros nas demais:</strong> (A) exige coabitação contra o texto expresso da lei e da Súmula 600/STJ; (C) ignora a expressão \"ou tenha convivido\", que alcança ex-namorados e ex-companheiros; (D) o inciso III alcança o namoro (relação íntima de afeto), sem exigir união estável; (E) a proteção vincula-se à relação entre autor e vítima, não dependendo de o fato ocorrer dentro de casa.</p>"
+            },
+            {
+                        "numero": 5,
+                        "enunciado": "Considere duas ocorrências registradas em uma Delegacia Especializada: (I) após o divórcio, Bruna foi agredida e ameaçada por sua ex-sogra por motivos ligados à submissão familiar que esta exigia da nora; (II) em união homoafetiva de quatro anos, Luana agrediu fisicamente sua companheira Renata por ciúmes. À luz do Art. 5º, inciso II e parágrafo único, da Lei nº 11.340/2006, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A Lei Maria da Penha não se aplica a nenhuma das ocorrências, pois exige que o sujeito ativo da violência doméstica e familiar seja sempre do sexo masculino em relação à vítima mulher.",
+                                    "A Lei Maria da Penha aplica-se apenas à ocorrência II, por envolver relação íntima de afeto homoafetiva, mas não à ocorrência I, porque o parentesco por afinidade não integra o conceito de família.",
+                                    "A Lei Maria da Penha aplica-se apenas à ocorrência I, em razão do vínculo familiar por afinidade previsto no inciso II, mas não à ocorrência II, visto que o texto legal silencia sobre casais homoafetivos.",
+                                    "A Lei incide nas duas ocorrências: na I, pelo âmbito da família (laços naturais, por afinidade ou vontade expressa); e na II, porque o parágrafo único dispõe que as relações independem de orientação sexual.",
+                                    "A Lei Maria da Penha aplica-se às duas ocorrências apenas se comprovada dependência econômica direta das vítimas perante as agressoras, pois a ausência de homem no polo ativo afasta a proteção ordinária."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>O <strong>sujeito passivo</strong> da Lei Maria da Penha é a mulher (incluindo mulheres trans, conforme jurisprudência do STJ), mas o <strong>sujeito ativo</strong> pode ser homem ou mulher, desde que presente a violência baseada no gênero em um dos âmbitos do Art. 5º. Na ocorrência I, aplica-se o <strong>Art. 5º, inciso II</strong> (âmbito da família, incluindo laços <strong>por afinidade</strong>, como sogra e nora, ou por vontade expressa). Na ocorrência II, aplica-se o <strong>Art. 5º, parágrafo único</strong>: <em>\"As relações pessoais enunciadas neste artigo independem de orientação sexual.\"</em></p><p><strong>Erros nas demais:</strong> (A) restringe indevidamente o sujeito ativo ao sexo masculino; (B) exclui os laços por afinidade expressos no inciso II; (C) nega o parágrafo único do Art. 5º; (E) cria requisito inexistente de dependência econômica.</p>"
+            },
+            {
+                        "numero": 6,
+                        "enunciado": "Sobre o conceito legal de unidade doméstica previsto no Art. 5º, inciso I, da Lei nº 11.340/2006 e sua aplicação prática segundo o entendimento jurisprudencial, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "É o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas, alcançando a empregada doméstica inserida no convívio contínuo da residência.",
+                                    "A unidade doméstica exige obrigatoriamente a existência de vínculo familiar consanguíneo ou matrimonial entre agressor e vítima, excluindo empregadas domésticas e pessoas agregadas sem parentesco.",
+                                    "A caracterização da unidade doméstica no Art. 5º, inciso I, alcança qualquer conflito ocorrido entre vizinhos de um mesmo condomínio residencial, bastando a proximidade física permanente dos imóveis.",
+                                    "A unidade doméstica abrange exclusivamente pessoas que residem e dormem sob o mesmo teto em caráter definitivo, ficando excluídas expressamente pelo texto legal as pessoas esporadicamente agregadas.",
+                                    "O Art. 5º, inciso I, afasta a incidência da Lei Maria da Penha sobre empregadas domésticas agredidas pelo empregador na residência, por prevalecer a competência exclusiva da Justiça do Trabalho."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>Conforme o <strong>Art. 5º, inciso I, da Lei nº 11.340/2006</strong>, a unidade doméstica é compreendida como <em>\"o espaço de convívio permanente de pessoas, <strong>com ou sem vínculo familiar, inclusive as esporadicamente agregadas</strong>\"</em>. Assim, a empregada doméstica inserida no convívio cotidiano da residência (mesmo sem vínculo familiar) é protegida quando sofre violência baseada no gênero naquele ambiente (observando-se que o STJ afasta a lei em serviços eventuais isolados sem vínculo de convivência doméstica).</p><p><strong>Erros nas demais:</strong> (B) exige vínculo familiar contra a expressão literal \"com ou sem vínculo familiar\"; (C) conflito entre vizinhos sem convívio doméstico, familiar ou afetivo não configura unidade doméstica; (D) exclui as \"esporadicamente agregadas\", contrariando o texto expresso do inciso I; (E) a Justiça do Trabalho não julga crimes nem exclui a tutela da Lei Maria da Penha.</p>"
+            },
+            {
+                        "numero": 7,
+                        "enunciado": "Considerando o caput e os incisos I e II do Art. 7º da Lei nº 11.340/2006 (com a redação atualizada pela Lei nº 13.772/2018), assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O Art. 7º estabelece rol taxativo de formas de violência doméstica, limitando a violência física aos atos que deixem vestígios corporais comprovados por exame de corpo de delito.",
+                                    "A violência psicológica exige ameaça de morte ou agressão física prévia para se configurar, não abrangendo a violação da intimidade da mulher nem a limitação do direito de ir e vir.",
+                                    "O rol do Art. 7º é exemplificativo, mas a violência física exige ofensa direta à integridade anatômica externa, classificando-se a ofensa à saúde corporal apenas como violência psicológica.",
+                                    "O rol do Art. 7º é exemplificativo (\"entre outras\"); a violência física ofende a integridade ou a saúde corporal; e a psicológica inclui violação da intimidade e perseguição contumaz.",
+                                    "A violação da intimidade da mulher e a ridicularização constam expressamente no Art. 7º como modalidades de violência moral, enquanto a vigilância constante integra a violência patrimonial."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>O <strong>Art. 7º, <em>caput</em>, da Lei nº 11.340/2006</strong> utiliza a expressão <strong>\"entre outras\"</strong>, consagrando um <strong>rol exemplificativo</strong>. Pelo <strong>inciso I</strong>, a violência física é qualquer conduta que ofenda sua <strong>integridade ou saúde corporal</strong> (mesmo sem marcas externas visíveis). Pelo <strong>inciso II</strong> (com redação da Lei nº 13.772/2018), a violência psicológica contempla expressamente ameaça, constrangimento, humilhação, manipulação, isolamento, <strong>vigilância constante, perseguição contumaz</strong>, insulto, chantagem, <strong>violação de sua intimidade</strong>, ridicularização, exploração e limitação do direito de ir e vir.</p><p><strong>Erros nas demais:</strong> (A) chama o rol de taxativo e exige vestígio visível na violência física; (B) exclui violação da intimidade e limitação do direito de ir e vir; (C) desloca a ofensa à saúde corporal para a violência psicológica; (E) troca violência psicológica por moral e patrimonial.</p>"
+            },
+            {
+                        "numero": 8,
+                        "enunciado": "Com o objetivo de impedir que sua esposa conclua a faculdade e conquiste autonomia financeira, Henrique esconde sistematicamente os anticoncepcionais dela e a coage, mediante chantagem e ameaças, a manter relações sexuais sem proteção para forçá-la a engravidar. Nos termos do Art. 7º, inciso III, da Lei nº 11.340/2006, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A conduta configura exclusivamente violência psicológica e patrimonial, visto que o Art. 7º, inciso III, limita a violência sexual ao crime de estupro praticado mediante violência física real.",
+                                    "A conduta configura violência sexual, pois envolve relação sexual não desejada, impedimento ao uso de método contraceptivo e tentativa de forçar a gravidez, limitando direitos reprodutivos.",
+                                    "A coação sexual no casamento afasta a violência sexual em razão do dever conjugal previsto no Código Civil, subsistindo apenas infração administrativa quanto à ocultação dos anticoncepcionais.",
+                                    "A conduta só se enquadra como violência sexual no Art. 7º, inciso III, caso sobrevenha gravidez efetiva decorrente da sabotagem contraceptiva ou indução da ofendida à prostituição.",
+                                    "O impedimento ao uso de método contraceptivo configura violência física por afetar o corpo da mulher, enquanto a coação à relação sexual no âmbito conjugal enquadra-se na violência moral."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>O <strong>Art. 7º, inciso III, da Lei nº 11.340/2006</strong> define a <strong>violência sexual</strong> de forma ampla, alcançando qualquer conduta que constranja a mulher a presenciar, manter ou participar de relação sexual não desejada (mediante intimidação, ameaça, coação ou uso da força); que a induza a comercializar ou utilizar sua sexualidade; que a <strong>impeça de usar qualquer método contraceptivo</strong>; que a <strong>force ao matrimônio, à gravidez, ao aborto ou à prostituição</strong> (mediante coação, chantagem, suborno ou manipulação); ou que <strong>limite ou anule o exercício de seus direitos sexuais e reprodutivos</strong>.</p><p><strong>Erros nas demais:</strong> (A) reduz indevidamente a violência sexual ao estupro com violência física; (C) não existe \"débito conjugal\" que legitime coação sexual; (D) o inciso III não exige consumação da gravidez nem prostituição; (E) desloca condutas literais da violência sexual para física e moral.</p>"
+            },
+            {
+                        "numero": 9,
+                        "enunciado": "Após o anúncio da separação, Cláudio confiscou o notebook que sua esposa utilizava para trabalhar como designer, rasgou seu passaporte e passou a publicar em grupos de mensagens do bairro que ela desviava dinheiro de clientes da empresa, além de chamá-la de \"ladra\" e \"desequilibrada\". À luz do Art. 7º, incisos IV e V, da Lei nº 11.340/2006, as condutas de Cláudio configuram, respectivamente:",
+                        "alternativas": [
+                                    "Violência patrimonial (pelo confisco do notebook e destruição do passaporte) e violência psicológica exclusiva (pelas ofensas à honra em grupos virtuais, que não configuram violência moral).",
+                                    "Apenas ilícito civil de partilha de bens quanto ao notebook e ao passaporte, cumulado com violência moral (calúnia, difamação e injúria) pelas publicações em grupos de mensagens.",
+                                    "Violência psicológica (por restringir o trabalho e a viagem da esposa) e violência sexual cibernética (pela exposição degradante da ofendida em grupos digitais do bairro).",
+                                    "Violência patrimonial apenas quanto ao notebook (por possuir valor de mercado, excluído o passaporte) e violência moral quanto às imputações falsas de crime e xingamentos públicos.",
+                                    "Violência patrimonial (pela retenção de instrumento de trabalho e destruição de documento pessoal) e violência moral (por configurar condutas de calúnia, difamação ou injúria)."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>• <strong>Violência patrimonial (Art. 7º, IV):</strong> qualquer conduta que configure <strong>retenção, subtração, destruição parcial ou total</strong> de seus objetos, <strong>instrumentos de trabalho</strong> (notebook), <strong>documentos pessoais</strong> (passaporte), bens, valores e direitos ou recursos econômicos, incluindo os destinados a satisfazer suas necessidades.<br>• <strong>Violência moral (Art. 7º, V):</strong> qualquer conduta que configure <strong>calúnia, difamação ou injúria</strong> (crimes contra a honra, exatamente o que ocorre ao imputar falsamente desvio de dinheiro e proferir xingamentos).</p><p><strong>Erros nas demais:</strong> (A) confunde violência moral (crimes contra a honra) com violência psicológica; (B) reduz a retenção de instrumento de trabalho e destruição de documento a mero ilícito cível; (C) erra ambas as tipificações; (D) exclui indevidamente documentos pessoais (expressos no inciso IV).</p>"
+            },
+            {
+                        "numero": 10,
+                        "enunciado": "Inconformado com o fim do casamento e com o deferimento de medidas protetivas em favor de sua ex-esposa Carla, Rodrigo passa a agredir fisicamente e a intimidar de forma reiterada o filho menor do casal e a irmã de Carla (que a acolheu após a separação), com o objetivo específico de causar intenso sofrimento à ex-esposa e forçá-la a reatar o relacionamento. Considerando a atualização promovida pela Lei nº 15.384/2026 no Art. 7º da Lei nº 11.340/2006, essa conduta caracteriza expressamente:",
+                        "alternativas": [
+                                    "Violência psicológica por extensão, uma vez que a Lei Maria da Penha contempla expressamente apenas cinco formas de violência no Art. 7º, não prevendo modalidade específica contra terceiros.",
+                                    "Violência moral indireta, restrita às hipóteses em que a agressão recai exclusivamente sobre filhos biológicos menores de idade, não alcançando parentes ou pessoas da rede de apoio da mulher.",
+                                    "Violência vicária, praticada contra descendente, ascendente, dependente, enteado, parente, pessoa sob guarda ou responsabilidade direta da mulher ou de sua rede de apoio, para atingi-la.",
+                                    "Violência institucional secundária, aplicável somente quando a violência contra dependentes da mulher ocorre dentro das dependências de órgãos públicos de acolhimento ou delegacias.",
+                                    "Violência patrimonial reflexa, pois o Art. 7º da Lei Maria da Penha exige que a violência física ou moral recaia sempre sobre a própria mulher para enquadrar-se nos incisos do referido artigo."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>A <strong>Lei nº 15.384, de 9 de abril de 2026</strong>, acrescentou o <strong>inciso VI ao Art. 7º da Lei nº 11.340/2006</strong>, passando a prever expressamente a <strong>violência vicária</strong>: <em>\"entendida como qualquer forma de violência praticada contra <strong>descendente, ascendente, dependente, enteado, parente, pessoa sob guarda ou responsabilidade direta da mulher ou pessoa de sua rede de apoio, com vistas a atingi-la</strong>.\"</em></p><p><strong>Erros nas demais:</strong> (A) está desatualizada ao afirmar que o Art. 7º possui apenas cinco incisos; (B) limita indevidamente o alcance aos filhos biológicos menores e troca o nome da modalidade; (D) confunde violência vicária com violência institucional (prevista na Lei de Abuso de Autoridade); (E) nega a previsão expressa do inciso VI do Art. 7º.</p>"
+            }
+];
 
-    <!-- 4. Carrega o arquivo da aula (formata e envia pro motor) -->
-    <script src="dados-legislacao-maria-da-penha.js"></script>
+        iniciarAula({
+            premium: false,
+            prefixoTitulo: "Lei Maria da Penha • Disposições Preliminares e Formas de Violência (Arts. 1º ao 7º)",
+            questoes: QUESTOES
+        });
+    </script>
 
 </body>
 
