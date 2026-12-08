@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Método Missão - DUDH: Preâmbulo e Princípios Fundamentais (Premium)</title>
+    <title>Método Missão • DUDH: Preâmbulo e Princípios Fundamentais (Arts. 1º e 2º)</title>
 
     <style>
         /* ==========================================
@@ -34,7 +34,7 @@
         body {
             background-color: #02112e;
             color: #ffffff;
-            font-family: 'Segoe UI', sans-serif;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
             padding: 30px 20px;
             display: flex;
             justify-content: center;
@@ -62,12 +62,17 @@
 
         .topo-marca {
             border-bottom: 2px solid #ffca28;
-            padding-bottom: 20px;
-            margin-bottom: 40px;
+            padding-bottom: 18px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
         }
 
         .marca-sequencial {
-            font-size: 1.8rem;
+            font-size: 1.65rem;
             font-weight: 900;
         }
 
@@ -76,15 +81,35 @@
         }
 
         .subtitulo {
-            font-size: 1.3rem;
+            font-size: 1.15rem;
             color: #a5b1c2;
-            margin-left: 15px;
+            margin-left: 12px;
             border-left: 2px solid #415a77;
-            padding-left: 15px;
+            padding-left: 12px;
         }
 
-        .mini-aula-bloco,
-        .questao-bloco {
+        .btn-voltar-topo {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-voltar-topo:hover {
+            border-color: #ffca28;
+            color: #ffca28;
+        }
+
+        .questao-bloco,
+        .mini-aula-bloco {
             background-color: #031842;
             padding: 35px;
             border-radius: 12px;
@@ -104,15 +129,15 @@
             height: 100%;
             z-index: 0;
             pointer-events: none;
-            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.05)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.10)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
             background-repeat: repeat;
         }
 
+        .conteudo-aula,
         .questao-texto-bloco,
         .opcoes-container,
         .btn-verificar,
-        .feedback-box,
-        .conteudo-aula {
+        .feedback-box {
             position: relative;
             z-index: 1;
         }
@@ -153,9 +178,9 @@
             width: 20px;
             height: 20px;
             cursor: pointer;
+            flex-shrink: 0;
         }
 
-        /* TESOURINHA */
         .opcao.riscada {
             text-decoration: line-through;
             opacity: 0.4;
@@ -198,6 +223,14 @@
             border: 1px solid #0b2c6e;
         }
 
+        .feedback-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .feedback-box p:last-child {
+            margin-bottom: 0;
+        }
+
         .gabarito-letra {
             color: #2ecc71;
             font-weight: 800;
@@ -230,7 +263,7 @@
             text-align: right;
             font-size: 0.75rem;
             font-weight: 700;
-            color: rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.12);
             margin-top: -10px;
             margin-bottom: 20px;
             padding-right: 5px;
@@ -294,49 +327,251 @@
             cursor: pointer;
             text-transform: uppercase;
         }
+
+        /* ==========================================
+           ESTILOS DA MINI-AULA ESTRUTURADA
+           ========================================== */
+        .aula-tag-topo {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #ffca28;
+            background: rgba(255, 202, 40, 0.12);
+            border: 1px solid rgba(255, 202, 40, 0.35);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .aula-secao-titulo {
+            color: #ffca28;
+            font-size: 1.02rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin: 22px 0 10px 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.25);
+        }
+
+        .aula-card-destaque {
+            background: rgba(2, 17, 46, 0.82);
+            border: 1px solid #0b2c6e;
+            border-left: 4px solid #ffca28;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin: 12px 0 16px 0;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .aula-grid-preambulo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .aula-mini-card {
+            background: rgba(2, 17, 46, 0.78);
+            border: 1px solid #0b2c6e;
+            border-radius: 8px;
+            padding: 13px 15px;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+        }
+
+        .aula-mini-card strong.card-label {
+            display: block;
+            color: #ffca28;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 5px;
+        }
+
+        .aula-tabela-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 12px 0 16px 0;
+            border-radius: 8px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .aula-tabela {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(2, 17, 46, 0.85);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .aula-tabela th {
+            background: rgba(255, 202, 40, 0.14);
+            color: #ffca28;
+            text-align: left;
+            padding: 10px 12px;
+            font-weight: 800;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.3);
+        }
+
+        .aula-tabela td {
+            padding: 10px 12px;
+            color: #e2e8f0;
+            border-bottom: 1px solid rgba(11, 44, 110, 0.8);
+            vertical-align: top;
+        }
+
+        .aula-tabela tr:last-child td {
+            border-bottom: none;
+        }
+
+        .aula-radar {
+            background: rgba(46, 204, 113, 0.08);
+            border: 1px solid rgba(46, 204, 113, 0.35);
+            border-left: 4px solid #2ecc71;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-top: 18px;
+            font-size: 0.93rem;
+            line-height: 1.58;
+            color: #e2e8f0;
+        }
+
+        .aula-radar-titulo {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .aula-radar ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .aula-radar li {
+            margin-bottom: 6px;
+        }
+
+        .aula-radar li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            .aula-grid-preambulo {
+                grid-template-columns: 1fr;
+            }
+            .aula-tabela {
+                font-size: 0.84rem;
+            }
+            .aula-tabela th, .aula-tabela td {
+                padding: 8px 9px;
+            }
+        }
     </style>
 </head>
 
 <body>
     <div class="container">
         <div class="topo-marca">
-            <div class="marca-sequencial">MÉTODO<span class="ouro">MISSÃO</span> <span class="subtitulo">QUESTÕES AUTORAIS</span></div>
+            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">DIREITOS HUMANOS • DUDH</span></div>
+            <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
         </div>
 
-        <!-- MINI-AULA EM HTML — DUDH: PREÂMBULO E PRINCÍPIOS FUNDAMENTAIS -->
-        <div class="mini-aula-bloco">
+        <!-- ESPAÇO 1: MINI-AULA ESTRUTURADA -->
+        <div class="mini-aula-bloco" style="line-height: 1.65;">
             <div class="conteudo-aula">
-                <h2 style="color: #ffca28; font-size: 1.4rem; margin-top: 0; margin-bottom: 15px; font-weight: 800;">
-                    🧠 RESUMO DIRECIONADO — DUDH: PREÂMBULO E PRINCÍPIOS FUNDAMENTAIS (ARTS. 1º e 2º)
+                <span class="aula-tag-topo">Resumo Estratégico • Carreiras Policiais</span>
+                <h2 style="color: #ffca28; font-size: 1.38rem; margin-top: 0; margin-bottom: 12px; font-weight: 800;">
+                    DUDH: PREÂMBULO E PRINCÍPIOS FUNDAMENTAIS (ARTS. 1º E 2º)
                 </h2>
 
-                <p style="color: #ffffff; margin-bottom: 12px; line-height: 1.6;">
-                    A espinha dorsal dos Direitos Humanos. As bancas de segurança pública costumam testar a compreensão sobre os fundamentos estruturais da DUDH, utilizando trocas de palavras-chave ("pegadinhas") e a aplicação do Artigo 2º (proibição de distinção territorial).
-                </p>
+                <div class="aula-card-destaque">
+                    <strong style="color: #ffca28;">Origem e natureza jurídica:</strong> aprovada pela <strong>Assembleia Geral da ONU</strong> em <strong>10 de dezembro de 1948</strong> (<strong>Resolução nº 217-A III</strong>). Nasceu formalmente como resolução (não como tratado sujeito a ratificação), mas adquiriu força jurídica vinculante reconhecida internacionalmente como interpretação autêntica da Carta da ONU e direito internacional costumeiro.
+                </div>
 
-                <ul style="color: #ffffff; padding-left: 20px; margin-bottom: 0; line-height: 1.6;">
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Preâmbulo (A Rebelião contra a Tirania):</strong> Os direitos humanos devem ser protegidos pelo <strong>império da lei</strong>. Qual o motivo supremo? Para que o homem não seja compelido, <em>como supremo recurso</em>, à rebelião contra a tirania e a opressão.
-                    </li>
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Artigo 1º (A Base Filosófica):</strong> Todos os seres humanos nascem <strong>livres e iguais em dignidade e direitos</strong>. Atenção à pegadinha letal das bancas: somos dotados de <strong>razão e consciência</strong> (nunca "instinto", "emoção" ou "intelecto") e devemos agir com espírito de <strong>fraternidade</strong> (não confunda com "solidariedade" ou "compaixão").
-                    </li>
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">Artigo 2º (A Proibição da Discriminação):</strong> Gozo de direitos sem distinção de raça, cor, sexo, idioma, religião, opinião política, origem, propriedade ou nascimento.
-                    </li>
-                    <li style="margin-bottom: 8px;">
-                        <strong style="color: #ffca28;">O Fator Territorial (Art. 2º, § 2):</strong> Não se fará distinção pela condição política, jurídica ou internacional do país/território. Não importa se a pessoa é de um território <strong>independente, sob tutela ou sem governo próprio</strong> — a DUDH a protege.
-                    </li>
-                </ul>
+                <h3 class="aula-secao-titulo">1. Mapa do Preâmbulo (7 Considerandos + Proclamação)</h3>
+                <div class="aula-grid-preambulo">
+                    <div class="aula-mini-card">
+                        <strong class="card-label">1º Considerando • Alicerce</strong>
+                        O reconhecimento da <strong>dignidade inerente</strong> a todos os membros da família humana e de seus <strong>direitos iguais e inalienáveis</strong> é o fundamento da <strong>liberdade, da justiça e da paz no mundo</strong>.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">2º Considerando • 4 Liberdades</strong>
+                        Desprezo e desrespeito geraram <strong>atos bárbaros</strong> que ultrajaram a consciência da humanidade. A <strong>mais alta aspiração do homem comum</strong> é um mundo com liberdade de <strong>palavra, crença e de viver a salvo do temor e da necessidade</strong>.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">3º Considerando • Império da Lei</strong>
+                        É essencial proteger os direitos humanos pelo <strong>império da lei</strong>, para que o homem <strong>não seja compelido, como supremo recurso, à rebelião contra a tirania e a opressão</strong>.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">4º e 5º Considerandos • Carta da ONU</strong>
+                        Promover <strong>relações amistosas</strong> entre as nações (4º). Na Carta, os povos reafirmaram fé nos <strong>direitos humanos fundamentais</strong>, na <strong>dignidade e no valor da pessoa humana</strong> e na <strong>igualdade de direitos dos homens e das mulheres</strong> (5º).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">6º e 7º Considerandos • Compromisso</strong>
+                        Os Estados-Membros comprometeram-se, <strong>em cooperação com a ONU</strong>, a promover o respeito universal aos direitos humanos (6º), sendo uma <strong>compreensão comum</strong> da mais alta importância (7º).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Proclamação • Quem e Como</strong>
+                        Proclamada pela <strong>Assembleia Geral</strong> como <strong>ideal comum</strong> a todos os povos e nações. Dirige-se a <strong>cada indivíduo e cada órgão da sociedade</strong>, via <strong>ensino e educação</strong> e <strong>medidas progressivas nacionais e internacionais</strong>, inclusive em <strong>territórios sob jurisdição</strong>.
+                    </div>
+                </div>
+
+                <h3 class="aula-secao-titulo">2. Artigos 1º e 2º: Letra Exata vs. Trocas de Prova</h3>
+                <div class="aula-tabela-wrap">
+                    <table class="aula-tabela">
+                        <thead>
+                            <tr>
+                                <th style="width: 22%;">Dispositivo</th>
+                                <th style="width: 44%;">Texto Exato na DUDH</th>
+                                <th style="width: 34%;">Troca Frequente em Prova</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Artigo 1º</strong><br><small style="color:#a5b1c2;">Base filosófica</small></td>
+                                <td>Todos nascem <strong>livres e iguais em dignidade e direitos</strong>. Dotados de <strong>razão e consciência</strong>, devem agir com espírito de <strong>fraternidade</strong>.</td>
+                                <td>Trocar <em>razão e consciência</em> por "intelecto/moralidade" ou <em>fraternidade</em> por "solidariedade/tolerância".</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Artigo 2º, item 1</strong><br><small style="color:#a5b1c2;">Vedação de discriminação</small></td>
+                                <td>Sem distinção de qualquer espécie: raça, cor, sexo, <strong>idioma</strong>, religião, <strong>opinião política ou de outra natureza</strong>, <strong>origem nacional ou social</strong>, <strong>riqueza</strong>, <strong>nascimento</strong> ou <strong>qualquer outra condição</strong>.</td>
+                                <td>Afirmar que o rol é taxativo, omitir <em>riqueza</em> ou <em>nascimento</em>, ou confundir com o art. 3º, IV, da CF/88 (que cita literalmente <em>idade</em>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Artigo 2º, item 2</strong><br><small style="color:#a5b1c2;">Condição territorial</small></td>
+                                <td>Nenhuma distinção pela condição <strong>política, jurídica ou internacional</strong> do país ou território: <strong>independente, sob tutela, sem governo próprio</strong> ou sob <strong>qualquer outra limitação de soberania</strong>.</td>
+                                <td>Restringir a proteção a Estados soberanos membros da ONU ou excluir territórios sem governo próprio ou sob limitação de soberania.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="aula-radar">
+                    <div class="aula-radar-titulo">🎯 Radar de Prova • 3 Pontos que Mais Derrubam Candidatos</div>
+                    <ul>
+                        <li><strong>Dignidade é inerente, não concedida:</strong> o Estado não cria nem outorga a dignidade; apenas a reconhece. E os direitos humanos são <strong>inalienáveis</strong> (não disponíveis nem renunciáveis).</li>
+                        <li><strong>Destinatário não é só o governo:</strong> a proclamação final vincula <strong>cada indivíduo e cada órgão da sociedade</strong>, alcançando diretamente a conduta operacional de agentes de segurança pública.</li>
+                        <li><strong>Atenção ao contraste DUDH x CF/88:</strong> o Artigo 2º da DUDH lista expressamente <em>idioma, opinião política, riqueza e nascimento</em> e fecha com cláusula aberta (<em>"ou qualquer outra condição"</em>), que protege também idade, deficiência e demais situações.</li>
+                    </ul>
+                </div>
             </div>
         </div>
 
-        <!-- O motor injetará dinamicamente todos os blocos de questões exatamente aqui -->
+        <!-- O motor injetará dinamicamente todos os blocos de questões aqui -->
         <div id="simulador-container"></div>
 
+        <!-- Rodapé Institucional -->
         <footer class="footer-institucional">
-            &copy; 2026 Método Missão. Todos os direitos reservados.<br>
-            Plataforma oficial da metodologia de estudos Método Missão.
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
         </footer>
     </div>
 
@@ -349,12 +584,150 @@
         </div>
     </div>
 
-    <!-- SCRIPTS -->
+    <!-- SCRIPTS DO SISTEMA -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="supabase-init.js"></script>
     <script src="motor-simulador.js"></script>
-    <!-- REFERÊNCIA PARA O ARQUIVO JS DESSE MÓDULO -->
-    <script src="dados-dudh-preambulo-principios.js"></script>
+    <script>
+        const QUESTOES = [
+            {
+                        "numero": 1,
+                        "enunciado": "De acordo com o texto expresso do Artigo 1º da Declaração Universal dos Direitos Humanos (DUDH), todos os seres humanos nascem livres e iguais em dignidade e direitos. Segundo o mesmo dispositivo, eles são:",
+                        "alternativas": [
+                                    "Dotados de razão e consciência e devem agir em relação uns aos outros com espírito de solidariedade.",
+                                    "Dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade.",
+                                    "Dotados de intelecto e consciência e devem agir em relação uns aos outros com espírito de fraternidade.",
+                                    "Dotados de razão e moralidade e devem agir em relação uns aos outros com espírito de fraternidade.",
+                                    "Dotados de razão e consciência e devem agir em relação uns aos outros com espírito de tolerância."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>O <strong>Artigo 1º da DUDH</strong> afirma literalmente: <em>\"Todos os seres humanos nascem livres e iguais em dignidade e direitos. São dotados de <strong>razão e consciência</strong> e devem agir em relação uns aos outros com espírito de <strong>fraternidade</strong>.\"</em></p><p><strong>Erros nas demais:</strong> (A) e (E) mantêm corretamente \"razão e consciência\", mas trocam \"fraternidade\" por \"solidariedade\" e \"tolerância\"; (C) e (D) mantêm corretamente \"espírito de fraternidade\", mas trocam \"razão\" por \"intelecto\" e \"consciência\" por \"moralidade\".</p>"
+            },
+            {
+                        "numero": 2,
+                        "enunciado": "Durante fiscalização migratória em posto de fronteira, um agente interceptou dois viajantes estrangeiros: o primeiro oriundo de um território sob tutela das Nações Unidas e o segundo proveniente de um território sem governo próprio sujeito a limitação de soberania. O chefe da equipe afirmou que, embora o território sob tutela conte com proteção da DUDH, o segundo viajante não poderia invocá-la integralmente por não pertencer a Estado independente. À luz do Artigo 2º, item 2, da DUDH, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O chefe da equipe tem razão, pois a DUDH equipara territórios sob tutela aos Estados independentes, mas exclui territórios sem governo próprio do gozo pleno dos direitos.",
+                                    "O chefe da equipe erra quanto ao segundo viajante, pois a DUDH protege territórios independentes e sem governo próprio, exigindo apenas que não haja limitação de soberania.",
+                                    "O chefe da equipe erra quanto a ambos os fundamentos, pois a vedação de distinção do Artigo 2º alcança apenas a condição política do território, não abrangendo sua condição jurídica ou internacional.",
+                                    "O chefe da equipe erra, pois veda-se distinção pela condição política, jurídica ou internacional do território, seja independente, sob tutela, sem governo próprio ou com limitação de soberania.",
+                                    "O chefe da equipe tem razão parcial, visto que a proteção da DUDH a pessoas de territórios sem governo próprio depende de declaração expressa de adesão do Estado encarregado de sua administração."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>O <strong>Artigo 2º, item 2 (segunda parte), da DUDH</strong> proíbe qualquer distinção fundada na <strong>condição política, jurídica ou internacional</strong> do país ou território a que pertença uma pessoa, <em>\"quer se trate de um território independente, <strong>sob tutela, sem governo próprio</strong>, quer sujeito a <strong>qualquer outra limitação de soberania</strong>\"</em>. Logo, ambos os viajantes gozam integralmente das garantias da Declaração.</p><p><strong>Erros nas demais:</strong> (A) exclui indevidamente territórios sem governo próprio; (B) afasta a cláusula final expressa sobre qualquer outra limitação de soberania; (C) restringe a vedação à condição política, omitindo as condições jurídica e internacional; (E) cria exigência de adesão formal inexistente no Artigo 2º.</p>"
+            },
+            {
+                        "numero": 3,
+                        "enunciado": "O Preâmbulo da Declaração Universal dos Direitos Humanos articula diferentes considerandos antes da proclamação pela Assembleia Geral. Segundo a redação literal do Preâmbulo, o que foi proclamado como a \"mais alta aspiração do homem comum\"?",
+                        "alternativas": [
+                                    "O advento de um mundo em que os seres humanos desfrutem de liberdade de palavra, de crença e da liberdade de viverem a salvo do temor e da necessidade.",
+                                    "O reconhecimento da dignidade inerente a todos os membros da família humana e de seus direitos iguais e inalienáveis em toda a comunidade internacional.",
+                                    "A proteção dos direitos humanos pelo império da lei, para que o ser humano não seja compelido, como supremo recurso, à rebelião contra a tirania e a opressão.",
+                                    "A promoção do progresso social e de melhores condições de vida em uma liberdade mais ampla, assegurada a igualdade de direitos entre homens e mulheres.",
+                                    "O advento de um mundo em que os seres humanos desfrutem de liberdade de expressão, de propriedade e da liberdade de viverem a salvo da guerra e da pobreza."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>O segundo considerando do <strong>Preâmbulo da DUDH</strong> afirma expressamente que <em>\"o advento de um mundo em que os seres humanos desfrutem de <strong>liberdade de palavra, de crença e da liberdade de viverem a salvo do temor e da necessidade</strong> foi proclamado como a mais alta aspiração do homem comum\"</em>.</p><p><strong>Erros nas demais:</strong> (B), (C) e (D) reproduzem outros trechos reais do Preâmbulo, mas com papéis distintos: (B) é o <em>fundamento da liberdade, da justiça e da paz no mundo</em> (1º considerando); (C) é o que o Preâmbulo declara <em>essencial</em> (3º considerando); e (D) refere-se ao que os povos das Nações Unidas <em>decidiram promover</em> (5º considerando); já (E) altera as quatro liberdades literais (troca palavra, crença, temor e necessidade por expressão, propriedade, guerra e pobreza).</p>"
+            },
+            {
+                        "numero": 4,
+                        "enunciado": "Considerando a redação literal da primeira parte do Artigo 2º da Declaração Universal dos Direitos Humanos quanto aos critérios proibidos de discriminação, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A DUDH assegura a capacidade de gozar seus direitos sem distinção de raça, cor, sexo, idade, idioma e religião, adotando rol fechado que dispensa cláusula genérica de abertura.",
+                                    "A DUDH proíbe distinções fundadas em raça, cor, sexo, idioma, religião ou origem nacional, mas não enumera expressamente a opinião política nem a riqueza no texto do Artigo 2º.",
+                                    "A DUDH garante a capacidade de gozar os direitos nela previstos sem distinção de raça, cor, sexo, idioma, religião ou origem social, ressalvadas restrições fundadas em nascimento.",
+                                    "A DUDH assegura o gozo de seus direitos sem distinção de raça, cor, sexo, religião, opinião política ou riqueza, exigindo, porém, que a pessoa seja nacional de Estado-Membro da ONU.",
+                                    "A DUDH assegura a todos gozar seus direitos sem distinção de raça, cor, sexo, idioma, religião, opinião política ou outra, origem nacional ou social, riqueza, nascimento ou outra condição."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>O <strong>Artigo 2º, item 1, da DUDH</strong> assegura a toda pessoa a capacidade para gozar os direitos e liberdades da Declaração <em>\"sem distinção de qualquer espécie, seja de <strong>raça, cor, sexo, idioma, religião, opinião política ou de outra natureza, origem nacional ou social, riqueza, nascimento, ou qualquer outra condição</strong>\"</em>.</p><p><strong>Erros nas demais:</strong> (A) inclui \"idade\" (critério expresso no art. 3º, IV, da CF/88, não listado nominalmente na DUDH, embora coberto pela cláusula aberta) e classifica o rol como fechado; (B) omite opinião política e riqueza, ambos expressos no Artigo 2º; (C) cria ressalva inexistente quanto ao nascimento; (D) condiciona a titularidade à nacionalidade de Estado-Membro da ONU.</p>"
+            },
+            {
+                        "numero": 5,
+                        "enunciado": "Em seminário sobre uso legal da força e Estado de Direito para forças policiais, discutiu-se o trecho do Preâmbulo da DUDH que trata da proteção dos direitos humanos pelo \"império da lei\" e sua relação com a rebelião contra a tirania. Assinale a alternativa fiel ao texto e ao sentido do Preâmbulo:",
+                        "alternativas": [
+                                    "O Preâmbulo estabelece ser essencial proteger os direitos humanos pelo império da lei para que o ser humano possa recorrer, como primeiro recurso legítimo, à rebelião contra a tirania e a opressão.",
+                                    "O Preâmbulo estabelece ser essencial proteger os direitos humanos pelo império da lei para que o ser humano não seja compelido, como supremo recurso, à rebelião contra a desigualdade econômica e a pobreza.",
+                                    "O Preâmbulo declara ser essencial que os direitos humanos sejam protegidos pelo império da lei, para que o ser humano não seja compelido, como supremo recurso, à rebelião contra a tirania e a opressão.",
+                                    "O Preâmbulo afirma que o império da lei autoriza a suspensão temporária dos direitos humanos sempre que necessária para prevenir qualquer forma de rebelião popular contra a autoridade estatal.",
+                                    "O Preâmbulo reconhece que os atos bárbaros que ultrajaram a consciência da humanidade decorreram do excesso de proteção legal, justificando a restrição do império da lei em períodos de crise."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>O terceiro considerando do <strong>Preâmbulo da DUDH</strong> estabelece literalmente: <em>\"Considerando ser essencial que os direitos humanos sejam protegidos pelo <strong>império da lei</strong>, para que o homem <strong>não seja compelido, como supremo recurso, à rebelião contra a tirania e a opressão</strong>.\"</em> O Estado de Direito atua justamente para evitar que o arbítrio empurre as pessoas ao último recurso da insurgência.</p><p><strong>Erros nas demais:</strong> (A) inverte o sentido da cláusula ao transformar a rebelião em \"primeiro recurso legítimo\" em vez de algo a ser evitado como \"supremo recurso\"; (B) substitui \"tirania e opressão\" por \"desigualdade econômica e pobreza\"; (D) e (E) distorcem o 2º e o 3º considerandos, pois os atos bárbaros resultaram do <em>desprezo e desrespeito</em> pelos direitos humanos, e não de excesso de proteção legal.</p>"
+            },
+            {
+                        "numero": 6,
+                        "enunciado": "No primeiro considerando do Preâmbulo da Declaração Universal dos Direitos Humanos, enuncia-se o alicerce da liberdade, da justiça e da paz no mundo. Assinale a alternativa que reproduz corretamente esse trecho:",
+                        "alternativas": [
+                                    "O reconhecimento da dignidade inerente a todos os membros da família humana e de seus direitos iguais e inalienáveis.",
+                                    "O reconhecimento da dignidade conferida pelos Estados a todos os membros da família humana e de seus direitos iguais e inalienáveis.",
+                                    "O reconhecimento da dignidade inerente a todos os membros da família humana e de seus direitos iguais e renunciáveis.",
+                                    "O reconhecimento da dignidade inerente a todos os cidadãos dos Estados-Membros das Nações Unidas e de seus direitos inalienáveis.",
+                                    "O reconhecimento da dignidade adquirida pela cidadania e dos direitos fundamentais iguais e disponíveis da família humana."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>A abertura do <strong>Preâmbulo da DUDH</strong> proclama que <em>\"o reconhecimento da <strong>dignidade inerente</strong> a todos os membros da família humana e de seus <strong>direitos iguais e inalienáveis</strong> é o fundamento da liberdade, da justiça e da paz no mundo\"</em>. A dignidade não é concedida pelo Estado (é inerente à condição humana) e os direitos humanos são inalienáveis (intransferíveis e irrenunciáveis).</p><p><strong>Erros nas demais:</strong> (B) troca \"inerente\" por \"conferida pelos Estados\"; (C) troca \"inalienáveis\" por \"renunciáveis\"; (D) restringe \"todos os membros da família humana\" aos \"cidadãos dos Estados-Membros das Nações Unidas\"; (E) troca \"inerente\" por \"adquirida pela cidadania\" e \"inalienáveis\" por \"disponíveis\".</p>"
+            },
+            {
+                        "numero": 7,
+                        "enunciado": "Ao atender uma ocorrência de trânsito envolvendo um empresário de alto poder aquisitivo e uma pessoa em situação de rua, o agente policial tratou o primeiro com respeito e cordialidade, mas empurrou o segundo contra a parede e o humilhou verbalmente por sua aparência e condição econômica. Posteriormente, alegou que a DUDH se dirige apenas aos governos nacionais e não aos agentes públicos individualmente. À luz do Preâmbulo e dos Artigos 1º e 2º da DUDH, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A alegação de defesa é válida quanto aos destinatários, pois a proclamação final do Preâmbulo direciona a DUDH exclusivamente aos chefes de Estado e parlamentos nacionais.",
+                                    "A conduta viola o Artigo 1º, mas não contraria o Artigo 2º, uma vez que a DUDH veda distinções por raça, sexo e religião, sem contemplar expressamente origem social ou riqueza.",
+                                    "A conduta viola os Artigos 1º e 2º (igualdade em dignidade e direitos, sem distinção social ou de riqueza), e a proclamação dirige-se a cada indivíduo e órgão da sociedade.",
+                                    "A conduta fere apenas o espírito de fraternidade do Artigo 1º, pois a igualdade nele prevista refere-se à igualdade em direitos políticos, não alcançando abordagens policiais em via pública.",
+                                    "A alegação improcede quanto aos órgãos policiais, mas a conduta não viola o Artigo 1º por não haver distinção baseada na condição política ou jurídica do país de origem da vítima."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>A conduta afronta o <strong>Artigo 1º</strong> (todos nascem livres e <strong>iguais em dignidade e direitos</strong>) e o <strong>Artigo 2º, item 1</strong> (vedação de distinção por <strong>origem nacional ou social, riqueza ou qualquer outra condição</strong>). Além disso, a alegação sobre os destinatários é falsa: na cláusula de proclamação do <strong>Preâmbulo</strong>, a Assembleia Geral estabelece o objetivo de que <em>\"<strong>cada indivíduo e cada órgão da sociedade</strong>\"</em> se esforce por promover o respeito a esses direitos e liberdades.</p><p><strong>Erros nas demais:</strong> (A) ignora que a proclamação alcança expressamente cada indivíduo e cada órgão da sociedade; (B) omite que \"origem nacional ou social\" e \"riqueza\" constam literalmente no Artigo 2º; (D) reduz indevidamente o Artigo 1º a direitos políticos; (E) confunde a 1ª parte (discriminação pessoal) com a 2ª parte do Artigo 2º (condição do país ou território).</p>"
+            },
+            {
+                        "numero": 8,
+                        "enunciado": "No quinto considerando do Preâmbulo da Declaração Universal dos Direitos Humanos, registra-se que os povos das Nações Unidas reafirmaram, na Carta da ONU, sua fé em valores específicos e decidiram promover o progresso social e melhores condições de vida em uma liberdade mais ampla. Em quais valores essa fé foi reafirmada segundo o texto expresso?",
+                        "alternativas": [
+                                    "Nos direitos humanos fundamentais, na dignidade inerente à família humana e na igualdade de deveres entre nacionais e estrangeiros.",
+                                    "Nos direitos humanos fundamentais, na dignidade e no valor da pessoa humana e na igualdade de direitos dos homens e das mulheres.",
+                                    "Nos direitos civis e políticos fundamentais, na dignidade da pessoa humana e na liberdade de palavra, de crença e a salvo do temor.",
+                                    "Nos direitos humanos fundamentais, na dignidade e no valor da pessoa humana e na fraternidade entre todos os povos e nações soberanas.",
+                                    "Nos direitos humanos fundamentais, na proteção pelo império da lei e na igualdade de direitos dos homens e das mulheres perante o Estado."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>O quinto considerando do <strong>Preâmbulo da DUDH</strong> dispõe literalmente: <em>\"Considerando que os povos das Nações Unidas reafirmaram, na Carta, sua fé <strong>nos direitos humanos fundamentais, na dignidade e no valor da pessoa humana e na igualdade de direitos dos homens e das mulheres</strong>, e que decidiram promover o progresso social e melhores condições de vida em uma liberdade mais ampla.\"</em></p><p><strong>Erros nas demais:</strong> (A) troca \"valor da pessoa humana\" e \"igualdade de direitos dos homens e das mulheres\" por \"igualdade de deveres\"; (C) mistura o 5º com o 2º considerando (quatro liberdades); (D) substitui a igualdade entre homens e mulheres pelo conceito de fraternidade (Art. 1º); (E) troca \"dignidade e valor da pessoa humana\" por \"proteção pelo império da lei\" (3º considerando).</p>"
+            },
+            {
+                        "numero": 9,
+                        "enunciado": "Em uma conferência internacional de direitos humanos, um representante estatal afirmou que a Declaração Universal dos Direitos Humanos foi proclamada pelo Conselho de Segurança da ONU como norma de aplicação imediata e coercitiva apenas aos povos dos Estados-Membros, excluídos os territórios sob sua jurisdição, devendo sua efetivação ocorrer prioritariamente por sanções militares. Confrontada com a cláusula final do Preâmbulo da DUDH, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A afirmação está correta quanto ao órgão proclamador (Conselho de Segurança), mas incorreta quanto aos meios, pois o Preâmbulo prevê exclusivamente o ensino e a educação sem medidas nacionais ou internacionais.",
+                                    "A afirmação está incorreta quanto ao órgão proclamador (Assembleia Geral), mas correta ao restringir a observância da Declaração aos povos dos próprios Estados-Membros, excluindo territórios sob sua jurisdição.",
+                                    "A afirmação está correta quanto ao caráter de tratado coercitivo imediato proclamado pela Assembleia Geral, mas incorreta ao mencionar sanções militares no lugar de medidas progressivas de caráter apenas nacional.",
+                                    "A afirmação está incorreta apenas quanto às sanções militares, pois a DUDH foi proclamada pelo Conselho de Segurança como ideal comum a ser atingido pelo ensino, pela educação e por medidas progressivas.",
+                                    "A afirmação está equivocada: a Assembleia Geral proclamou a DUDH como ideal comum, promovido pelo ensino e educação e por medidas progressivas nacionais e internacionais, inclusive em territórios sob jurisdição."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>Na cláusula de proclamação do <strong>Preâmbulo</strong>, a <strong>Assembleia Geral</strong> proclama a DUDH como <em>\"o ideal comum a ser atingido por todos os povos e todas as nações\"</em>, visando que cada indivíduo e cada órgão da sociedade se esforce, <strong>pelo ensino e pela educação</strong>, por promover o respeito a esses direitos e liberdades, e, pela adoção de <strong>medidas progressivas de caráter nacional e internacional</strong>, por assegurar seu reconhecimento e observância universais e efetivos, tanto entre os povos dos próprios Estados-Membros quanto entre os povos dos <strong>territórios sob sua jurisdição</strong>.</p><p><strong>Erros nas demais:</strong> (A) e (D) atribuem a proclamação ao Conselho de Segurança (foi a Assembleia Geral, pela Resolução 217-A III); (B) exclui territórios sob jurisdição dos Estados-Membros; (C) chama a DUDH de tratado coercitivo imediato (nasceu formalmente como resolução/recomendação) e omite as medidas progressivas de caráter <em>internacional</em>.</p>"
+            },
+            {
+                        "numero": 10,
+                        "enunciado": "A legislação interna de determinado país recém-constituído determinou que filhos nascidos fora do casamento civil e cidadãos que falem idioma minoritário não poderão ingressar nas carreiras policiais nem herdar bens de seus genitores. Submetida essa norma ao confronto direto com os Artigos 1º e 2º da DUDH, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A norma é compatível com a DUDH quanto à herança e incompatível quanto às carreiras policiais, pois a Declaração veda distinção por idioma, mas silencia sobre distinções fundadas no nascimento.",
+                                    "A norma é compatível com a DUDH caso o país adote idioma oficial único na sua Constituição, visto que o Artigo 2º autoriza distinção por idioma no acesso a cargos de segurança pública.",
+                                    "A norma é incompatível apenas quanto ao critério do idioma, uma vez que a vedação de distinção por nascimento no Artigo 2º restringe-se ao local geográfico de origem, não alcançando a filiação.",
+                                    "A norma viola os Artigos 1º e 2º da DUDH, que proclamam que todos nascem livres e iguais em dignidade e direitos e vedam qualquer distinção por idioma, nascimento ou qualquer outra condição.",
+                                    "A norma somente violará a DUDH se o país houver ratificado a Declaração como tratado internacional específico, pois os critérios de idioma e nascimento no Artigo 2º têm eficácia condicionada a tratado bilateral."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>A norma fere frontalmente o <strong>Artigo 1º</strong> (todos os seres humanos nascem livres e <strong>iguais em dignidade e direitos</strong>) e o <strong>Artigo 2º, item 1, da DUDH</strong>, que veda expressamente qualquer distinção fundada em <strong>idioma</strong>, <strong>nascimento</strong> ou <strong>qualquer outra condição</strong>, sem abrir ressalvas para carreiras policiais ou direito sucessório.</p><p><strong>Erros nas demais:</strong> (A) ignora que o critério \"nascimento\" é expresso no Artigo 2º; (B) cria exceção inexistente para idioma em cargos de segurança; (C) restringe artificialmente o alcance de \"nascimento\" e desconsidera a cláusula aberta \"ou qualquer outra condição\" (além de o Artigo 25, 2, reforçar a igualdade de proteção às crianças nascidas dentro ou fora do matrimônio); (E) a DUDH foi adotada como Resolução da Assembleia Geral (não sujeita a ratificação como tratado bilateral) e sua força vinculante independe de tratado específico.</p>"
+            }
+];
+
+        iniciarAula({
+            premium: false,
+            prefixoTitulo: "DUDH • Preâmbulo e Princípios Fundamentais (Arts. 1º e 2º)",
+            questoes: QUESTOES
+        });
+    </script>
 
 </body>
 
