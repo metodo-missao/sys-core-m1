@@ -272,3 +272,56 @@ window.MM_MODULOS = {
         console.error('MM-MODULOS | erro ao aplicar trava de menu:', errLock);
     }
 })();
+
+/* ==========================================================================
+   7. PADRONIZAÇÃO VISUAL DOS BOTÕES DE MATÉRIAS (VER AULAS SEM CADEADO)
+   - Remove o cadeado dos botões principais de matérias em #menu-materias,
+     deixando todos no mesmo padrão de "DIREITO PENAL" (VER AULAS + seta).
+   - Os cadeados permanecem apenas nas aulas Premium dentro de cada submenu.
+   - Roda 100% via modulos-novos.js sem alterar uma única linha do index.html.
+   ========================================================================== */
+(function () {
+    try {
+        var BOTOES_MATERIAS = [
+            'btn-constitucional',
+            'btn-dudh',
+            'btn-maria-penha',
+            'btn-convencao',
+            'btn-estatuto-pcd',
+            'btn-estatuto-racial'
+        ];
+
+        function padronizarBotoesMaterias() {
+            BOTOES_MATERIAS.forEach(function (id) {
+                var btn = document.getElementById(id);
+                if (!btn || btn.dataset.mmBotaoAberto === '1') return;
+
+                btn.style.borderColor = 'var(--cor-ouro)';
+                btn.style.backgroundColor = '';
+
+                var spans = btn.querySelectorAll('span');
+                if (spans.length >= 2) {
+                    spans[0].style.color = '';
+                    spans[0].style.fontWeight = '';
+
+                    var icone = spans[0].querySelector('i');
+                    if (icone) {
+                        icone.style.color = 'var(--cor-ouro)';
+                    }
+
+                    spans[1].style.color = '';
+                    spans[1].innerHTML = 'VER AULAS <i class="fa-solid fa-chevron-down" style="margin-left: 4px;"></i>';
+                }
+
+                btn.dataset.mmBotaoAberto = '1';
+            });
+        }
+
+        padronizarBotoesMaterias();
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', padronizarBotoesMaterias);
+        }
+    } catch (errMat) {
+        console.error('MM-MODULOS | erro ao padronizar botões de matérias:', errMat);
+    }
+})();
