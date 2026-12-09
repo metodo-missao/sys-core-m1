@@ -327,6 +327,154 @@
             cursor: pointer;
             text-transform: uppercase;
         }
+
+        /* ==========================================
+           ESTILOS DA MINI-AULA ESTRUTURADA
+           ========================================== */
+        .aula-tag-topo {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #ffca28;
+            background: rgba(255, 202, 40, 0.12);
+            border: 1px solid rgba(255, 202, 40, 0.35);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .aula-secao-titulo {
+            color: #ffca28;
+            font-size: 1.02rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin: 22px 0 10px 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.25);
+        }
+
+        .aula-card-destaque {
+            background: rgba(2, 17, 46, 0.82);
+            border: 1px solid #0b2c6e;
+            border-left: 4px solid #ffca28;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin: 12px 0 16px 0;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .aula-grid-preambulo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .aula-mini-card {
+            background: rgba(2, 17, 46, 0.78);
+            border: 1px solid #0b2c6e;
+            border-radius: 8px;
+            padding: 13px 15px;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+        }
+
+        .aula-mini-card strong.card-label {
+            display: block;
+            color: #ffca28;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 5px;
+        }
+
+        .aula-tabela-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 12px 0 16px 0;
+            border-radius: 8px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .aula-tabela {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(2, 17, 46, 0.85);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .aula-tabela th {
+            background: rgba(255, 202, 40, 0.14);
+            color: #ffca28;
+            text-align: left;
+            padding: 10px 12px;
+            font-weight: 800;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.3);
+        }
+
+        .aula-tabela td {
+            padding: 10px 12px;
+            color: #e2e8f0;
+            border-bottom: 1px solid rgba(11, 44, 110, 0.8);
+            vertical-align: top;
+        }
+
+        .aula-tabela tr:last-child td {
+            border-bottom: none;
+        }
+
+        .aula-radar {
+            background: rgba(46, 204, 113, 0.08);
+            border: 1px solid rgba(46, 204, 113, 0.35);
+            border-left: 4px solid #2ecc71;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-top: 18px;
+            font-size: 0.93rem;
+            line-height: 1.58;
+            color: #e2e8f0;
+        }
+
+        .aula-radar-titulo {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .aula-radar ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .aula-radar li {
+            margin-bottom: 6px;
+        }
+
+        .aula-radar li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            .aula-grid-preambulo {
+                grid-template-columns: 1fr;
+            }
+            .aula-tabela {
+                font-size: 0.84rem;
+            }
+            .aula-tabela th, .aula-tabela td {
+                padding: 8px 9px;
+            }
+        }
     </style>
 </head>
 
@@ -337,42 +485,95 @@
             <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
         </div>
 
-        <!-- ESPAÇO 1: MINI-AULA REVISADA -->
+        <!-- ESPAÇO 1: MINI-AULA ESTRUTURADA (PADRÃO OFICIAL) -->
         <div class="mini-aula-bloco" style="line-height: 1.65;">
             <div class="conteudo-aula">
-                <h2 style="color: #ffca28; font-size: 1.35rem; margin-top: 0; margin-bottom: 14px; font-weight: 800;">
-                    RESUMO DIRECIONADO • DA APLICAÇÃO DA LEI PENAL (ARTS. 1º A 12 DO CP)
+                <span class="aula-tag-topo">Resumo Estratégico • Carreiras Policiais</span>
+                <h2 style="color: #ffca28; font-size: 1.38rem; margin-top: 0; margin-bottom: 12px; font-weight: 800;">
+                    DA APLICAÇÃO DA LEI PENAL (ARTS. 1º A 12 DO CÓDIGO PENAL)
                 </h2>
-                <p style="color: #ffffff; margin-bottom: 14px;">
-                    Os artigos 1º a 12 do Código Penal fixam as regras sobre validade da lei penal no tempo, no espaço e em relação às pessoas, além da contagem de prazos e da relação com a legislação especial. Revise os pontos essenciais antes de resolver as 30 questões:
-                </p>
-                <ul style="color: #ffffff; padding-left: 20px; margin-bottom: 0;">
-                    <li style="margin-bottom: 9px;">
-                        <strong style="color: #ffca28;">Legalidade e Anterioridade (Art. 1º):</strong> não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. Apenas lei em sentido estrito pode criar crimes ou agravar penas, sendo vedados Medida Provisória, decreto, costume incriminador e analogia <em>in malam partem</em> (admite-se analogia <em>in bonam partem</em> e interpretação analógica).
-                    </li>
-                    <li style="margin-bottom: 9px;">
-                        <strong style="color: #ffca28;">Lei Penal no Tempo (Art. 2º e Súmulas 611 e 711/STF; 501/STJ):</strong> a lei gravosa não retroage; já a lei mais benéfica (<em>novatio legis in melius</em>) e a <em>abolitio criminis</em> <strong>retroagem sempre</strong>, alcançando sentenças transitadas em julgado (juízo da execução, Súmula 611/STF), mantendo-se os efeitos civis na <em>abolitio</em> e vedando-se a combinação de leis (Súmula 501/STJ). No crime permanente ou continuado, aplica-se a lei mais grave vigente antes de cessada a permanência ou continuidade (Súmula 711/STF). Na <strong>continuidade normativo-típica</strong>, não há <em>abolitio criminis</em>.
-                    </li>
-                    <li style="margin-bottom: 9px;">
-                        <strong style="color: #ffca28;">Leis Excepcionais e Temporárias (Art. 3º):</strong> são autorrevogáveis e <strong>ultrativas</strong>, aplicando-se aos fatos praticados durante sua vigência mesmo depois de encerrado o prazo ou cessadas as circunstâncias que as determinaram.
-                    </li>
-                    <li style="margin-bottom: 9px;">
-                        <strong style="color: #ffca28;">Tempo e Lugar do Crime (Arts. 4º e 6º):</strong> para o <strong>tempo do crime</strong> adota-se a <strong>Teoria da Atividade</strong> (momento da ação ou omissão); para o <strong>lugar do crime</strong> (crimes à distância) adota-se a <strong>Teoria da Ubiquidade ou Mista</strong> (lugar da ação/omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado).
-                        <br><small style="color: #a5b1c2;">Mnemônico: <strong>LUTA</strong> (Lugar = Ubiquidade | Tempo = Atividade).</small>
-                    </li>
-                    <li style="margin-bottom: 9px;">
-                        <strong style="color: #ffca28;">Territorialidade (Art. 5º):</strong> adota-se a territorialidade temperada/mitigada (ressalvados tratados e regras internacionais, como imunidades diplomáticas). São extensão do território nacional (§ 1º) embarcações e aeronaves brasileiras públicas ou a serviço do governo, onde quer que estejam, e as privadas brasileiras em alto-mar ou espaço aéreo correspondente. Aplica-se também a lei brasileira às embarcações/aeronaves estrangeiras privadas em porto, mar territorial, pouso ou espaço aéreo brasileiro (§ 2º).
-                    </li>
-                    <li style="margin-bottom: 9px;">
-                        <strong style="color: #ffca28;">Extraterritorialidade (Art. 7º):</strong> na <strong>incondicionada</strong> (inciso I: vida/liberdade do Presidente, patrimônio/fé pública de entes públicos, administração pública por quem está a seu serviço e genocídio por brasileiro ou domiciliado no Brasil), o agente é punido ainda que absolvido ou condenado no exterior (§ 1º). Na <strong>condicionada</strong> (inciso II), exigem-se cumulativamente as 5 condições do § 2º; na <strong>hipercondicionada</strong> (§ 3º, estrangeiro contra brasileiro fora do Brasil), somam-se ainda a não extradição e a requisição do Ministro da Justiça.
-                    </li>
-                    <li style="margin-bottom: 9px;">
-                        <strong style="color: #ffca28;">Pena no Exterior e Sentença Estrangeira (Arts. 8º e 9º):</strong> a pena cumprida no estrangeiro <strong>atenua</strong> a imposta no Brasil, quando diversas, ou nela é <strong>computada</strong>, quando idênticas. A sentença penal estrangeira pode ser homologada pelo <strong>STJ</strong> (art. 105, I, "i", CF/88) para efeitos civis (pedido do interessado) ou medida de segurança (tratado de extradição ou requisição do Ministro da Justiça).
-                    </li>
-                    <li style="margin-bottom: 0;">
-                        <strong style="color: #ffca28;">Prazos, Frações e Legislação Especial (Arts. 10, 11 e 12):</strong> no prazo penal <strong>inclui-se o dia do começo</strong> e conta-se pelo calendário comum (improrrogável); desprezam-se as frações de dia nas <strong>penas privativas de liberdade e restritivas de direitos</strong>, e as frações da moeda na multa (art. 11). As regras gerais do CP aplicam-se às leis especiais se estas não dispuserem de modo diverso (art. 12).
-                    </li>
-                </ul>
+
+                <div class="aula-card-destaque">
+                    <strong style="color: #ffca28;">Legalidade e Anterioridade (Art. 1º do CP e Art. 5º, XXXIX, da CF/88):</strong> não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. Apenas <strong>lei em sentido estrito</strong> pode criar crimes ou agravar penas, sendo vedados Medida Provisória (art. 62, § 1º, I, "b", CF/88), decreto, costume incriminador e analogia <em>in malam partem</em>. São admitidas a <strong>analogia <em>in bonam partem</em></strong> (em normas não incriminadoras), a <strong>interpretação extensiva</strong>, a <strong>interpretação analógica</strong> (prevista na própria lei) e as <strong>normas penais em branco heterogêneas</strong> (complementadas por ato administrativo).
+                </div>
+
+                <h3 class="aula-secao-titulo">1. Lei Penal no Tempo, Prazos e Regras Gerais (Arts. 2º ao 4º, 6º e 8º ao 12)</h3>
+                <div class="aula-grid-preambulo">
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 2º • Retroatividade Benéfica</strong>
+                        A lei gravosa não retroage. A <strong><em>novatio legis in melius</em></strong> e a <strong><em>abolitio criminis</em></strong> retroagem sempre, alcançando sentenças transitadas em julgado (via juízo da execução, <strong>Súmula 611/STF</strong>). Na <em>abolitio</em>, apagam-se os efeitos penais, mas <strong>subsistem os efeitos civis</strong>. Veda-se a combinação de leis (<strong>Súmula 501/STJ</strong>). A lei intermediária mais favorável retroage e é ultrativa.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Súmula 711/STF e Continuidade Típica</strong>
+                        No crime permanente ou continuado, aplica-se a <strong>lei mais grave</strong> vigente antes de cessada a permanência ou continuidade. Na <strong>continuidade normativo-típica</strong>, o tipo migra para outro artigo sem <em>abolitio criminis</em>. Durante a <strong><em>vacatio legis</em></strong>, a lei ainda não vigora e não se aplica antes de entrar em vigor.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 3º • Excepcionais e Temporárias</strong>
+                        São <strong>autorrevogáveis</strong> e <strong>ultrativas</strong>: aplicam-se aos fatos praticados durante sua vigência mesmo após encerrado o prazo ou cessadas as circunstâncias excepcionais. A mesma ultratividade vale para complemento temporário ou excepcional de norma penal em branco.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Arts. 4º e 6º • Mnemônico LUTA</strong>
+                        <strong>Tempo do crime (Art. 4º):</strong> Teoria da <strong>Atividade</strong> (momento da ação ou omissão). <strong>Lugar do crime (Art. 6º):</strong> Teoria da <strong>Ubiquidade ou Mista</strong> (ação/omissão no todo ou em parte, ou onde se produziu/deveria produzir-se o resultado). O Art. 6º resolve crimes à distância; nos plurilocais internos aplica-se em regra o art. 70 do CPP.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Arts. 8º e 9º • Exterior e Homologação</strong>
+                        A pena cumprida no estrangeiro <strong>atenua</strong> a imposta no Brasil, quando diversas, ou nela é <strong>computada</strong>, quando idênticas (Art. 8º). A sentença estrangeira é homologada pelo <strong>STJ</strong> para efeitos civis (pedido do interessado) ou medida de segurança (tratado de extradição ou requisição do Ministro da Justiça). Para reincidência (art. 63), independe de homologação.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Arts. 10 a 12 • Prazos, Frações e Leis</strong>
+                        No <strong>prazo penal (Art. 10)</strong> inclui-se o dia do começo, conta-se pelo calendário comum e não há prorrogação em domingo ou feriado. Pelo <strong>Art. 11</strong>, desprezam-se frações de dia nas penas privativas de liberdade e restritivas de direitos, e frações da moeda na multa. Pelo <strong>Art. 12</strong>, a Parte Geral aplica-se às leis especiais no que estas não dispuserem de modo diverso.
+                    </div>
+                </div>
+
+                <h3 class="aula-secao-titulo">2. Lei Penal no Espaço: Territorialidade e Extraterritorialidade (Arts. 5º e 7º)</h3>
+                <div class="aula-tabela-wrap">
+                    <table class="aula-tabela">
+                        <thead>
+                            <tr>
+                                <th style="width: 26%;">Regra / Dispositivo</th>
+                                <th style="width: 42%;">Alcance Legal Exato</th>
+                                <th style="width: 32%;">Troca Frequente em Prova</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Territorialidade Mitigada</strong><br><small style="color:#a5b1c2;">Art. 5º, caput</small></td>
+                                <td>Aplica-se a lei brasileira ao crime cometido no território nacional, ressalvados tratados e regras internacionais (ex.: <strong>imunidade diplomática ampla</strong> para crimes funcionais e comuns; <strong>imunidade consular</strong> restrita aos atos de ofício).</td>
+                                <td>Afirmar que o CP adota territorialidade absoluta, restringir a imunidade do diplomata aos atos de ofício ou permitir que ele renuncie pessoalmente (só o Estado acreditante renuncia).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Território por Extensão</strong><br><small style="color:#a5b1c2;">Art. 5º, §§ 1º e 2º</small></td>
+                                <td>São extensão brasileira as embarcações e aeronaves brasileiras <strong>públicas</strong> (onde quer que estejam) e as <strong>privadas brasileiras</strong> em alto-mar ou espaço aéreo correspondente (§ 1º). Aplica-se a lei brasileira às estrangeiras <strong>privadas</strong> em porto, mar territorial, pouso ou espaço aéreo do Brasil (§ 2º).</td>
+                                <td>Tratar embarcação privada brasileira em porto estrangeiro como extensão territorial ou aplicar a lei brasileira a navio de guerra estrangeiro regularmente autorizado.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Extraterritorialidade Incondicionada</strong><br><small style="color:#a5b1c2;">Art. 7º, I e § 1º</small></td>
+                                <td>Crimes contra a <strong>vida ou liberdade do Presidente</strong>; patrimônio ou fé pública de entes públicos (inclui <strong>sociedade de economia mista</strong>); administração pública por quem está a seu serviço (princípio real); e <strong>genocídio por brasileiro ou domiciliado no Brasil</strong>. Pune mesmo se absolvido ou condenado fora.</td>
+                                <td>Incluir crime contra a honra do Presidente, dispensar a nacionalidade ou o domicílio no genocídio ou afirmar que a absolvição estrangeira impede novo processo no Brasil.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Extraterritorialidade Condicionada</strong><br><small style="color:#a5b1c2;">Art. 7º, II e § 2º</small></td>
+                                <td>Crimes reprimidos por tratado (justiça universal), praticados por brasileiro (nacionalidade ativa) ou em aeronave/embarcação privada brasileira no exterior não julgados lá (representação). Exige cumulativamente as <strong>5 condições do § 2º</strong>: entrada no Brasil, dupla tipicidade, crime que autorize extradição, sem absolvição/cumprimento fora e sem perdão/extinção da punibilidade.</td>
+                                <td>Exigir requisição do Ministro da Justiça no § 2º, dispensar a dupla tipicidade ou sustentar que o agente absolvido ou perdoado no exterior pode ser punido no Brasil.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Extraterritorialidade Hipercondicionada</strong><br><small style="color:#a5b1c2;">Art. 7º, § 3º</small></td>
+                                <td>Crime praticado por <strong>estrangeiro contra brasileiro fora do Brasil</strong> (nacionalidade passiva). Exige todas as 5 condições do § 2º somadas a mais 2: <strong>não ter sido pedida ou ter sido negada a extradição</strong> e <strong>requisição do Ministro da Justiça</strong>.</td>
+                                <td>Dispensar uma das duas condições extras do § 3º ou inventar exigência de crime hediondo, domicílio no Brasil ou autorização do STF.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="aula-radar">
+                    <div class="aula-radar-titulo">🎯 Radar de Prova • 4 Pontos Decisivos nos Arts. 1º a 12</div>
+                    <ul>
+                        <li><strong>Conflito aparente de normas:</strong> na <strong>especialidade</strong>, a norma especial prevalece mesmo com pena menor (ex.: infanticídio); na <strong>subsidiariedade</strong> (expressa ou tácita), a norma menos grave atua como "soldado de reserva"; na <strong>consunção</strong>, o crime-fim absorve o crime-meio (<strong>Súmula 17/STJ</strong>: falso exaurido no estelionato); na <strong>alternatividade</strong>, praticar vários verbos do mesmo tipo no mesmo contexto gera crime único.</li>
+                        <li><strong>Imunidades parlamentares (Art. 53 da CF/88):</strong> Deputados e Senadores são invioláveis por opiniões, palavras e votos ligados ao mandato (imunidade material) e, desde a diplomação, só podem ser presos em <strong>flagrante de crime inafiançável</strong> (não se exige licença prévia da Casa para investigar ou denunciar). Vereadores têm imunidade material limitada à circunscrição do Município (art. 29, VIII).</li>
+                        <li><strong>Prazo penal (Art. 10 do CP) vs. Prazo processual (Art. 798 do CPP):</strong> o prazo penal inclui o dia inicial e não se prorroga em domingo ou feriado; o processual exclui o dia inicial e prorroga para o primeiro dia útil seguinte. Ambos correm em dias corridos (não em dias úteis).</li>
+                        <li><strong>Atenção aos verbos do Art. 8º:</strong> pena cumprida no estrangeiro <strong>atenua</strong> a imposta no Brasil quando <strong>diversas</strong>, e nela é <strong>computada</strong> quando <strong>idênticas</strong>.</li>
+                    </ul>
+                </div>
             </div>
         </div>
 
