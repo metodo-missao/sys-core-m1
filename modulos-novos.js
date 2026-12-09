@@ -325,3 +325,48 @@ window.MM_MODULOS = {
         console.error('MM-MODULOS | erro ao padronizar botões de matérias:', errMat);
     }
 })();
+
+/* ==========================================================================
+   8. LIBERAÇÃO MODULAR DA 1ª AULA DA CONVENÇÃO AMERICANA (SEM MEXER NO index.html)
+   - Converte o primeiro item de #menu-aulas-convencao em aula aberta gratuita,
+     apontando para convencao-americana-direitos-protegidos.html (INICIAR).
+   - Mantém as Aulas 2 e 3 fechadas para o Plano Premium.
+   - Roda de forma síncrona antes do MM-LOGIN, garantindo acesso para
+     visitantes, plano gratuito e assinantes Premium.
+   ========================================================================== */
+(function () {
+    try {
+        function liberarPrimeiraAulaConvencao() {
+            var menuConv = document.getElementById('menu-aulas-convencao');
+            if (!menuConv) return;
+
+            var primeiroLink = menuConv.querySelector('a.aula-item');
+            if (!primeiroLink || primeiroLink.dataset.mmAulaGratis === '1') return;
+
+            primeiroLink.setAttribute('href', 'convencao-americana-direitos-protegidos.html');
+            primeiroLink.style.borderLeft = '';
+            primeiroLink.style.backgroundColor = '';
+            primeiroLink.style.opacity = '';
+            primeiroLink.style.cursor = '';
+
+            var spans = primeiroLink.querySelectorAll('span');
+            if (spans.length >= 2) {
+                var tituloLimpo = spans[0].textContent
+                    .replace(/^\s*[\uD83D\uDD12\uD83D\uDCDD]+\s*/, '')
+                    .trim();
+                spans[0].textContent = '\uD83D\uDCDD ' + tituloLimpo;
+                spans[1].textContent = 'INICIAR \u25B6';
+                spans[1].style.color = '';
+            }
+
+            primeiroLink.dataset.mmAulaGratis = '1';
+        }
+
+        liberarPrimeiraAulaConvencao();
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', liberarPrimeiraAulaConvencao);
+        }
+    } catch (errConv) {
+        console.error('MM-MODULOS | erro ao liberar 1ª aula da Convenção Americana:', errConv);
+    }
+})();

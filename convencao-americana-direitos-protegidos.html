@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método Missão • Convenção Americana: Direitos Protegidos e Dever de Respeito (Arts. 1º ao 25)</title>
+
+    <style>
+        /* ==========================================
+           1. PROTOCOLO RED TEAM - PROTEÇÃO CSS
+           ========================================== */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        body,
+        .questao-bloco,
+        .opcao,
+        .questao-texto-bloco,
+        .feedback-box,
+        .mini-aula-bloco {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /* ==========================================
+           2. ESTILOS GERAIS E MARCA D'ÁGUA
+           ========================================== */
+        body {
+            background-color: #02112e;
+            color: #ffffff;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.05)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .topo-marca {
+            border-bottom: 2px solid #ffca28;
+            padding-bottom: 18px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .marca-sequencial {
+            font-size: 1.65rem;
+            font-weight: 900;
+        }
+
+        .ouro {
+            color: #ffca28;
+        }
+
+        .subtitulo {
+            font-size: 1.15rem;
+            color: #a5b1c2;
+            margin-left: 12px;
+            border-left: 2px solid #415a77;
+            padding-left: 12px;
+        }
+
+        .btn-voltar-topo {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-voltar-topo:hover {
+            border-color: #ffca28;
+            color: #ffca28;
+        }
+
+        .questao-bloco,
+        .mini-aula-bloco {
+            background-color: #031842;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border: 1px solid #0b2c6e;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .questao-bloco::before,
+        .mini-aula-bloco::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.10)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .conteudo-aula,
+        .questao-texto-bloco,
+        .opcoes-container,
+        .btn-verificar,
+        .feedback-box {
+            position: relative;
+            z-index: 1;
+        }
+
+        .questao-texto-bloco {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .questao-titulo-inline {
+            color: #ffca28;
+            font-weight: 700;
+        }
+
+        .opcoes-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .opcao {
+            display: flex;
+            align-items: center;
+            padding: 14px 18px;
+            border-radius: 8px;
+            background-color: #02112e;
+            border: 1px solid #0b2c6e;
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+        .opcao input {
+            margin-right: 15px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .opcao.riscada {
+            text-decoration: line-through;
+            opacity: 0.4;
+            background-color: #010a1b !important;
+            border-color: #0b2c6e !important;
+        }
+
+        .btn-tesoura {
+            background: transparent;
+            border: 1px solid #0b2c6e;
+            color: #ffca28;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .btn-tesoura:hover {
+            background-color: #0b2c6e;
+        }
+
+        .btn-verificar {
+            background-color: #ffca28;
+            color: #02112e;
+            border: none;
+            padding: 12px 24px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .feedback-box {
+            display: none;
+            background-color: #02112e;
+            border-left: 5px solid #2ecc71;
+            padding: 25px;
+            margin-top: 25px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .feedback-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .feedback-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .gabarito-letra {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+
+        .status-alerta {
+            font-size: 1.1rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .status-acertou {
+            color: #2ecc71;
+        }
+
+        .status-errou {
+            color: #ff4d4d;
+        }
+
+        .travado {
+            pointer-events: none;
+            opacity: 0.85;
+        }
+
+        .assinatura-suave {
+            display: block;
+            text-align: right;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.12);
+            margin-top: -10px;
+            margin-bottom: 20px;
+            padding-right: 5px;
+            pointer-events: none;
+        }
+
+        .footer-institucional {
+            margin-top: 40px;
+            font-size: 11px;
+            color: #8a99ad;
+            text-align: center;
+            letter-spacing: 0.5px;
+            padding-bottom: 20px;
+            width: 100%;
+            line-height: 1.6;
+        }
+
+        #alerta-protecao {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(3, 24, 66, 0.98);
+            z-index: 999999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .alerta-caixa {
+            background-color: #02112e;
+            border: 2px solid #ffca28;
+            padding: 40px;
+            border-radius: 8px;
+            max-width: 400px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+        }
+
+        .alerta-caixa h2 {
+            color: #ffca28;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .alerta-caixa p {
+            color: #ffffff;
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-fechar-alerta {
+            background-color: #ffca28;
+            color: #031842;
+            border: none;
+            padding: 10px 25px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================
+           ESTILOS DA MINI-AULA ESTRUTURADA
+           ========================================== */
+        .aula-tag-topo {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #ffca28;
+            background: rgba(255, 202, 40, 0.12);
+            border: 1px solid rgba(255, 202, 40, 0.35);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .aula-secao-titulo {
+            color: #ffca28;
+            font-size: 1.02rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin: 22px 0 10px 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.25);
+        }
+
+        .aula-card-destaque {
+            background: rgba(2, 17, 46, 0.82);
+            border: 1px solid #0b2c6e;
+            border-left: 4px solid #ffca28;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin: 12px 0 16px 0;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .aula-grid-preambulo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .aula-mini-card {
+            background: rgba(2, 17, 46, 0.78);
+            border: 1px solid #0b2c6e;
+            border-radius: 8px;
+            padding: 13px 15px;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+        }
+
+        .aula-mini-card strong.card-label {
+            display: block;
+            color: #ffca28;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 5px;
+        }
+
+        .aula-tabela-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 12px 0 16px 0;
+            border-radius: 8px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .aula-tabela {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(2, 17, 46, 0.85);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .aula-tabela th {
+            background: rgba(255, 202, 40, 0.14);
+            color: #ffca28;
+            text-align: left;
+            padding: 10px 12px;
+            font-weight: 800;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.3);
+        }
+
+        .aula-tabela td {
+            padding: 10px 12px;
+            color: #e2e8f0;
+            border-bottom: 1px solid rgba(11, 44, 110, 0.8);
+            vertical-align: top;
+        }
+
+        .aula-tabela tr:last-child td {
+            border-bottom: none;
+        }
+
+        .aula-radar {
+            background: rgba(46, 204, 113, 0.08);
+            border: 1px solid rgba(46, 204, 113, 0.35);
+            border-left: 4px solid #2ecc71;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-top: 18px;
+            font-size: 0.93rem;
+            line-height: 1.58;
+            color: #e2e8f0;
+        }
+
+        .aula-radar-titulo {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .aula-radar ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .aula-radar li {
+            margin-bottom: 6px;
+        }
+
+        .aula-radar li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            .aula-grid-preambulo {
+                grid-template-columns: 1fr;
+            }
+            .aula-tabela {
+                font-size: 0.84rem;
+            }
+            .aula-tabela th, .aula-tabela td {
+                padding: 8px 9px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="topo-marca">
+            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">DIREITOS HUMANOS • PACTO DE SAN JOSÉ</span></div>
+            <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
+        </div>
+
+        <!-- ESPAÇO 1: MINI-AULA ESTRUTURADA (PADRÃO OFICIAL) -->
+        <div class="mini-aula-bloco" style="line-height: 1.65;">
+            <div class="conteudo-aula">
+                <span class="aula-tag-topo">Resumo Estratégico • Carreiras Policiais</span>
+                <h2 style="color: #ffca28; font-size: 1.38rem; margin-top: 0; margin-bottom: 12px; font-weight: 800;">
+                    CONVENÇÃO AMERICANA SOBRE DIREITOS HUMANOS: DIREITOS PROTEGIDOS (ARTS. 1º AO 25)
+                </h2>
+
+                <div class="aula-card-destaque">
+                    <strong style="color: #ffca28;">Base normativa e hierarquia no Brasil (Decreto nº 678/1992):</strong> assinada em 22 de novembro de 1969 (<strong>Pacto de São José da Costa Rica</strong>) e promulgada no Brasil pelo <strong>Decreto nº 678/1992</strong>, é o principal tratado do Sistema Interamericano de Direitos Humanos. Por ter sido incorporada antes da EC nº 45/2004 (sem o quórum de emenda do art. 5º, § 3º, da CF/88), possui <strong>status supralegal</strong> segundo o STF (RE 466.343): está abaixo da Constituição Federal e acima de todas as leis ordinárias e complementares.
+                </div>
+
+                <h3 class="aula-secao-titulo">1. Deveres Gerais e Núcleo Policial de Proteção (Arts. 1º, 2º, 4º, 5º, 7º e 8º)</h3>
+                <div class="aula-grid-preambulo">
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Arts. 1º e 2º • Dever de Respeito e Pessoa</strong>
+                        Os Estados-Partes comprometem-se a respeitar e garantir os direitos sem discriminação a toda pessoa sob sua jurisdição (Art. 1º.1) e a adotar medidas internas para efetivá-los (Art. 2º). Atenção ao Art. 1º.2: <strong>"pessoa é todo ser humano"</strong> (exclui pessoas jurídicas).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 4º • Direito à Vida e Pena de Morte</strong>
+                        Protegida pela lei e, <strong>em geral</strong>, desde a concepção. A Convenção <strong>não abole absolutamente</strong> a pena de morte, mas proíbe restabelecê-la onde abolida, estendê-la a novos crimes, aplicá-la a <strong>delitos políticos ou comuns conexos</strong>, a <strong>menores de 18</strong> ou <strong>maiores de 70 anos</strong> (na data do crime) e a <strong>mulheres grávidas</strong>.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 5º • Integridade Pessoal e Presos</strong>
+                        Proíbe tortura e tratos cruéis, desumanos ou degradantes; consagra a intranscendência da pena (5.3). <strong>Processados ficam separados dos condenados, salvo circunstâncias excepcionais</strong> (5.4). <strong>Menores processados ficam separados dos adultos</strong> (sem exceção) e vão a tribunal especializado (5.5). Finalidade da pena: <strong>reforma e readaptação social</strong> (5.6).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 7º.4 a 7º.6 • Audiência de Custódia</strong>
+                        Toda pessoa detida deve ser informada das razões da prisão e conduzida, <strong>sem demora</strong>, à presença de um <strong>juiz ou autoridade autorizada por lei a exercer funções judiciais</strong> (base da audiência de custódia; Delegado de Polícia não substitui o juiz). Garante-se <em>habeas corpus</em> pela própria pessoa ou por terceiro (7.6).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 7º.7 • Prisão Civil por Dívidas</strong>
+                        <strong>"Ninguém deve ser detido por dívidas"</strong>, ressalvados exclusivamente os mandados judiciais por <strong>inadimplemento de obrigação alimentar</strong>. Por força da supralegalidade do Pacto, o STF editou a <strong>Súmula Vinculante 25</strong> tornando ilícita a prisão civil de <strong>depositário infiel</strong> em qualquer modalidade de depósito.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Art. 8º • Garantias Judiciais</strong>
+                        Presunção de inocência; intérprete gratuito; direito de não depor contra si mesmo; <strong>direito de recorrer a juiz ou tribunal superior</strong> (duplo grau expresso); <strong>confissão válida só sem coação de nenhuma natureza</strong> (8.3); proibição de novo processo após absolvição definitiva (8.4); e <strong>processo penal público</strong>, salvo interesses da justiça (8.5).
+                    </div>
+                </div>
+
+                <h3 class="aula-secao-titulo">2. Pontos de Maior Incidência em Provas Policiais (Arts. 6º, 9º, 10, 13, 22 e 25)</h3>
+                <div class="aula-tabela-wrap">
+                    <table class="aula-tabela">
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Dispositivo</th>
+                                <th style="width: 44%;">Texto e Alcance na Convenção</th>
+                                <th style="width: 32%;">Troca Frequente em Prova</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Art. 6º</strong><br><small style="color:#a5b1c2;">Escravidão e trabalho forçado</small></td>
+                                <td>Proíbe escravidão, servidão, tráfico de escravos e <strong>tráfico de mulheres</strong>. <strong>Não proíbe</strong> pena de trabalhos forçados imposta por juiz competente onde já prevista, sem afetar a dignidade nem a capacidade física e intelectual do recluso.</td>
+                                <td>Confundir com a CF/88 e dizer que a Convenção veda de forma absoluta a pena de trabalhos forçados ou omitir o tráfico de mulheres.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Arts. 9º e 10</strong><br><small style="color:#a5b1c2;">Legalidade e indenização</small></td>
+                                <td>Anterioridade penal e retroatividade da lei com <strong>pena mais leve</strong> (Art. 9º). Direito à <strong>indenização conforme a lei</strong> em caso de condenação em <strong>sentença passada em julgado por erro judiciário</strong> (Art. 10).</td>
+                                <td>Restringir a indenização do Art. 10 a prisões provisórias ou exigir comprovação de dolo pessoal do magistrado.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Art. 13</strong><br><small style="color:#a5b1c2;">Expressão e censura prévia</small></td>
+                                <td>Proíbe censura prévia (prevendo responsabilidades ulteriores em lei) e restrições indiretas oficiais ou particulares. <strong>Exceção (13.4):</strong> lei pode submeter <strong>espetáculos públicos à censura prévia</strong> exclusivamente para regular acesso visando à proteção moral da infância e adolescência. Proíbe propaganda de guerra e apologia ao ódio (13.5).</td>
+                                <td>Afirmar que a Convenção veda censura prévia sem nenhuma exceção ou estender a censura prévia à imprensa e a jornais.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Art. 22</strong><br><small style="color:#a5b1c2;">Circulação e estrangeiros</small></td>
+                                <td>Asilo em perseguição por delitos políticos ou comuns conexos (22.7). <strong>Não devolução (<em>non-refoulement</em>, 22.8):</strong> proíbe expulsar ou entregar estrangeiro a país (<strong>de origem ou não</strong>) onde sua vida ou liberdade esteja em risco. <strong>Proibida a expulsão coletiva de estrangeiros</strong> (22.9).</td>
+                                <td>Permitir expulsão coletiva de estrangeiros irregulares ou restringir a não devolução apenas a terceiros países (excluindo o país de origem).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Art. 25</strong><br><small style="color:#a5b1c2;">Proteção judicial</small></td>
+                                <td>Direito a um <strong>recurso simples e rápido</strong> (ou outro recurso efetivo) perante juízes ou tribunais competentes contra violação de direitos fundamentais, <strong>mesmo quando praticada por pessoa no exercício de funções oficiais</strong>.</td>
+                                <td>Afastar o recurso rápido quando o ato violador for praticado por agente público em serviço ou exigir esgotamento diplomático prévio.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="aula-radar">
+                    <div class="aula-radar-titulo">🎯 Radar de Prova • 4 Contrastes Fatais entre a CF/88 e o Pacto de San José</div>
+                    <ul>
+                        <li><strong>Pena de morte e trabalhos forçados:</strong> a CF/88 proíbe pena de morte (salvo guerra declarada) e trabalhos forçados no Brasil; já a <strong>Convenção Americana não abole ambos de forma absoluta</strong>, impondo limites estritos nos países que ainda os adotam (Arts. 4º e 6º.2).</li>
+                        <li><strong>Censura prévia:</strong> a CF/88 veda censura prévia (adotando classificação indicativa); já o <strong>Art. 13.4 da Convenção</strong> admite expressamente lei submetendo <strong>espetáculos públicos à censura prévia</strong> com o objetivo exclusivo de regular o acesso para proteção moral de crianças e adolescentes.</li>
+                        <li><strong>Prisão civil por dívidas:</strong> a CF/88 menciona devedor de alimentos e depositário infiel, mas o <strong>Art. 7º.7</strong> (com status supralegal) só ressalva a <strong>obrigação alimentar</strong> - origem direta da <strong>Súmula Vinculante 25 do STF</strong>.</li>
+                        <li><strong>Separação de presos (Art. 5º.4 vs. 5º.5):</strong> processados e condenados devem ficar separados <em>salvo circunstâncias excepcionais</em>; já <strong>menores e adultos devem ficar sempre separados</strong> (sem exceção no texto).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- O motor injetará dinamicamente todos os blocos de questões aqui -->
+        <div id="simulador-container"></div>
+
+        <!-- Rodapé Institucional -->
+        <footer class="footer-institucional">
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
+        </footer>
+    </div>
+
+    <!-- TELA DE ALERTA PROFISSIONAL HTML -->
+    <div id="alerta-protecao">
+        <div class="alerta-caixa">
+            <h2>⚠️ Ação Bloqueada</h2>
+            <p>O conteúdo deste simulador é exclusivo e protegido por direitos autorais.</p>
+            <button class="btn-fechar-alerta" onclick="fecharAlerta()">Entendido</button>
+        </div>
+    </div>
+
+    <!-- SCRIPTS DO SISTEMA -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-init.js"></script>
+    <script src="motor-simulador.js"></script>
+    <script>
+        const QUESTOES = [
+            {
+                        "numero": 1,
+                        "enunciado": "Sobre a obrigação de respeitar os direitos, o conceito de pessoa e o dever de adotar disposições de direito interno previstos nos Artigos 1º e 2º da Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992), bem como seu status normativo no Brasil segundo o STF, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A Convenção equipara expressamente pessoas físicas e pessoas jurídicas no Artigo 1º, item 2, e ingressou no ordenamento jurídico brasileiro com hierarquia de emenda constitucional.",
+                                    "Na Convenção, pessoa é todo ser humano (sem pessoas jurídicas); o Estado garante os direitos sem discriminação a quem esteja sob sua jurisdição, com status supralegal no Brasil.",
+                                    "A obrigação de respeitar os direitos prevista no Artigo 1º alcança exclusivamente os cidadãos nacionais dos Estados-Partes, devendo os estrangeiros recorrer à legislação diplomática interna.",
+                                    "A Convenção possui status de lei ordinária federal no Brasil por ter sido promulgada antes da Emenda Constitucional nº 45/2004, dispensando os Estados de adotar medidas legislativas internas.",
+                                    "O Artigo 1º proíbe discriminação por raça, cor, sexo, idioma e religião em rol taxativo, não contemplando opiniões políticas, posição econômica nem nascimento entre os critérios expressos."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>Pelo <strong>Artigo 1º, item 1, da Convenção Americana</strong>, os Estados-Partes comprometem-se a respeitar os direitos e liberdades nela reconhecidos e garantir seu livre e pleno exercício a toda pessoa sujeita à sua jurisdição, sem discriminação alguma (incluindo expressamente opiniões políticas, posição econômica, nascimento ou qualquer outra condição social). Pelo <strong>Artigo 1º, item 2</strong>, <em>\"para os efeitos desta Convenção, <strong>pessoa é todo ser humano</strong>\"</em> (não alcançando pessoas jurídicas). No Brasil, o STF (RE 466.343) firmou que a Convenção possui <strong>status supralegal</strong> (acima das leis ordinárias e abaixo da Constituição Federal), por ter sido incorporada antes da EC nº 45/2004 sem o rito do art. 5º, § 3º, da CF/88.</p><p><strong>Erros nas demais:</strong> (A) exclui-se pessoa jurídica do Art. 1º.2 e o status é supralegal, não de emenda constitucional; (C) protege toda pessoa sob jurisdição do Estado, nacional ou estrangeira; (D) o status é supralegal (não de lei ordinária) e o Artigo 2º impõe expressamente o dever de adotar medidas legislativas ou de outra natureza para tornar efetivos os direitos; (E) o rol do Art. 1º.1 inclui opiniões políticas, posição econômica e nascimento e traz cláusula aberta.</p>"
+            },
+            {
+                        "numero": 2,
+                        "enunciado": "Um Estado-Parte da Convenção Americana sobre Direitos Humanos que ainda não aboliu a pena de morte pretende aplicá-la a dois réus condenados por crimes graves: o primeiro praticou o delito quando tinha 17 anos e 10 meses, embora já tenha 19 anos na data da sentença; o segundo, um homem de 72 anos na data do crime, cometeu crime comum conexo com delito político. À luz do Artigo 4º da Convenção Americana, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A pena de morte pode ser aplicada ao primeiro réu por já ser maior de 18 anos na data da sentença, mas é vedada ao segundo réu exclusivamente em razão da conexão com delito político.",
+                                    "A Convenção Americana proíbe de forma absoluta a pena de morte em todos os Estados-Partes, impedindo sua execução mesmo nos países que não a haviam abolido antes da ratificação.",
+                                    "A pena de morte é vedada ao primeiro réu, mas pode ser aplicada ao segundo, pois a proibição etária do Artigo 4º alcança apenas menores de 18 anos e mulheres em estado de gravidez.",
+                                    "A pena de morte é vedada a ambos: não se impõe a menor de 18 ou maior de 70 anos na data do crime, nem em nenhum caso por delitos políticos ou comuns conexos com delitos políticos.",
+                                    "A pena de morte pode ser aplicada em ambos os casos se houver sentença final de tribunal competente, desde que a execução aguarde eventual pedido de anistia, indulto ou comutação."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>O <strong>Artigo 4º da Convenção Americana</strong> não abole de forma imediata e absoluta a pena de morte nos países que ainda a adotavam, mas fixa barreiras rigorosas: (i) <strong>Art. 4º.4</strong> - em nenhum caso pode ser aplicada por <strong>delitos políticos</strong> nem por <strong>delitos comuns conexos com delitos políticos</strong>; (ii) <strong>Art. 4º.5</strong> - não se deve impor a pena de morte à pessoa que, <strong>no momento da perpetração do delito</strong>, for <strong>menor de 18 anos ou maior de 70 anos</strong>, nem aplicá-la a <strong>mulher em estado de gravidez</strong>. Logo, os dois réus estão protegidos contra a pena capital.</p><p><strong>Erros nas demais:</strong> (A) o marco etário dos 18 anos é aferido <em>no momento da perpetração do delito</em>, e não na data da sentença; (B) a Convenção restringe progressivamente a pena de morte (proibindo seu restabelecimento onde abolida e sua extensão a novos crimes), mas não a veda de modo absoluto aos países que ainda a mantinham; (C) omite a vedação expressa aos maiores de 70 anos e aos crimes conexos com delitos políticos; (E) a sentença de tribunal competente e a espera de anistia/indulto não afastam as proibições absolutas dos itens 4 e 5.</p>"
+            },
+            {
+                        "numero": 3,
+                        "enunciado": "Durante inspeção em unidade prisional estadual, constatou-se que presos provisórios (ainda não condenados) dividiam celas comuns com sentenciados definitivos por simples conveniência administrativa, sem qualquer circunstância excepcional, e que adolescentes processados por atos infracionais permaneciam custodiados no mesmo pavilhão de adultos. À luz do Artigo 5º da Convenção Americana sobre Direitos Humanos, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Ambas violam o Artigo 5º: processados ficam separados dos condenados, salvo circunstâncias excepcionais, e menores processados ficam separados dos adultos, levados a tribunal especializado.",
+                                    "Apenas a custódia dos menores viola o Artigo 5º, pois a Convenção recomenda, mas não exige, a separação entre presos processados e condenados definitivos no interior do estabelecimento prisional.",
+                                    "Ambas as situações violam o Artigo 5º, porque a Convenção proíbe em termos absolutos a junção de processados e condenados, sem admitir qualquer ressalva para circunstâncias excepcionais.",
+                                    "A situação dos presos provisórios viola o Artigo 5º, mas a permanência de menores junto a adultos é autorizada pela Convenção mediante decisão judicial provisória na falta de tribunal especializado.",
+                                    "Nenhuma das situações viola diretamente o Artigo 5º caso não haja prática de tortura física, visto que a finalidade essencial da pena na Convenção limita-se à retribuição punitiva do crime."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>Pelo <strong>Artigo 5º, item 4, da Convenção Americana</strong>, <em>\"os <strong>processados devem ficar separados dos condenados, salvo em circunstâncias excepcionais</strong>, e ser submetidos a tratamento adequado à sua condição de pessoas não condenadas\"</em>. Pelo <strong>Artigo 5º, item 5</strong>, <em>\"os <strong>menores, quando puderem ser processados, devem ser separados dos adultos</strong> e conduzidos a tribunal especializado, com a maior rapidez possível, para seu tratamento\"</em> (sem a ressalva de circunstâncias excepcionais).</p><p><strong>Erros nas demais:</strong> (B) o Art. 5º.4 impõe expressamente a separação entre processados e condenados; (C) o Art. 5º.4 traz expressamente a exceção \"salvo em circunstâncias excepcionais\"; (D) o Art. 5º.5 não admite exceção para manter menores junto a adultos; (E) pelo Art. 5º.6, as penas privativas de liberdade devem ter por finalidade essencial a <strong>reforma e a readaptação social dos condenados</strong>, não mera retribuição.</p>"
+            },
+            {
+                        "numero": 4,
+                        "enunciado": "A respeito da proibição da escravidão, da servidão e dos trabalhos forçados disciplinada no Artigo 6º da Convenção Americana sobre Direitos Humanos, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A Convenção proíbe de maneira absoluta a pena de trabalhos forçados em todos os Estados-Partes, ainda que imposta por juiz ou tribunal competente nos países que a prescrevam para certos delitos.",
+                                    "O Artigo 6º veda a escravidão, a servidão e o tráfico de escravos, mas não menciona expressamente o tráfico de mulheres, tema tratado exclusivamente em convenções posteriores da OEA.",
+                                    "O trabalho ou serviço normalmente exigido de pessoa reclusa por decisão judicial é classificado pelo Artigo 6º como trabalho forçado proibido, salvo se prestado diretamente a empresas privadas.",
+                                    "O serviço militar obrigatório e o serviço imposto em caso de perigo ou calamidade que ameace a existência da comunidade são expressamente vedados pelo Artigo 6º como formas de servidão.",
+                                    "Proíbe escravidão, servidão, tráfico de escravos e de mulheres, mas não impede pena de trabalhos forçados imposta por juiz competente onde prevista, preservada a dignidade do recluso."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>O <strong>Artigo 6º, item 1</strong>, proíbe em todas as formas a escravidão, a servidão, o tráfico de escravos e o <strong>tráfico de mulheres</strong>. Já o <strong>Artigo 6º, item 2</strong> (ponto muito cobrado pelo contraste com o art. 5º, XLVII, \"c\", da CF/88), dispõe que, nos países em que se prescreve pena privativa de liberdade acompanhada de trabalhos forçados para certos delitos, a Convenção <strong>não proíbe</strong> o cumprimento dessa pena quando imposta por <strong>juiz ou tribunal competente</strong>, desde que não afete a dignidade nem a capacidade física e intelectual do recluso.</p><p><strong>Erros nas demais:</strong> (A) confunde a regra da CF/88 (que veda trabalhos forçados no Brasil) com o texto do Art. 6º.2 da Convenção; (B) o tráfico de mulheres consta expressamente no Art. 6º.1; (C) o trabalho normal do recluso sob vigilância de autoridades públicas não é trabalho forçado (Art. 6º.3, \"a\"), e a Convenção proíbe justamente colocá-lo à disposição de particulares/empresas privadas; (D) o Art. 6º.3, \"b\" e \"c\", exclui expressamente o serviço militar (ou civil alternativo) e o serviço em perigo ou calamidade do conceito de trabalho forçado.</p>"
+            },
+            {
+                        "numero": 5,
+                        "enunciado": "Após efetuar prisão em flagrante por crime de roubo, uma guarnição policial conduziu o detido imediatamente à delegacia, onde o Delegado de Polícia lavrou o auto de prisão em flagrante e comunicou os motivos da detenção. Contudo, sob o argumento de que a apresentação ao Delegado já satisfazia o Artigo 7º, item 5, da Convenção Americana, o preso permaneceu detido por quinze dias sem ser apresentado a nenhum juiz. À luz do Artigo 7º da Convenção Americana sobre Direitos Humanos, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O procedimento está integralmente regular, pois o Artigo 7º, item 5, da Convenção equipara a autoridade policial de carreira à autoridade investida de funções judiciais para fins de apresentação do preso.",
+                                    "A apresentação ao juiz exigida pelo Artigo 7º, item 5, aplica-se exclusivamente às prisões preventivas decretadas no curso do processo, sendo dispensada nos casos de prisão em flagrante delito.",
+                                    "Viola o Artigo 7º, item 5, segundo o qual toda pessoa detida ou retida deve ser conduzida, sem demora, à presença de um juiz ou outra autoridade autorizada por lei a exercer funções judiciais.",
+                                    "A ilegalidade limita-se à ausência de notificação das razões da prisão, pois o direito de recorrer a juiz ou tribunal competente (Artigo 7º, item 6) somente pode ser exercido pessoalmente pelo preso.",
+                                    "O procedimento só violaria o Artigo 7º, item 5, se a detenção tivesse ocorrido sem ordem judicial escrita e sem estado de flagrância, não havendo dever de apresentação imediata após o auto policial."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>O <strong>Artigo 7º, item 5, da Convenção Americana</strong> (fundamento convencional da <strong>audiência de custódia</strong> no Brasil) determina que <em>\"toda pessoa detida ou retida deve ser conduzida, sem demora, à presença de um <strong>juiz ou outra autoridade autorizada pela lei a exercer funções judiciais</strong> e tem direito a ser julgada dentro de um prazo razoável ou a ser posta em liberdade, sem prejuízo de que prossiga o processo\"</em>. A apresentação ao Delegado de Polícia não substitui a apresentação à autoridade judicial.</p><p><strong>Erros nas demais:</strong> (A) o Delegado de Polícia exerce função de polícia judiciária/investigativa, não função judicial; (B) a garantia alcança toda pessoa detida ou retida, inclusive em flagrante delito; (D) pelo Art. 7º.6, o recurso de <em>habeas corpus</em> pode ser interposto <strong>pela própria pessoa ou por outra pessoa</strong>; (E) a apresentação sem demora ao juiz é obrigatória mesmo em flagrante regular.</p>"
+            },
+            {
+                        "numero": 6,
+                        "enunciado": "Um empresário atuou como depositário judicial de equipamentos penhorados em execução cível e desviou os bens sob sua guarda, deixando de entregá-los quando intimado. Em ação distinta, outro devedor deixou de pagar voluntariamente pensão alimentícia fixada em sentença judicial. O credor do primeiro caso e o alimentando do segundo requereram a prisão civil dos respectivos devedores. À luz do Artigo 7º, item 7, da Convenção Americana e da Súmula Vinculante 25 do STF, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "É ilícita no primeiro caso (depositário infiel) e admitida no segundo (alimentos), pois o Artigo 7º, item 7, veda prisão por dívidas, ressalvado o inadimplemento de obrigação alimentar.",
+                                    "A prisão civil é válida em ambos os casos, visto que o Artigo 5º, inciso LXVII, da Constituição Federal prevê tanto o devedor de alimentos quanto o depositário infiel e prevalece sobre a Convenção Americana.",
+                                    "A prisão civil é vedada em ambos os casos pelo Artigo 7º, item 7, da Convenção Americana, o qual proíbe de forma absoluta qualquer modalidade de detenção civil por dívidas no continente americano.",
+                                    "A prisão civil do depositário infiel permanece lícita exclusivamente na modalidade de depósito judicial, restringindo-se a vedação da Súmula Vinculante 25 do STF aos contratos privados de alienação fiduciária.",
+                                    "A prisão civil por dívida alimentar somente pode ser decretada após condenação criminal definitiva pelo delito de abandono material, conforme exige expressamente o Artigo 7º, item 7, da Convenção."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>O <strong>Artigo 7º, item 7, da Convenção Americana</strong> dispõe: <em>\"Ninguém deve ser detido por dívidas. Este princípio não limita os mandados de autoridade judiciária competente expedidos em virtude de <strong>inadimplemento de obrigação alimentar</strong>.\"</em> Por força do <strong>status supralegal</strong> do Pacto (que paralisou a eficácia da legislação infraconstitucional sobre o depositário infiel), o STF editou a <strong>Súmula Vinculante 25</strong>: <em>\"É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.\"</em></p><p><strong>Erros nas demais:</strong> (B) a supralegalidade do Pacto inviabiliza a legislação ordinária que regulamentava a prisão do depositário infiel; (C) o Art. 7º.7 ressalva expressamente a obrigação alimentar; (D) a SV 25 veda a prisão do depositário infiel em <em>qualquer modalidade de depósito</em> (inclusive judicial); (E) o Art. 7º.7 não exige condenação penal prévia, bastando mandado de autoridade judiciária competente por inadimplemento alimentar.</p>"
+            },
+            {
+                        "numero": 7,
+                        "enunciado": "Sobre as garantias judiciais elencadas no Artigo 8º da Convenção Americana sobre Direitos Humanos, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O processo penal deve ser sempre sigiloso durante a instrução probatória para preservar a imagem do acusado, admitindo-se publicidade apenas na sessão de leitura da sentença condenatória.",
+                                    "A confissão do acusado obtida mediante coação psicológica leve conserva validade probatória relativa se for confirmada posteriormente por duas testemunhas em audiência judicial.",
+                                    "O acusado absolvido por sentença passada em julgado poderá ser submetido a novo processo pelos mesmos fatos caso surjam provas documentais inéditas em até cinco anos após a absolvição.",
+                                    "Assegura presunção de inocência, direito de não depor contra si, recurso a juiz superior, confissão só sem coação, vedação de novo processo após absolvição definitiva e processo público.",
+                                    "O direito ao recurso para juiz ou tribunal superior e o direito à assistência gratuita de tradutor ou intérprete são garantias previstas apenas para crimes punidos com reclusão superior a quatro anos."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>Reúne com exatidão os dispositivos centrais do <strong>Artigo 8º da Convenção Americana</strong>: presunção de inocência (<strong>8.2</strong>), direito de não ser obrigado a depor contra si mesmo nem a declarar-se culpado (<strong>8.2, \"g\"</strong>), direito de recorrer da sentença para juiz ou tribunal superior - duplo grau de jurisdição expresso (<strong>8.2, \"h\"</strong>), validade da confissão apenas se feita sem coação de nenhuma natureza (<strong>8.3</strong>), vedação de novo processo pelos mesmos fatos após absolvição transitada em julgado (<strong>8.4</strong>) e processo penal público, salvo no que for necessário para preservar os interesses da justiça (<strong>8.5</strong>).</p><p><strong>Erros nas demais:</strong> (A) inverte a regra do Art. 8º.5 (a regra é a publicidade, sendo o sigilo exceção ligada aos interesses da justiça); (B) pelo Art. 8º.3, a confissão só é válida sem coação <em>de nenhuma natureza</em>; (C) contraria o <em>ne bis in idem</em> do Art. 8º.4; (E) o Art. 8º.2, \"a\" e \"h\", não impõe piso de pena para tradutor/intérprete gratuito nem para o duplo grau de jurisdição.</p>"
+            },
+            {
+                        "numero": 8,
+                        "enunciado": "Após cumprir dois anos de reclusão em virtude de sentença condenatória transitada em julgado, Marcos consegue comprovar em revisão criminal que o crime foi praticado por outra pessoa, reconhecendo-se formalmente o erro judiciário. Em situação paralela, um réu responde a processo por fato cuja lei posterior passou a cominar pena mais leve do que a vigente na data da conduta. À luz dos Artigos 9º e 10 da Convenção Americana sobre Direitos Humanos, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Marcos não tem direito à indenização prevista na Convenção porque o Artigo 10 protege apenas prisões provisórias revogadas antes da sentença, e no segundo caso aplica-se sempre a pena vigente à época do delito.",
+                                    "Marcos tem direito à indenização conforme a lei por condenação definitiva decorrente de erro judiciário (Artigo 10), e o réu do segundo caso beneficia-se da lei posterior com pena mais leve (Artigo 9º).",
+                                    "Marcos tem direito à indenização apenas se comprovar dolo pessoal do magistrado sentenciante, e no segundo caso a lei posterior mais benéfica somente retroage se ainda não houver sentença de primeiro grau.",
+                                    "O Artigo 10 assegura indenização a Marcos mediante decisão direta da Corte Interamericana sem lei interna, mas o Artigo 9º proíbe qualquer retroatividade de lei penal, mesmo quando favorável ao réu.",
+                                    "O Artigo 9º admite a retroatividade da lei posterior mais leve exclusivamente para crimes de menor potencial ofensivo, enquanto o Artigo 10 limita a indenização por erro judiciário às condenações à pena de morte."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>• <strong>Artigo 10 (Direito à Indenização):</strong> <em>\"Toda pessoa tem direito de ser indenizada conforme a lei, no caso de haver sido condenada em <strong>sentença passada em julgado, por erro judiciário</strong>.\"</em><br>• <strong>Artigo 9º (Princípio da Legalidade e da Retroatividade):</strong> além de proibir condenação sem lei anterior e pena mais grave que a aplicável no momento da perpetração do delito, determina expressamente que <em>\"se depois da perpetração do delito a lei dispuser a imposição de <strong>pena mais leve, o delinquente será por isso beneficiado</strong>\"</em>.</p><p><strong>Erros nas demais:</strong> (A) e (E) restringem falsamente o Art. 10 (que trata de sentença condenatória passada em julgado por erro judiciário em geral) e o Art. 9º; (C) não se exige dolo pessoal do juiz no Art. 10, nem há limite temporal de primeira instância no Art. 9º; (D) o Art. 10 prevê indenização \"conforme a lei\" e o Art. 9º assegura expressamente a retroatividade benéfica.</p>"
+            },
+            {
+                        "numero": 9,
+                        "enunciado": "No tocante à liberdade de pensamento e de expressão prevista no Artigo 13 da Convenção Americana sobre Direitos Humanos, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O exercício da liberdade de expressão não admite censura prévia em nenhuma hipótese, nem mesmo para regular o acesso a espetáculos públicos voltados à proteção moral da infância e da adolescência.",
+                                    "A Convenção autoriza a censura prévia de jornais e emissoras de rádio sempre que necessária para assegurar a reputação das autoridades públicas ou a segurança nacional do Estado-Parte.",
+                                    "O Artigo 13 proíbe a restrição do direito de expressão por vias ou meios indiretos promovidos por controles estatais, mas considera lícitas as restrições indiretas decorrentes de controles particulares.",
+                                    "A lei deve permitir a propaganda a favor da guerra e a apologia ao ódio nacional, racial ou religioso quando veiculadas em programas eleitorais ou debates parlamentares transmitidos ao vivo.",
+                                    "Veda censura prévia (sujeita a responsabilidades ulteriores), mas permite lei submeter espetáculos públicos à censura prévia só para regular acesso e proteger moralmente crianças e adolescentes."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>O <strong>Artigo 13 da Convenção Americana</strong> traz uma exceção literal muito explorada em provas: como regra, o exercício da liberdade de expressão <strong>não pode estar sujeito a censura prévia</strong>, mas a <strong>responsabilidades ulteriores</strong> expressamente fixadas em lei (<strong>Art. 13.2</strong>). Porém, o <strong>Art. 13.4</strong> estabelece expressamente que <em>\"a lei pode submeter os <strong>espetáculos públicos à censura prévia</strong>, com o <strong>objetivo exclusivo de regular o acesso a eles, para proteção moral da infância e da adolescência</strong>\"</em>.</p><p><strong>Erros nas demais:</strong> (A) ignora a exceção expressa do Art. 13.4; (B) estende indevidamente a censura prévia à imprensa (no Brasil, além disso, a CF/88 proíbe censura prévia, adotando classificação indicativa); (C) o Art. 13.3 veda meios indiretos decorrentes tanto de controles <em>oficiais</em> quanto <em>particulares</em>; (D) o Art. 13.5 impõe que a lei proíba toda propaganda a favor da guerra e toda apologia ao ódio nacional, racial ou religioso que constitua incitação à discriminação, hostilidade, crime ou violência.</p>"
+            },
+            {
+                        "numero": 10,
+                        "enunciado": "Em operação de controle fronteiriço, autoridades administrativas determinaram a expulsão sumária e coletiva de um grupo de quarenta estrangeiros, devolvendo-os imediatamente ao país de origem, apesar de vários deles relatarem risco real de morte e perseguição política naquele território. Ao tentarem impugnar o ato na Justiça local, o órgão administrativo alegou que não caberia recurso judicial rápido porque a medida foi praticada por agentes públicos no exercício regular de suas funções oficiais. À luz dos Artigos 22 e 25 da Convenção Americana sobre Direitos Humanos, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "A expulsão coletiva é admitida pelo Artigo 22 quando os estrangeiros ingressarem sem visto válido, afastando o direito a recurso judicial rápido caso o ato tenha sido expedido por autoridade oficial.",
+                                    "A medida viola o Artigo 22 apenas quanto aos estrangeiros em situação migratória regular, pois o princípio da não devolução (non-refoulement) não impede a entrega ao país de origem quando há risco por opinião política.",
+                                    "Viola os Artigos 22 e 25: proíbe-se a expulsão coletiva e a devolução a país com risco à vida ou liberdade, garantindo-se recurso simples e rápido mesmo contra atos em funções oficiais.",
+                                    "O Artigo 25 assegura recurso judicial rápido apenas contra atos de particulares que violem a Convenção, exigindo esgotamento prévio da via diplomática quando a violação partir de servidores públicos em serviço.",
+                                    "O princípio da não devolução previsto no Artigo 22, item 8, aplica-se exclusivamente quando o estrangeiro é enviado a um terceiro país distinto do seu Estado de origem, permitindo sempre o retorno forçado ao país natal."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>• <strong>Artigo 22, item 9:</strong> <em>\"É <strong>proibida a expulsão coletiva de estrangeiros</strong>.\"</em><br>• <strong>Artigo 22, item 8 (<em>non-refoulement</em> / não devolução):</strong> em nenhum caso o estrangeiro pode ser expulso ou entregue a outro país, <strong>seja ou não de origem</strong>, onde seu direito à vida ou à liberdade pessoal esteja em risco de violação por raça, nacionalidade, religião, condição social ou opiniões políticas.<br>• <strong>Artigo 25, item 1 (Proteção Judicial):</strong> toda pessoa tem direito a um <strong>recurso simples e rápido</strong> ou a qualquer outro recurso efetivo perante juízes ou tribunais competentes contra atos que violem direitos fundamentais, <strong>mesmo quando tal violação seja cometida por pessoas que estejam atuando no exercício de suas funções oficiais</strong>.</p><p><strong>Erros nas demais:</strong> (A) a proibição de expulsão coletiva do Art. 22.9 não admite exceção administrativa; (B) e (E) distorcem o Art. 22.8, que proíbe a devolução a qualquer país (<em>seja ou não de origem</em>) onde haja risco por opinião política, raça, religião etc.; (D) contraria expressamente a parte final do Art. 25.1.</p>"
+            }
+];
+
+        iniciarAula({
+            premium: false,
+            prefixoTitulo: "Convenção Americana • Direitos Protegidos e Dever de Respeito (Arts. 1º ao 25)",
+            questoes: QUESTOES
+        });
+    </script>
+
+</body>
+
+</html>
