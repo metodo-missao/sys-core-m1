@@ -59,34 +59,6 @@ window.MM_MODULOS = {
             badge: 'VER AULAS',
             aulas: [
                 {
-                    titulo: 'Interpretação, Compreensão e Tipologia Textual',
-                    arquivo: 'javascript:void(0);',
-                    premium: false,
-                    icone: '\u23F3',
-                    acao: 'EM BREVE'
-                },
-                {
-                    titulo: 'Coesão, Coerência, Intertextualidade e Discurso',
-                    arquivo: 'javascript:void(0);',
-                    premium: false,
-                    icone: '\u23F3',
-                    acao: 'EM BREVE'
-                },
-                {
-                    titulo: 'Semântica, Vocabulário e Figuras de Linguagem',
-                    arquivo: 'javascript:void(0);',
-                    premium: false,
-                    icone: '\u23F3',
-                    acao: 'EM BREVE'
-                },
-                {
-                    titulo: 'Ortografia Oficial, Acentuação e Fonologia',
-                    arquivo: 'javascript:void(0);',
-                    premium: false,
-                    icone: '\u23F3',
-                    acao: 'EM BREVE'
-                },
-                {
                     titulo: 'Morfologia I: Substantivo, Adjetivo, Artigo, Numeral e Pronome',
                     arquivo: 'javascript:void(0);',
                     premium: false,
@@ -130,6 +102,34 @@ window.MM_MODULOS = {
                 },
                 {
                     titulo: 'Regência Verbal e Nominal, Crase e Colocação Pronominal',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Ortografia Oficial, Acentuação e Fonologia',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Semântica, Vocabulário e Figuras de Linguagem',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Coesão, Coerência, Intertextualidade e Discurso',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Interpretação, Compreensão e Tipologia Textual',
                     arquivo: 'javascript:void(0);',
                     premium: false,
                     icone: '\u23F3',
