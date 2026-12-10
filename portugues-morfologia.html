@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método Missão • Língua Portuguesa: Morfologia I (Substantivo, Adjetivo, Artigo, Numeral e Pronome)</title>
+
+    <style>
+        /* ==========================================
+           1. PROTOCOLO RED TEAM - PROTEÇÃO CSS
+           ========================================== */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        body,
+        .questao-bloco,
+        .opcao,
+        .questao-texto-bloco,
+        .feedback-box,
+        .mini-aula-bloco {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /* ==========================================
+           2. ESTILOS GERAIS E MARCA D'ÁGUA
+           ========================================== */
+        body {
+            background-color: #02112e;
+            color: #ffffff;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.05)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .topo-marca {
+            border-bottom: 2px solid #ffca28;
+            padding-bottom: 18px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .marca-sequencial {
+            font-size: 1.65rem;
+            font-weight: 900;
+        }
+
+        .ouro {
+            color: #ffca28;
+        }
+
+        .subtitulo {
+            font-size: 1.15rem;
+            color: #a5b1c2;
+            margin-left: 12px;
+            border-left: 2px solid #415a77;
+            padding-left: 12px;
+        }
+
+        .btn-voltar-topo {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-voltar-topo:hover {
+            border-color: #ffca28;
+            color: #ffca28;
+        }
+
+        .questao-bloco,
+        .mini-aula-bloco {
+            background-color: #031842;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border: 1px solid #0b2c6e;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .questao-bloco::before,
+        .mini-aula-bloco::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.10)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .conteudo-aula,
+        .questao-texto-bloco,
+        .opcoes-container,
+        .btn-verificar,
+        .feedback-box {
+            position: relative;
+            z-index: 1;
+        }
+
+        .questao-texto-bloco {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .questao-titulo-inline {
+            color: #ffca28;
+            font-weight: 700;
+        }
+
+        .opcoes-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .opcao {
+            display: flex;
+            align-items: center;
+            padding: 14px 18px;
+            border-radius: 8px;
+            background-color: #02112e;
+            border: 1px solid #0b2c6e;
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+        .opcao input {
+            margin-right: 15px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .opcao.riscada {
+            text-decoration: line-through;
+            opacity: 0.4;
+            background-color: #010a1b !important;
+            border-color: #0b2c6e !important;
+        }
+
+        .btn-tesoura {
+            background: transparent;
+            border: 1px solid #0b2c6e;
+            color: #ffca28;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .btn-tesoura:hover {
+            background-color: #0b2c6e;
+        }
+
+        .btn-verificar {
+            background-color: #ffca28;
+            color: #02112e;
+            border: none;
+            padding: 12px 24px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .feedback-box {
+            display: none;
+            background-color: #02112e;
+            border-left: 5px solid #2ecc71;
+            padding: 25px;
+            margin-top: 25px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .feedback-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .feedback-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .gabarito-letra {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+
+        .status-alerta {
+            font-size: 1.1rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .status-acertou {
+            color: #2ecc71;
+        }
+
+        .status-errou {
+            color: #ff4d4d;
+        }
+
+        .travado {
+            pointer-events: none;
+            opacity: 0.85;
+        }
+
+        .assinatura-suave {
+            display: block;
+            text-align: right;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.12);
+            margin-top: -10px;
+            margin-bottom: 20px;
+            padding-right: 5px;
+            pointer-events: none;
+        }
+
+        .footer-institucional {
+            margin-top: 40px;
+            font-size: 11px;
+            color: #8a99ad;
+            text-align: center;
+            letter-spacing: 0.5px;
+            padding-bottom: 20px;
+            width: 100%;
+            line-height: 1.6;
+        }
+
+        #alerta-protecao {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(3, 24, 66, 0.98);
+            z-index: 999999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .alerta-caixa {
+            background-color: #02112e;
+            border: 2px solid #ffca28;
+            padding: 40px;
+            border-radius: 8px;
+            max-width: 400px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+        }
+
+        .alerta-caixa h2 {
+            color: #ffca28;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .alerta-caixa p {
+            color: #ffffff;
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-fechar-alerta {
+            background-color: #ffca28;
+            color: #031842;
+            border: none;
+            padding: 10px 25px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================
+           ESTILOS DA MINI-AULA ESTRUTURADA
+           ========================================== */
+        .aula-tag-topo {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #ffca28;
+            background: rgba(255, 202, 40, 0.12);
+            border: 1px solid rgba(255, 202, 40, 0.35);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .aula-secao-titulo {
+            color: #ffca28;
+            font-size: 1.02rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin: 22px 0 10px 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.25);
+        }
+
+        .aula-card-destaque {
+            background: rgba(2, 17, 46, 0.82);
+            border: 1px solid #0b2c6e;
+            border-left: 4px solid #ffca28;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin: 12px 0 16px 0;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .aula-grid-preambulo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .aula-mini-card {
+            background: rgba(2, 17, 46, 0.78);
+            border: 1px solid #0b2c6e;
+            border-radius: 8px;
+            padding: 13px 15px;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+        }
+
+        .aula-mini-card strong.card-label {
+            display: block;
+            color: #ffca28;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 5px;
+        }
+
+        .aula-tabela-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 12px 0 16px 0;
+            border-radius: 8px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .aula-tabela {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(2, 17, 46, 0.85);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .aula-tabela th {
+            background: rgba(255, 202, 40, 0.14);
+            color: #ffca28;
+            text-align: left;
+            padding: 10px 12px;
+            font-weight: 800;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.3);
+        }
+
+        .aula-tabela td {
+            padding: 10px 12px;
+            color: #e2e8f0;
+            border-bottom: 1px solid rgba(11, 44, 110, 0.8);
+            vertical-align: top;
+        }
+
+        .aula-tabela tr:last-child td {
+            border-bottom: none;
+        }
+
+        .aula-radar {
+            background: rgba(46, 204, 113, 0.08);
+            border: 1px solid rgba(46, 204, 113, 0.35);
+            border-left: 4px solid #2ecc71;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-top: 18px;
+            font-size: 0.93rem;
+            line-height: 1.58;
+            color: #e2e8f0;
+        }
+
+        .aula-radar-titulo {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .aula-radar ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .aula-radar li {
+            margin-bottom: 6px;
+        }
+
+        .aula-radar li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            .aula-grid-preambulo {
+                grid-template-columns: 1fr;
+            }
+            .aula-tabela {
+                font-size: 0.84rem;
+            }
+            .aula-tabela th, .aula-tabela td {
+                padding: 8px 9px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="topo-marca">
+            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">LÍNGUA PORTUGUESA • MORFOLOGIA I</span></div>
+            <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
+        </div>
+
+        <!-- ESPAÇO 1: MINI-AULA ESTRUTURADA (GUIA TÁTICO DE REGRAS CONSENSUAIS) -->
+        <div class="mini-aula-bloco" style="line-height: 1.65;">
+            <div class="conteudo-aula">
+                <span class="aula-tag-topo">Resumo Estratégico • Carreiras Policiais</span>
+                <h2 style="color: #ffca28; font-size: 1.38rem; margin-top: 0; margin-bottom: 12px; font-weight: 800;">
+                    MORFOLOGIA I: SUBSTANTIVO, ADJETIVO, ARTIGO, NUMERAL E PRONOME
+                </h2>
+
+                <div class="aula-card-destaque">
+                    <strong style="color: #ffca28;">Visão tática para provas policiais:</strong> as cinco classes nominais giram em torno do <strong>substantivo</strong> (o núcleo que nomeia os seres). <strong>Artigo</strong>, <strong>adjetivo</strong>, <strong>numeral</strong> e <strong>pronome</strong> acompanham, determinam, caracterizam ou substituem esse núcleo. Em concursos de carreiras policiais, o foco não é decorar definições abstratas, mas identificar <strong>mudanças de classe e de sentido no contexto</strong> e aplicar regras objetivas de flexão e emprego pronominal.
+                </div>
+
+                <h3 class="aula-secao-titulo">1. Mapa Essencial das 5 Classes Nominais</h3>
+                <div class="aula-grid-preambulo">
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Artigo • Determinação e Substantivação</strong>
+                        Define (<em>o, a, os, as</em>) ou indefine (<em>um, uma, uns, umas</em>) o substantivo. Função campeã de prova: <strong>substantivação</strong> (qualquer palavra precedida de artigo vira substantivo: <em><strong>o falar</strong> nervoso</em>, <em><strong>o porquê</strong> da fuga</em>). Não confundir <strong>a</strong> artigo com <strong>a</strong> preposição (<em>a peritos</em>) nem com <strong>a</strong> pronome oblíquo (<em>a conduziu</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Substantivo • Gênero e Plural Composto</strong>
+                        <strong>Sobrecomuns</strong> têm um só gênero fixo para homens e mulheres (<em>a testemunha, a vítima, a criança, o indivíduo</em>). <strong>Comuns de dois gêneros</strong> mudam o artigo (<em>o/a agente, o/a comandante</em>). Há nomes que mudam de sentido no feminino (<em>o cabeça</em> = líder; <em>o moral</em> = ânimo vs. <em>a moral</em> = ética). Nos compostos: verbo + subst. varia só o 2º (<em>guarda-chuvas</em>); subst. + adj. variam os dois (<em>guardas-civis</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Adjetivo • Posição, Plural e Advérbio</strong>
+                        A posição pode alterar o sentido (<em>grande homem</em> = valor moral; <em>homem grande</em> = estatura) ou a classe (<em>certo agente</em> = pronome indefinido; <em>agente certo</em> = adjetivo). Em adjetivos compostos, varia só o último elemento (<em>laudos médico-legais</em>), salvo <em>surdos-mudos</em>; <strong>azul-marinho</strong> e <strong>azul-celeste</strong> são invariáveis. Palavras como <em>meio</em> e <em>caro</em> só flexionam ligadas a substantivos.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Numeral • Leis, Séculos e Contraste com Artigo</strong>
+                        Em <strong>artigos de leis, decretos e portarias</strong> (LC nº 95/98): <strong>ordinal de 1º a 9º</strong> (<em>artigo nono</em>) e <strong>cardinal a partir de 10</strong> (<em>artigo dez, artigo doze</em>). Em <strong>séculos, papas e reis</strong> pospostos: ordinal até o X (10º) e cardinal a partir do XI (11). Diferencie <strong>um</strong> numeral (quantidade exata: <em>apenas um suspeito</em>) de <strong>um</strong> artigo indefinido (ser indeterminado: <em>um transeunte</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Pronomes Pessoais e de Tratamento</strong>
+                        Antes de infinitivo com sujeito próprio: <strong>para eu fazer</strong> (nunca "para mim fazer"). Após preposição sem verbo: <strong>para mim</strong>, <strong>entre mim e ti</strong>. Com palavra de reforço: <strong>com nós mesmos / todos</strong> (sem reforço: <em>conosco</em>). Tratamento: <strong>Vossa</strong> (fala-se <em>com</em> a autoridade) vs. <strong>Sua</strong> (fala-se <em>sobre</em> ela), sempre com verbo e possessivo na <strong>3ª pessoa</strong> (<em>Vossa Senhoria está convidada a trazer seu parecer</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Pronomes Demonstrativos e Relativos</strong>
+                        Demonstrativos: <strong>este/isto</strong> anuncia o que virá (catáfora), marca o <strong>presente</strong> (<em>neste mês</em>) e retoma o termo mais <strong>próximo</strong>; <strong>esse/isso</strong> retoma o que já foi dito (anáfora); <strong>aquele</strong> retoma o termo mais <strong>distante</strong>. Relativos: <strong>onde</strong> só para lugar físico estático (para processo ou inquérito, use <em>em que / no qual</em>); <strong>cujo</strong> indica posse, concorda com o termo seguinte e <strong>nunca aceita artigo</strong> depois.
+                    </div>
+                </div>
+
+                <h3 class="aula-secao-titulo">2. Quadro Comparativo de Regras Consensuais em Prova</h3>
+                <div class="aula-tabela-wrap">
+                    <table class="aula-tabela">
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Tópico</th>
+                                <th style="width: 44%;">Forma Correta na Norma Padrão</th>
+                                <th style="width: 32%;">Erro Frequente em Prova</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>"A" artigo, preposição ou pronome</strong></td>
+                                <td><strong>Artigo:</strong> antes de substantivo feminino (<em>a delegacia</em>). <strong>Preposição:</strong> liga termos sem artigo (<em>a peritos</em>). <strong>Pronome oblíquo:</strong> substitui nome feminino junto ao verbo (<em>a conduziu</em>).</td>
+                                <td>Classificar todo "a" como artigo ou preposição sem observar o termo que vem logo depois.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Plural de compostos</strong></td>
+                                <td>Verbo + substantivo: <strong>guarda-chuvas</strong>, <strong>guarda-roupas</strong>. Substantivo + adjetivo: <strong>guardas-civis</strong>, <strong>guardas-noturnos</strong>. Adjetivo composto: <strong>médico-legais</strong>, <strong>azul-marinho</strong> (invariável).</td>
+                                <td>Flexionar "guarda" quando é verbo (<em>guardas-chuvas</em>) ou flexionar os dois elementos de <em>médico-legal</em> e <em>azul-marinho</em>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>"Eu" vs. "Mim" e "Conosco" vs. "Com nós"</strong></td>
+                                <td><strong>Para eu relatar</strong> (sujeito de infinitivo); <strong>entregou para mim</strong>; <strong>entre mim e ti</strong>; <strong>conosco</strong> (isolado); <strong>com nós mesmos / todos</strong> (com determinante).</td>
+                                <td>Usar <em>para mim fazer</em>, <em>entre eu e ele</em>, <em>conosco todos</em> ou <em>com nós</em> sem reforço.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Relativos "Onde", "Aonde" e "Cujo"</strong></td>
+                                <td><strong>Onde:</strong> lugar físico fixo (<em>imóvel onde ocorreu</em>). <strong>Aonde:</strong> movimento/destino (<em>lugar aonde foi</em>). <strong>Cujo:</strong> posse sem artigo (<em>cujas câmeras</em>).</td>
+                                <td>Usar <em>onde</em> para inquérito, lei ou época; usar <em>aonde</em> com verbo estático; escrever <em>cujo o</em> ou <em>cuja a</em>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Variável vs. Advérbio invariável</strong></td>
+                                <td>Ligado a substantivo varia: <strong>bastantes informações</strong>, <strong>meia garrafa</strong>, <strong>casacos caros</strong>. Ligado a adjetivo ou verbo não varia: <strong>meio apreensivas</strong>, <strong>bastante atentos</strong>, <strong>custaram caro</strong>.</td>
+                                <td>Escrever <em>meias nervosas</em> (flexionando advérbio) ou achar que <em>bastante</em> nunca vai para o plural.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="aula-radar">
+                    <div class="aula-radar-titulo">🎯 Radar de Prova • 4 Pontos Indiscutíveis de Morfologia I</div>
+                    <ul>
+                        <li><strong>Teste rápido do "bastante":</strong> troque por <strong>muito/muitos</strong>. Se couber "muitas" (<em>muitas informações</em>), o plural <strong>bastantes</strong> é obrigatório; se só couber "muito" invariável (<em>muito atentas</em>), fica <strong>bastante</strong>.</li>
+                        <li><strong>Regra de ouro do "artigo de lei":</strong> até o <strong>9º</strong> é ordinal (<em>artigo nono</em>); a partir do <strong>10</strong> é cardinal (<em>artigo dez, artigo doze</em>). Já séculos, papas e reis pospostos vão no ordinal até o <strong>X (10º)</strong>.</li>
+                        <li><strong>Pronome de tratamento exige 3ª pessoa:</strong> nunca misture <em>Vossa Senhoria</em> com <em>vosso</em> ou verbos em <em>-stes/-is</em>. O correto é sempre <em>Vossa Senhoria</em> + <strong>verbo na 3ª pessoa</strong> + <strong>seu/sua</strong>.</li>
+                        <li><strong>Guarda-chuva vs. Guarda-civil:</strong> pergunte se "guarda" é <strong>verbo</strong> (o objeto guarda a chuva, logo <em>guarda-chuvas</em>) ou <strong>substantivo</strong> (o servidor é um guarda, logo <em>guardas-civis</em>).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- O motor injetará dinamicamente todos os blocos de questões aqui -->
+        <div id="simulador-container"></div>
+
+        <!-- Rodapé Institucional -->
+        <footer class="footer-institucional">
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
+        </footer>
+    </div>
+
+    <!-- TELA DE ALERTA PROFISSIONAL HTML -->
+    <div id="alerta-protecao">
+        <div class="alerta-caixa">
+            <h2>⚠️ Ação Bloqueada</h2>
+            <p>O conteúdo deste simulador é exclusivo e protegido por direitos autorais.</p>
+            <button class="btn-fechar-alerta" onclick="fecharAlerta()">Entendido</button>
+        </div>
+    </div>
+
+    <!-- SCRIPTS DO SISTEMA -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-init.js"></script>
+    <script src="motor-simulador.js"></script>
+    <script>
+        const QUESTOES = [
+            {
+                        "numero": 1,
+                        "enunciado": "Leia o trecho de um relatório operacional: \"A equipe analisou o falar nervoso da suspeita, encaminhou o registro a peritos criminais e a conduziu à delegacia.\" Considerando a classe gramatical dos termos \"o\" (antes de \"falar\"), \"a\" (antes de \"peritos\") e \"a\" (antes de \"conduziu\"), assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Os três termos indicados pertencem à classe dos artigos definidos, variando apenas quanto ao gênero e à função de determinar termos já conhecidos no relato.",
+                                    "\"O\" funciona como pronome demonstrativo equivalente a \"aquilo\"; o primeiro \"a\" atua como artigo definido feminino; o segundo \"a\" desempenha o papel de preposição.",
+                                    "\"O\" é artigo definido que substantiva o verbo \"falar\"; o primeiro \"a\" é preposição pura; o segundo \"a\" é pronome pessoal oblíquo átono que retoma \"suspeita\".",
+                                    "\"O\" é artigo definido que acompanha o substantivo \"falar\"; o primeiro \"a\" é pronome oblíquo átono; o segundo \"a\" funciona como preposição exigida pelo verbo.",
+                                    "\"O\" é artigo definido, mantendo \"falar\" na classe dos verbos; já as duas ocorrências de \"a\" funcionam como preposições essenciais sem valor de pronome."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>O trecho reúne três empregos clássicos e distintos na morfologia:</p><p>• <strong>\"o\" (em \"o falar nervoso\"):</strong> é <strong>artigo definido</strong> masculino singular que transforma o verbo \"falar\" em substantivo (processo chamado de <strong>substantivação</strong>) (tanto que passa a ser modificado pelo adjetivo \"nervoso\").<br>• <strong>\"a\" (em \"a peritos criminais\"):</strong> é <strong>preposição</strong> pura (quem encaminha, encaminha algo <em>a</em> alguém), sem artigo, pois aparece no singular diante de substantivo masculino plural.<br>• <strong>\"a\" (em \"e a conduziu\"):</strong> é <strong>pronome pessoal oblíquo átono</strong> feminino singular (retoma \"a suspeita\" e exerce função de objeto direto de \"conduziu\").</p><p><strong>Erros nas demais:</strong> (A) classifica todas como artigos definidos; (B) confunde o artigo substantivador com pronome demonstrativo e inverte preposição e pronome; (D) troca o primeiro e o segundo \"a\"; (E) nega a substantivação de \"falar\" e ignora o valor pronominal do segundo \"a\".</p>"
+            },
+            {
+                        "numero": 2,
+                        "enunciado": "Analise três enunciados extraídos de um procedimento disciplinar: (I) \"Na diligência, certo agente apresentou um relatório preciso.\"; (II) \"Na diligência, o agente certo apresentou um relatório preciso.\"; e (III) \"O inspetor era um grande homem na corporação, embora não fosse um homem grande.\" Considerando a classe gramatical e a mudança de sentido conforme a posição dessas palavras na frase, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Em I, \"certo\" é pronome indefinido (indetermina o agente); em II, é adjetivo (indica adequação); em III, a posição de \"grande\" muda o sentido de importância moral para estatura.",
+                                    "Em I, \"certo\" é adjetivo indicando exatidão na conduta; em II, torna-se pronome indefinido por vir posposto ao substantivo; em III, \"grande\" mantém o sentido físico nas duas posições.",
+                                    "Em I, \"certo\" funciona como advérbio de afirmação; em II, atua como adjetivo qualificativo; em III, a inversão altera a classe de \"grande\", que passa a substantivo ao final.",
+                                    "Em I e II, \"certo\" pertence à classe dos adjetivos e preserva exatamente o mesmo sentido literal, ocorrendo apenas realce estilístico com a mudança de posição na frase.",
+                                    "Em I, \"certo\" classifica-se como artigo indefinido por equivaler a \"um\"; em II, é numeral ordinal; em III, \"grande homem\" indica porte físico e \"homem grande\" indica prestígio."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>A posição em relação ao substantivo altera a classe gramatical ou o sentido de certos vocábulos de forma consensual na língua portuguesa:</p><p>• <strong>Frase I (\"certo agente\"):</strong> anteposto ao substantivo sem artigo, <strong>\"certo\" é pronome indefinido</strong> (equivale a \"algum / determinado agente\", sem especificá-lo).<br>• <strong>Frase II (\"o agente certo\"):</strong> posposto ao substantivo, <strong>\"certo\" é adjetivo</strong> com valor de \"correto, exato, adequado\".<br>• <strong>Frase III (\"grande homem\" vs. \"homem grande\"):</strong> anteposto, o adjetivo <strong>\"grande\"</strong> assume sentido figurado (importância, valor moral); posposto, expressa sentido literal (dimensão ou estatura física).</p><p><strong>Erros nas demais:</strong> (B) inverte os papéis de I e II e nega a mudança semântica em III; (C) classifica \"certo\" como advérbio e \"grande\" como substantivo; (D) afirma indevidamente que não há mudança de classe nem de sentido; (E) confunde pronome indefinido com artigo/numeral e inverte os sentidos da frase III.</p>"
+            },
+            {
+                        "numero": 3,
+                        "enunciado": "No estudo da flexão de gênero dos substantivos na norma padrão, determinadas palavras apresentam forma única com gênero gramatical fixo, outras diferenciam o gênero apenas pelo determinante e há ainda substantivos cujo significado muda completamente ao passar do masculino para o feminino. Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "\"A testemunha\" e \"a vítima\" são substantivos comuns de dois gêneros, razão pela qual se admite dizer \"o testemunha\" e \"o vítima\" quando o envolvido na ocorrência for do sexo masculino.",
+                                    "\"O agente\" e \"o comandante\" classificam-se como substantivos sobrecomuns, mantendo obrigatoriamente o artigo masculino mesmo quando designam mulheres integrantes da corporação.",
+                                    "\"A vítima\" e \"o indivíduo\" classificam-se como substantivos epicenos, enquanto \"o moral\" e \"a moral\" constituem formas variantes de gênero com significado perfeitamente idêntico.",
+                                    "\"A criança\" e \"o indivíduo\" são substantivos comuns de dois gêneros que exigem a indicação \"macho\" ou \"fêmea\", e \"o cabeça\" mantém o mesmo sentido anatômico de \"a cabeça\".",
+                                    "\"A testemunha\" e \"a vítima\" são sobrecomuns (um só gênero fixo); \"o/a agente\" e \"o/a comandante\" são comuns de dois gêneros; \"o cabeça\" e \"o moral\" mudam de sentido no feminino."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>A classificação do gênero dos substantivos segue três distinções objetivas:</p><p>• <strong>Sobrecomuns:</strong> possuem uma só forma e <strong>um só gênero gramatical fixo</strong> (artigo invariável) para homens e mulheres. Exemplos: <strong>a testemunha, a vítima, a criança, o indivíduo</strong>.<br>• <strong>Comuns de dois gêneros:</strong> possuem uma só forma, mas o sexo é indicado pela variação do artigo ou adjetivo. Exemplos: <strong>o/a agente, o/a policial, o/a comandante, o/a motorista</strong>.<br>• <strong>Mudança de sentido com o gênero:</strong> <strong>o cabeça</strong> (chefe/líder de um grupo) vs. <strong>a cabeça</strong> (parte do corpo); <strong>o moral</strong> (ânimo, coragem da tropa) vs. <strong>a moral</strong> (ética, conjunto de valores).</p><p><strong>Erros nas demais:</strong> (A) confunde sobrecomum com comum de dois gêneros; (B) classifica \"agente\" e \"comandante\" como sobrecomuns; (C) chama substantivos de pessoas de epicenos (que se aplicam a animais/plantas, como \"a cobra\") e iguala o sentido de \"o moral\" e \"a moral\"; (D) mistura os conceitos de epiceno e comum de dois gêneros e erra o sentido de \"o cabeça\".</p>"
+            },
+            {
+                        "numero": 4,
+                        "enunciado": "Ao redigir o histórico de um boletim de ocorrência, o servidor registrou: \"Com base no artigo 9º e no artigo 12 da legislação especial, apenas um suspeito foi detido na viatura, enquanto um transeunte filmava a abordagem.\" Considerando a leitura normativa de numerais em textos legais e a diferença entre numeral e artigo indefinido, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Lê-se \"artigo nono\" e \"artigo décimo segundo\", porque em artigos de lei os numerais são lidos como ordinais até o décimo, passando a cardinais somente a partir do artigo onze.",
+                                    "Lê-se \"artigo nono\" (ordinal até o 9º) e \"artigo doze\" (cardinal a partir do 10); \"um\" em \"apenas um suspeito\" é numeral cardinal, enquanto em \"um transeunte\" é artigo indefinido.",
+                                    "Lê-se \"artigo nove\" e \"artigo doze\", pois a norma padrão exige numerais cardinais em todos os artigos legais; além disso, ambas as ocorrências de \"um\" atuam como artigos indefinidos.",
+                                    "Lê-se \"artigo nono\" e \"artigo doze\"; porém, \"um\" em \"apenas um suspeito\" funciona como artigo indefinido, enquanto \"um\" em \"um transeunte\" funciona como numeral cardinal.",
+                                    "Lê-se \"artigo nono\" e \"artigo décimo segundo\", e as duas ocorrências de \"um\" classificam-se como pronomes indefinidos porque nem o suspeito nem o transeunte foram nomeados."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>• <strong>Artigos de leis, decretos e portarias (norma gramatical e LC nº 95/1998):</strong> empregam-se <strong>numerais ordinais de 1º a 9º</strong> (<em>artigo primeiro</em> a <em>artigo nono</em>) e <strong>numerais cardinais a partir de 10</strong> (<em>artigo dez, artigo doze</em>). Não confundir com séculos, papas e reis pospostos ao substantivo, que vão no ordinal até o 10º (X) e no cardinal a partir do 11 (XI).<br>• <strong>Numeral vs. Artigo indefinido:</strong> em <em>\"apenas <strong>um</strong> suspeito\"</em>, o advérbio \"apenas\" evidencia o valor exato de quantidade (um, e não dois ou mais), caracterizando <strong>numeral cardinal</strong>. Já em <em>\"<strong>um</strong> transeunte\"</em>, a palavra serve apenas para indeterminar alguém desconhecido, caracterizando <strong>artigo indefinido</strong>.</p><p><strong>Erros nas demais:</strong> (A) confunde a regra de leis (ordinal até 9º) com a regra de séculos/papas (ordinal até 10º) e ainda lê \"12\" como ordinal; (C) nega o ordinal até o 9º e ignora o valor numeral de \"apenas um\"; (D) inverte as classificações de \"um\"; (E) erra a leitura de \"12\" e classifica \"um\" como pronome indefinido.</p>"
+            },
+            {
+                        "numero": 5,
+                        "enunciado": "Um agente policial precisa redigir o encaminhamento de um termo de declarações seguindo rigorosamente a norma padrão quanto ao emprego dos pronomes pessoais retos e oblíquos. Assinale a alternativa inteiramente correta:",
+                        "alternativas": [
+                                    "O delegado entregou o mandado para mim cumprir ainda nesta madrugada e pediu absoluta discrição entre eu e o escrivão durante toda a diligência.",
+                                    "Não houve qualquer divergência entre eu e a testemunha na audiência, pois o chefe da equipe trouxe os documentos para mim assinar na delegacia.",
+                                    "O perito conversou com nós na saída da delegacia, mas não deixou nenhuma cópia do laudo pericial para eu anexar no fim do expediente.",
+                                    "O delegado entregou os autos para mim, mas fixou prazo curto para eu relatar o fato; além disso, o perito falou com nós mesmos sobre o caso.",
+                                    "Ficou combinado entre mim e tu que o sargento seguiria conosco todos na viatura até a central de flagrantes antes do encerramento do plantão."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>A alternativa (D) observa rigorosamente todas as regras consensuais dos pronomes pessoais:</p><p>• <strong>\"entregou os autos para mim\":</strong> após preposição, sem verbo no infinitivo para o qual exerça função de sujeito, usa-se o pronome oblíquo tônico <strong>mim</strong>.<br>• <strong>\"para eu relatar o fato\":</strong> diante de verbo no infinitivo do qual é sujeito (quem vai relatar? <em>eu</em>), usa-se o pronome reto <strong>eu</strong>.<br>• <strong>\"falou com nós mesmos\":</strong> quando a expressão vem seguida de palavra de reforço ou determinante (<em>mesmos, próprios, todos, dois, que...</em>), emprega-se <strong>com nós</strong> em vez de <em>conosco</em>.</p><p><strong>Erros nas demais:</strong> (A) e (B) erram \"para mim cumprir / assinar\" (o correto é <em>para eu</em>) e \"entre eu e...\" (após a preposição <em>entre</em>, usa-se <em>entre mim e...</em>); (C) usa \"com nós\" sem determinante (deveria ser <em>conosco</em>); (E) erra \"entre mim e tu\" (o correto é <em>entre mim e ti</em>) e \"conosco todos\" (o correto é <em>com nós todos</em>).</p>"
+            },
+            {
+                        "numero": 6,
+                        "enunciado": "Leia o trecho de um despacho administrativo: \"A portaria trata de duas medidas: a prisão preventiva e a fiança. Esta exige pagamento de valor arbitrado; aquela restringe a liberdade do investigado. Além disso, o delegado determinou isto: todas as equipes devem entregar os relatórios neste mês em curso.\" Sobre o emprego dos pronomes demonstrativos \"esta\", \"aquela\", \"isto\" e \"neste\", assinale a alternativa correta:",
+                        "alternativas": [
+                                    "O uso é adequado: \"esta\" retoma \"fiança\" (mais próximo), \"aquela\" retoma \"prisão preventiva\" (mais distante), \"isto\" anuncia a ordem (catáfora) e \"neste\" indica o presente.",
+                                    "Há inversão na retomada: \"esta\" deveria retomar \"prisão preventiva\" (primeiro termo mencionado) e \"aquela\" deveria retomar \"fiança\" (segundo termo mencionado no período).",
+                                    "A forma \"isto\" está incorreta e deve ser substituída por \"isso\", pois os pronomes demonstrativos de primeira pessoa só podem retomar termos já ditos, nunca anunciar o que virá.",
+                                    "A contração \"neste\" contraria a norma padrão e deve ser trocada por \"nesse\", uma vez que o tempo presente em andamento exige demonstrativos de segunda pessoa do discurso.",
+                                    "Apenas \"isto\" foi bem empregado, visto que \"neste\" indica passado remoto no texto e \"esta\" e \"aquela\" não podem ser utilizados para distinguir dois elementos citados anteriormente."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p>O trecho aplica com perfeição as quatro funções clássicas dos pronomes demonstrativos na norma culta:</p><p>• <strong>Dupla retomada (distributivo):</strong> <strong>\"esta\"</strong> retoma o elemento mencionado por último / mais próximo no texto (<em>a fiança</em>); <strong>\"aquela\"</strong> retoma o elemento mais distante (<em>a prisão preventiva</em>).<br>• <strong>Catáfora (anúncio):</strong> <strong>\"isto\"</strong> (1ª pessoa) antecipa a informação que será apresentada logo após os dois-pontos. Se estivesse retomando algo já dito antes, usar-se-ia <em>\"isso\"</em> (anáfora).<br>• <strong>Tempo presente:</strong> <strong>\"neste\"</strong> (em + este) refere-se ao período presente em curso (<em>neste mês em curso</em>, <em>nesta semana</em>).</p><p><strong>Erros nas demais:</strong> (B) inverte a regra da dupla retomada; (C) inverte catáfora (<em>isto</em>) com anáfora (<em>isso</em>); (D) atribui o tempo presente a <em>nesse</em> (que marca passado ou futuro próximos); (E) nega a função distributiva de <em>esta/aquela</em> e erra o valor temporal de <em>neste</em>.</p>"
+            },
+            {
+                        "numero": 7,
+                        "enunciado": "O emprego adequado dos pronomes relativos (\"onde\", \"aonde\", \"cujo\" e \"que\") é exigência frequente em provas das carreiras policiais. Assinale a alternativa em que o pronome relativo foi empregado inteiramente de acordo com a norma padrão:",
+                        "alternativas": [
+                                    "O inquérito policial onde constavam os depoimentos das testemunhas foi arquivado pela autoridade judicial após parecer favorável do Ministério Público.",
+                                    "O investigado, cujo o veículo foi apreendido durante a fiscalização rodoviária, apresentou defesa prévia na corregedoria dentro do prazo regulamentar.",
+                                    "A delegacia aonde o suspeito permanecia detido desde o flagrante passou por reforma estrutural no último semestre por determinação da secretaria.",
+                                    "O imóvel onde ocorreu o furto pertence a um comerciante cujas câmeras registraram com nitidez toda a movimentação dos suspeitos na via pública.",
+                                    "O sargento que a equipe confiou durante a operação tática noturna recebeu elogio formal publicado no boletim interno da corporação estadual."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p>Na alternativa (D), ambos os pronomes relativos respeitam estritamente a norma padrão:</p><p>• <strong>\"O imóvel onde ocorreu o furto\":</strong> <strong>onde</strong> retoma um lugar físico real (<em>imóvel</em>) e acompanha verbo de sentido estático (ocorrer <em>em</em> algum lugar).<br>• <strong>\"comerciante cujas câmeras\":</strong> <strong>cujo</strong> expressa posse (as câmeras <em>do</em> comerciante), concorda em gênero e número com o termo posterior (<em>câmeras</em> exige <strong>cujas</strong>) e vem corretamente <strong>sem artigo</strong> após o pronome.</p><p><strong>Erros nas demais:</strong> (A) emprega <em>onde</em> para retomar \"inquérito\", que não é lugar físico (o correto é <em>em que</em> ou <em>no qual</em>); (B) coloca artigo após <em>cujo</em> (\"cujo o\" é sempre erro); (C) emprega <em>aonde</em> (ideia de movimento/destino) com o verbo estático \"permanecia\" (o correto é <em>onde</em>); (E) omite a preposição exigida pelo verbo \"confiar\" (quem confia, confia <em>em</em> alguém, exigindo <em>em que</em> ou <em>em quem</em>).</p>"
+            },
+            {
+                        "numero": 8,
+                        "enunciado": "Um servidor elabora ofício dirigido diretamente a uma Delegada-Geral de Polícia e, no mesmo parágrafo, faz referência ao Governador do Estado em terceira pessoa. Considerando o emprego dos pronomes de tratamento e suas regras de concordância, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Vossa Senhoria convocastes vossa equipe para a reunião operacional, e Vossa Excelência, o Governador, já confirmou presença no evento.",
+                                    "Sua Senhoria está convidada a presidir a mesa técnica, enquanto Sua Excelência, o Governador, aguarda vosso relatório até o fim da tarde.",
+                                    "Vossa Senhoria está convidada a apresentar seu parecer técnico, conforme solicitou Sua Excelência, o Governador do Estado.",
+                                    "Vossa Senhoria está convidado a apresentar seu parecer técnico, conforme solicitou Vossa Excelência, o Governador do Estado.",
+                                    "Vossa Senhoria apresentais seu parecer técnico na reunião de hoje, já que Sua Excelência aguarda o encaminhamento oficial da pauta."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p>A alternativa (C) aplica as três regras centrais dos pronomes de tratamento:</p><p>• <strong>\"Vossa\" vs. \"Sua\":</strong> emprega-se <strong>Vossa</strong> ao falar <strong>com</strong> a autoridade (a Delegada-Geral destinatária do ofício: <em>Vossa Senhoria</em>) e <strong>Sua</strong> ao falar <strong>sobre</strong> a autoridade (o Governador mencionado no texto: <em>Sua Excelência</em>).<br>• <strong>Concordância verbal e pronominal na 3ª pessoa:</strong> embora indiquem com quem se fala, os pronomes de tratamento levam verbos e possessivos para a <strong>3ª pessoa</strong> (<em>está</em>, <em>seu parecer</em>).<br>• <strong>Concordância de gênero (silepse):</strong> o adjetivo concorda com o sexo da pessoa a quem se refere (Delegada exige <em>convidada</em>).</p><p><strong>Erros nas demais:</strong> (A) usa verbo e possessivo na 2ª pessoa (\"convocastes\", \"vossa\") e usa \"Vossa\" falando sobre o Governador; (B) usa \"Sua\" ao dirigir-se à destinatária e usa \"vosso\" (2ª pessoa); (D) usa \"convidado\" no masculino para uma Delegada e usa \"Vossa\" falando sobre o Governador; (E) conjuga o verbo na 2ª pessoa do plural (\"apresentais\").</p>"
+            },
+            {
+                        "numero": 9,
+                        "enunciado": "Assinale a alternativa em que todos os substantivos e adjetivos compostos estão flexionados no plural em total conformidade com a norma padrão da língua portuguesa:",
+                        "alternativas": [
+                                    "guardas-chuvas, guardas-civis, laudos médicos-legais, uniformes azuis-marinhos.",
+                                    "guarda-chuvas, guarda-civis, laudos médico-legais, uniformes azuis-celestes.",
+                                    "guarda-chuvas, guardas-noturnos, laudos médicos-legais, atos políticos-administrativos.",
+                                    "guardas-roupas, guardas-civis, laudos médico-legais, pacientes surdo-mudos.",
+                                    "guarda-chuvas, guardas-civis, laudos médico-legais, uniformes azul-marinho."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p>Na alternativa (E), todos os quatro compostos seguem regras consensuais de flexão de número:</p><p>• <strong>guarda-chuvas:</strong> formado por verbo (<em>guardar</em>, invariável) + substantivo: varia apenas o segundo elemento.<br>• <strong>guardas-civis:</strong> formado por substantivo (<em>o guarda</em>) + adjetivo (<em>civil</em>): variam os dois elementos (contraste direto com <em>guarda-chuva</em>).<br>• <strong>laudos médico-legais:</strong> nos adjetivos compostos, em regra, varia apenas o último elemento.<br>• <strong>uniformes azul-marinho:</strong> os adjetivos compostos <strong>azul-marinho</strong> e <strong>azul-celeste</strong> são tradicionalmente <strong>invariáveis</strong>.</p><p><strong>Erros nas demais:</strong> (A) erra \"guardas-chuvas\", \"médicos-legais\" e \"azuis-marinhos\"; (B) erra \"guarda-civis\" (deveria ser <em>guardas-civis</em>) e \"azuis-celestes\" (invariável); (C) flexiona o primeiro elemento nos adjetivos compostos \"médicos-legais\" e \"políticos-administrativos\"; (D) erra \"guardas-roupas\" (verbo + substantivo: <em>guarda-roupas</em>) e \"surdo-mudos\" (exceção clássica em que variam os dois: <em>surdos-mudos</em>).</p>"
+            },
+            {
+                        "numero": 10,
+                        "enunciado": "Analise o trecho extraído de um relatório de ocorrência: \"As testemunhas estavam meio apreensivas, mas forneceram bastantes informações sobre os suspeitos, que vestiam casacos caros.\" Quanto à classe gramatical e à flexão das palavras \"meio\", \"bastantes\" e \"caros\", assinale a alternativa correta:",
+                        "alternativas": [
+                                    "\"Meio\" deveria estar no feminino plural (\"meias\") para concordar com \"testemunhas\", e \"bastantes\" está incorreto porque \"bastante\" é sempre advérbio invariável.",
+                                    "Todas estão corretas: \"meio\" é advérbio invariável (modifica \"apreensivas\"), \"bastantes\" varia por acompanhar o substantivo \"informações\" e \"caros\" é adjetivo de \"casacos\".",
+                                    "\"Meio\" está corretamente empregado, mas \"bastantes\" viola a norma padrão e deve ficar no singular (\"bastante informações\"), pois termos indefinidos nunca sofrem flexão de número.",
+                                    "\"Meio\" classifica-se como numeral fracionário referente a \"testemunhas\", e \"caros\" atua como advérbio de modo ligado ao verbo \"vestiam\", devendo ficar invariável no texto.",
+                                    "\"Meio\" deveria concordar com o adjetivo \"apreensivas\" (\"meias apreensivas\"), e \"caros\" deveria ficar invariável (\"casacos caro\"), à semelhança de \"os casacos custaram caro\"."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p>O trecho ilustra a distinção essencial entre <strong>palavras variáveis</strong> (ligadas a substantivos) e <strong>advérbios invariáveis</strong> (ligados a adjetivos ou verbos):</p><p>• <strong>\"meio apreensivas\":</strong> aqui, <strong>\"meio\"</strong> equivale a \"um pouco\" e modifica o adjetivo \"apreensivas\", sendo <strong>advérbio invariável</strong> (só varia quando é numeral fracionário antes de substantivo, como em <em>meia garrafa</em>).<br>• <strong>\"bastantes informações\":</strong> acompanha o substantivo \"informações\" com o sentido de \"muitas\", atuando como <strong>termo variável (pronome indefinido)</strong> (se modificasse um adjetivo, como em <em>bastante atentas</em>, seria advérbio invariável).<br>• <strong>\"casacos caros\":</strong> <strong>\"caros\"</strong> é <strong>adjetivo</strong> que caracteriza o substantivo \"casacos\", concordando normalmente em gênero e número (só fica invariável como advérbio ao modificar verbo, como em <em>os casacos custaram caro</em>).</p><p><strong>Erros nas demais:</strong> (A) e (E) flexionam indevidamente o advérbio \"meio\" e erram \"bastantes\" ou \"caros\"; (C) ignora que \"bastante\" varia antes de substantivo; (D) confunde \"meio\" com numeral fracionário e \"caros\" com advérbio.</p>"
+            }
+];
+
+        iniciarAula({
+            premium: false,
+            prefixoTitulo: "Língua Portuguesa • Morfologia I (Substantivo, Adjetivo, Artigo, Numeral e Pronome)",
+            questoes: QUESTOES
+        });
+    </script>
+
+</body>
+
+</html>
