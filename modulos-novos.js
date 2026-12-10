@@ -56,7 +56,7 @@ window.MM_MODULOS = {
             titulo: 'PORTUGUÊS',
             tituloMenu: 'Aulas de Língua Portuguesa (12 Tópicos)',
             cor: '#ffca28',
-            badge: 'EM BREVE',
+            badge: 'VER AULAS',
             aulas: [
                 {
                     titulo: 'Interpretação, Compreensão e Tipologia Textual',
