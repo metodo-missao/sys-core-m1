@@ -34,7 +34,117 @@ window.MM_MODULOS = {
     /* ----------------------------------------------------------------------
        2. NOVAS MATÉRIAS COMPLETAS (entram dentro de "Escolha a Matéria")
        ---------------------------------------------------------------------- */
-    novasMaterias: [],
+    novasMaterias: [
+        {
+            id: 'processo-penal',
+            titulo: 'PROCESSO PENAL',
+            tituloMenu: 'Aulas de Processo Penal',
+            cor: '#ffca28',
+            badge: 'EM BREVE',
+            aulas: [
+                {
+                    titulo: 'Aulas e questões de Processo Penal em preparação',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                }
+            ]
+        },
+        {
+            id: 'portugues',
+            titulo: 'PORTUGUÊS',
+            tituloMenu: 'Aulas de Língua Portuguesa (12 Tópicos)',
+            cor: '#ffca28',
+            badge: 'EM BREVE',
+            aulas: [
+                {
+                    titulo: 'Interpretação, Compreensão e Tipologia Textual',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Coesão, Coerência, Intertextualidade e Discurso',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Semântica, Vocabulário e Figuras de Linguagem',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Ortografia Oficial, Acentuação e Fonologia',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Morfologia I: Substantivo, Adjetivo, Artigo, Numeral e Pronome',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Morfologia II: Verbos, Advérbios, Preposições e Conjunções',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Sintaxe I: Termos da Oração (Sujeito, Predicado e Complementos)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Sintaxe II: Período Composto (Coordenação e Subordinação)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Pontuação e Efeitos de Sentido',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Concordância Verbal e Nominal',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Regência Verbal e Nominal, Crase e Colocação Pronominal',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Redação Oficial e Gêneros Administrativos',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                }
+            ]
+        }
+    ],
 
     /* ----------------------------------------------------------------------
        3. NOVAS AULAS EM MATÉRIAS QUE JÁ EXISTEM NO INDEX
@@ -368,5 +478,70 @@ window.MM_MODULOS = {
         }
     } catch (errConv) {
         console.error('MM-MODULOS | erro ao liberar 1ª aula da Convenção Americana:', errConv);
+    }
+})();
+
+/* ==========================================================================
+   9. ACABAMENTO VISUAL DAS NOVAS MATÉRIAS (PROCESSO PENAL E PORTUGUÊS)
+   - Roda após o adaptador modular do index.html criar os botões de
+     MM_MODULOS.novasMaterias, aplicando ícones Font Awesome e o mesmo
+     padrão visual dos demais botões de matérias sem alterar o index.html.
+   ========================================================================== */
+(function () {
+    try {
+        var ICONES_EXTRAS = {
+            'PROCESSO PENAL': 'fa-solid fa-gavel fa-fw',
+            'PORTUGUÊS': 'fa-solid fa-book-open fa-fw'
+        };
+
+        function estilizarNovasMaterias() {
+            var botoes = document.querySelectorAll('#menu-materias .lista-aulas > a.aula-item');
+            botoes.forEach(function (btn) {
+                if (btn.id || btn.dataset.mmExtPolido === '1') return;
+
+                var spans = btn.querySelectorAll('span');
+                if (spans.length < 2) return;
+
+                var nome = spans[0].textContent.trim().toUpperCase();
+                var classeIcone = ICONES_EXTRAS[nome];
+                if (!classeIcone) return;
+
+                btn.style.borderColor = 'var(--cor-ouro)';
+                btn.style.backgroundColor = '';
+
+                spans[0].style.color = '';
+                spans[0].style.fontWeight = '';
+                spans[0].innerHTML = '<i class="' + classeIcone + '" style="margin-right: 8px; color: var(--cor-ouro);"></i>' + nome;
+
+                var textoBadge = spans[1].textContent.trim().toUpperCase();
+                spans[1].style.color = '';
+                if (textoBadge.indexOf('EM BREVE') !== -1) {
+                    spans[1].innerHTML = 'EM BREVE <i class="fa-regular fa-clock" style="margin-left: 4px;"></i>';
+                } else {
+                    spans[1].innerHTML = 'VER AULAS <i class="fa-solid fa-chevron-down" style="margin-left: 4px;"></i>';
+                }
+
+                btn.dataset.mmExtPolido = '1';
+            });
+
+            ['menu-ext-materia-processo-penal', 'menu-ext-materia-portugues'].forEach(function (secId) {
+                var sec = document.getElementById(secId);
+                if (!sec) return;
+                sec.querySelectorAll('a.aula-item[href="javascript:void(0);"]').forEach(function (item) {
+                    item.style.opacity = '0.72';
+                    item.style.cursor = 'default';
+                });
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', estilizarNovasMaterias);
+        } else {
+            estilizarNovasMaterias();
+        }
+        setTimeout(estilizarNovasMaterias, 0);
+        setTimeout(estilizarNovasMaterias, 250);
+    } catch (errExt) {
+        console.error('MM-MODULOS | erro ao estilizar novas matérias:', errExt);
     }
 })();
