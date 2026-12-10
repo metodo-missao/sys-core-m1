@@ -38,12 +38,89 @@ window.MM_MODULOS = {
         {
             id: 'processo-penal',
             titulo: 'PROCESSO PENAL',
-            tituloMenu: 'Aulas de Processo Penal',
+            tituloMenu: 'Aulas de Processo Penal (12 Tópicos)',
             cor: '#ffca28',
-            badge: 'EM BREVE',
+            badge: 'VER AULAS',
             aulas: [
                 {
-                    titulo: 'Aulas e questões de Processo Penal em preparação',
+                    titulo: 'Aplicação da Lei Processual, Princípios e Juiz das Garantias (Arts. 1º ao 3º-F)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Inquérito Policial: Natureza, Características e Arquivamento (Arts. 4º ao 23 e 28)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Ação Penal e Acordo de Não Persecução Penal (Arts. 24 ao 62 e 28-A)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Competência Penal e Sujeitos do Processo (Arts. 69 ao 91 e 251 ao 281)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Provas I: Teoria Geral, Ônus, Provas Ilícitas e Cadeia de Custódia (Arts. 155 ao 158-F)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Provas II: Perícias, Interrogatório, Testemunhas, Reconhecimento e Acareação (Arts. 159 ao 239)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Busca e Apreensão Domiciliar e Pessoal (Arts. 240 ao 250)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Prisão em Flagrante e Audiência de Custódia (Arts. 282 ao 310-A)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Prisão Preventiva, Temporária e Domiciliar (Arts. 311 ao 318-B e Lei 7.960/89)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Liberdade Provisória, Fiança e Medidas Cautelares Diversas (Arts. 319 ao 350)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Citações, Intimações, Procedimentos e Tribunal do Júri (Arts. 351 ao 497)',
+                    arquivo: 'javascript:void(0);',
+                    premium: false,
+                    icone: '\u23F3',
+                    acao: 'EM BREVE'
+                },
+                {
+                    titulo: 'Nulidades, Recursos e Habeas Corpus (Arts. 563 ao 667)',
                     arquivo: 'javascript:void(0);',
                     premium: false,
                     icone: '\u23F3',
@@ -87,7 +164,7 @@ window.MM_MODULOS = {
                     acao: 'EM BREVE'
                 },
                 {
-                    titulo: 'Pontuação e Efeitos de Sentido',
+                    titulo: 'Pontuação e Mudança de Sentido',
                     arquivo: 'javascript:void(0);',
                     premium: false,
                     icone: '\u23F3',
