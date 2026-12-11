@@ -598,6 +598,13 @@ window.MM_MODULOS = {
                     spans[1].innerHTML = 'VER AULAS <i class="fa-solid fa-chevron-down" style="margin-left: 4px;"></i>';
                 }
 
+                if (nome === 'PORTUGUÊS') {
+                    var lista = btn.parentElement;
+                    if (lista && lista.firstElementChild !== btn) {
+                        lista.insertBefore(btn, lista.firstElementChild);
+                    }
+                }
+
                 btn.dataset.mmExtPolido = '1';
             });
 
