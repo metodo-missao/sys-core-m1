@@ -137,10 +137,10 @@ window.MM_MODULOS = {
             aulas: [
                 {
                     titulo: 'Morfologia I: Substantivo, Adjetivo, Artigo, Numeral e Pronome',
-                    arquivo: 'javascript:void(0);',
+                    arquivo: 'portugues-morfologia-1.html',
                     premium: false,
-                    icone: '\u23F3',
-                    acao: 'EM BREVE'
+                    icone: '\uD83D\uDCDD',
+                    acao: 'INICIAR \u25B6'
                 },
                 {
                     titulo: 'Morfologia II: Verbos, Advérbios, Preposições e Conjunções',
