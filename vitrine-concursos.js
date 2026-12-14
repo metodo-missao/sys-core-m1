@@ -143,18 +143,144 @@
                 {
                     id: "gm-balneario-camboriu",
                     titulo: "GM BALNEÁRIO CAMBORIÚ (SC)",
-                    status: "Pré-Edital",
-                    classeStatus: "status-pre",
-                    detalhesHtml: "Banca: <strong>FURB</strong>",
-                    textoAcao: "Simulados em breve",
-                    liberado: false,
+                    status: "Pós-Edital",
+                    classeStatus: "status-pos",
+                    detalhesHtml: "Banca: <strong>FURB</strong> • Prova: <strong>28/02/2027</strong>",
+                    textoAcao: "Ver Raio-X e 5 Blocos do Simulado →",
+                    liberado: true,
+                    corBordaMenu: "var(--cor-ouro)",
+                    tituloMenu: "1º Simulado Pós-Edital GM Balneário Camboriú (Banca FURB) | 5 Blocos • 50 Questões<span style=\"display:block;margin-top:6px;font-size:11.5px;font-weight:600;color:#cbd5e1;text-transform:none;letter-spacing:0.2px;line-height:1.45;text-shadow:none;\">Prova: 28/02/2027 • 10,00 pontos (mínimo 6,00) • <strong style=\"color:#ffffff;\">100% do Anexo II mapeado</strong></span>",
                     fundo: "img/fundos/balneario-camboriu.png",
                     altFundo: "Balneário Camboriú - Praia Central",
                     classeFundo: "",
                     brasao: "img/brasoes/gm-balneario-camboriu.png",
                     altBrasao: "Brasão Guarda Municipal de Balneário Camboriú",
                     classeBrasao: "ajuste-bc",
-                    blocos: []
+                    mapeamentoAnalitico: {
+                        titulo: "Raio-X Analítico do Edital GM Balneário Camboriú (FURB)",
+                        subtitulo: "Confira a distribuição oficial das 50 questões (10,00 pontos) e onde cada item do Anexo II entra no simulado",
+                        rodape: "Base oficial: Edital nº 001/2026 (Prefeitura de Balneário Camboriú, banca FURB). Prova objetiva em 28/02/2027 com 50 questões de 5 alternativas, nota máxima 10,00 e corte mínimo de 6,00 pontos.",
+                        materias: [
+                            {
+                                bloco: "basicas",
+                                modulo: "Bloco 1 • Língua Portuguesa",
+                                disciplina: "Língua Portuguesa",
+                                peso: "10 questões (Q01 a Q10) • 0,10 cada • 1,00 pt",
+                                topicos: "Compreensão, análise e interpretação de textos; gêneros textuais (função e uso social) e tipos textuais; funções e figuras de linguagem; coesão textual e sentidos construídos no texto; ortografia, pontuação, acentuação gráfica e uso dos porquês; estrutura e formação de palavras (derivação e composição); as 10 classes gramaticais e emprego dos tempos verbais; colocação pronominal, regência nominal e verbal, crase e concordância; análise sintática do período simples e composto (coordenação, subordinação e valores semânticos); sentido denotativo e conotativo e significação das palavras (sinônimos, antônimos, hipônimos e hiperônimos).",
+                                simulado: "Bloco 1 do 1º Simulado Gratuito (Q01 a Q10) • Em breve",
+                                liberado: false
+                            },
+                            {
+                                bloco: "basicas",
+                                modulo: "Bloco 2 • Conhecimentos Gerais",
+                                disciplina: "Conhecimentos Gerais",
+                                peso: "05 questões (Q11 a Q15) • 0,15 cada • 0,75 pt",
+                                topicos: "Aspectos históricos, geográficos, sociais, culturais, políticos e econômicos do Brasil, de Santa Catarina e de Balneário Camboriú; formação territorial, população, identidade regional, patrimônio histórico-cultural, desenvolvimento urbano, atividades produtivas, meio ambiente, sustentabilidade e qualidade de vida; organização político-administrativa, cidadania, direitos sociais, participação social, políticas públicas e serviços públicos; atualidades locais, regionais, nacionais e internacionais (sociedade, economia, educação, saúde, segurança, ciência, tecnologia, inovação, cultura, comunicação, mídias digitais e mundo do trabalho).",
+                                simulado: "Bloco 2 do 1º Simulado Gratuito (Q11 a Q15) • Em breve",
+                                liberado: false
+                            },
+                            {
+                                bloco: "basicas",
+                                modulo: "Bloco 3 • Legislação",
+                                disciplina: "Legislação Municipal e Federal",
+                                peso: "10 questões (Q16 a Q25) • 0,20 cada • 2,00 pts",
+                                topicos: "Lei Orgânica do Município de Balneário Camboriú (03/04/1990 e alterações); Lei Municipal nº 3.029/2009 (Secretaria de Segurança e Defesa Social) e Estatuto da Guarda Municipal (Anexo C, redação da LC Municipal nº 104/2024); Estatuto Geral das Guardas Municipais (Lei Federal nº 13.022/2014); Estatuto da Criança e do Adolescente (Lei Federal nº 8.069/1990); Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003); e Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015).",
+                                simulado: "Bloco 3 do 1º Simulado Gratuito (Q16 a Q25) • Em breve",
+                                liberado: false
+                            },
+                            {
+                                bloco: "especificas",
+                                modulo: "Bloco 4 • Específicas I",
+                                disciplina: "Direito Administrativo",
+                                peso: "05 questões (Q26 a Q30) • 0,25 cada • 1,25 pt",
+                                topicos: "Estado, Governo e Administração Pública (conceitos e princípios); atos administrativos (conceito, requisitos, atributos, espécies, anulação e revogação); poderes da Administração Pública; serviços públicos; bens públicos; processo administrativo disciplinar (PAD); e improbidade administrativa.",
+                                simulado: "Bloco 4 do 1º Simulado Gratuito (Q26 a Q30) • Em breve",
+                                liberado: false
+                            },
+                            {
+                                bloco: "especificas",
+                                modulo: "Bloco 4 • Específicas I",
+                                disciplina: "Direito Constitucional",
+                                peso: "05 questões (Q31 a Q35) • 0,25 cada • 1,25 pt",
+                                topicos: "Princípios fundamentais; direitos e garantias fundamentais; organização do Estado; Administração Pública na Constituição; Poderes Legislativo e Executivo; e segurança pública (art. 144 da Constituição Federal).",
+                                simulado: "Bloco 4 do 1º Simulado Gratuito (Q31 a Q35) • Em breve",
+                                liberado: false
+                            },
+                            {
+                                bloco: "especificas",
+                                modulo: "Bloco 5 • Específicas II",
+                                disciplina: "Direito Penal",
+                                peso: "05 questões (Q36 a Q40) • 0,25 cada • 1,25 pt",
+                                topicos: "Aplicação da lei penal; crime e imputabilidade penal; crimes contra a pessoa, contra a honra, contra o patrimônio, contra a Administração Pública e contra o Estado Democrático de Direito.",
+                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q36 a Q40) • Em breve",
+                                liberado: false
+                            },
+                            {
+                                bloco: "especificas",
+                                modulo: "Bloco 5 • Específicas II",
+                                disciplina: "Direito Processual Penal",
+                                peso: "04 questões (Q41 a Q44) • 0,25 cada • 1,00 pt",
+                                topicos: "Inquérito policial; prisão em flagrante; e busca pessoal (requisitos e limites legais).",
+                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q41 a Q44) • Em breve",
+                                liberado: false
+                            },
+                            {
+                                bloco: "especificas",
+                                modulo: "Bloco 5 • Específicas II",
+                                disciplina: "Atuação da Guarda Municipal, Direitos Humanos e Ética",
+                                peso: "06 questões (Q45 a Q50) • 0,25 cada • 1,50 pt",
+                                topicos: "Competências e atribuições das Guardas Municipais; proteção de bens, serviços e instalações municipais; segurança pública e prevenção da violência; patrulhamento preventivo e comunitário; direitos humanos e cidadania; uso proporcional da força; procedimentos de abordagem e mediação de conflitos; atuação integrada com os órgãos de segurança pública; conhecimentos pertinentes à área de atuação; relações humanas no trabalho e ética profissional no serviço público.",
+                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q45 a Q50) • Em breve",
+                                liberado: false
+                            }
+                        ]
+                    },
+                    blocos: [
+                        {
+                            titulo: "Bloco 1: Língua Portuguesa (Q01 a Q10 • 0,10 cada • 1,00 pt)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Bloco 2: Conhecimentos Gerais (Q11 a Q15 • 0,15 cada • 0,75 pt)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Bloco 3: Legislação Municipal e Federal (Q16 a Q25 • 0,20 cada • 2,00 pts)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Bloco 4: Conhecimentos Específicos I • Adm. e Const. (Q26 a Q35 • 0,25 cada • 2,50 pts)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Bloco 5: Conhecimentos Específicos II • Penal, PP e Atuação GM (Q36 a Q50 • 0,25 cada • 3,75 pts)",
+                            emBreve: true
+                        },
+                        {
+                            separador: true,
+                            titulo: "Série Pós-Edital Premium • Mais 5 Simulados Inéditos até a Prova (Padrão FURB)"
+                        },
+                        {
+                            titulo: "2º Simulado Completo GM Balneário Camboriú (50 Questões • FURB)",
+                            premium: true
+                        },
+                        {
+                            titulo: "3º Simulado Completo GM Balneário Camboriú (50 Questões • FURB)",
+                            premium: true
+                        },
+                        {
+                            titulo: "4º Simulado Completo GM Balneário Camboriú (50 Questões • FURB)",
+                            premium: true
+                        },
+                        {
+                            titulo: "5º Simulado Completo GM Balneário Camboriú (50 Questões • FURB)",
+                            premium: true
+                        },
+                        {
+                            titulo: "6º Simulado Completo GM Balneário Camboriú • Revisão Final (50 Questões)",
+                            premium: true
+                        }
+                    ]
                 },
                 {
                     id: "gcm-florianopolis",
