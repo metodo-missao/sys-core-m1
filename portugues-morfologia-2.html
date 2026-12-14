@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método Missão • Língua Portuguesa: Morfologia II (Verbos, Advérbios, Preposições e Conjunções)</title>
+
+    <style>
+        /* ==========================================
+           1. PROTOCOLO RED TEAM - PROTEÇÃO CSS
+           ========================================== */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        body,
+        .questao-bloco,
+        .opcao,
+        .questao-texto-bloco,
+        .feedback-box,
+        .mini-aula-bloco {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /* ==========================================
+           2. ESTILOS GERAIS E MARCA D'ÁGUA
+           ========================================== */
+        body {
+            background-color: #02112e;
+            color: #ffffff;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.05)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .topo-marca {
+            border-bottom: 2px solid #ffca28;
+            padding-bottom: 18px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .marca-sequencial {
+            font-size: 1.65rem;
+            font-weight: 900;
+        }
+
+        .ouro {
+            color: #ffca28;
+        }
+
+        .subtitulo {
+            font-size: 1.15rem;
+            color: #a5b1c2;
+            margin-left: 12px;
+            border-left: 2px solid #415a77;
+            padding-left: 12px;
+        }
+
+        .btn-voltar-topo {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-voltar-topo:hover {
+            border-color: #ffca28;
+            color: #ffca28;
+        }
+
+        .questao-bloco,
+        .mini-aula-bloco {
+            background-color: #031842;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border: 1px solid #0b2c6e;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .questao-bloco::before,
+        .mini-aula-bloco::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.10)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .conteudo-aula,
+        .questao-texto-bloco,
+        .opcoes-container,
+        .btn-verificar,
+        .feedback-box {
+            position: relative;
+            z-index: 1;
+        }
+
+        .questao-texto-bloco {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .questao-titulo-inline {
+            color: #ffca28;
+            font-weight: 700;
+        }
+
+        .opcoes-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .opcao {
+            display: flex;
+            align-items: center;
+            padding: 14px 18px;
+            border-radius: 8px;
+            background-color: #02112e;
+            border: 1px solid #0b2c6e;
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+        .opcao input {
+            margin-right: 15px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .opcao.riscada {
+            text-decoration: line-through;
+            opacity: 0.4;
+            background-color: #010a1b !important;
+            border-color: #0b2c6e !important;
+        }
+
+        .btn-tesoura {
+            background: transparent;
+            border: 1px solid #0b2c6e;
+            color: #ffca28;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .btn-tesoura:hover {
+            background-color: #0b2c6e;
+        }
+
+        .btn-verificar {
+            background-color: #ffca28;
+            color: #02112e;
+            border: none;
+            padding: 12px 24px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .feedback-box {
+            display: none;
+            background-color: #02112e;
+            border-left: 5px solid #2ecc71;
+            padding: 25px;
+            margin-top: 25px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .feedback-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .feedback-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .gabarito-letra {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+
+        .status-alerta {
+            font-size: 1.1rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .status-acertou {
+            color: #2ecc71;
+        }
+
+        .status-errou {
+            color: #ff4d4d;
+        }
+
+        .travado {
+            pointer-events: none;
+            opacity: 0.85;
+        }
+
+        .assinatura-suave {
+            display: block;
+            text-align: right;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.12);
+            margin-top: -10px;
+            margin-bottom: 20px;
+            padding-right: 5px;
+            pointer-events: none;
+        }
+
+        .footer-institucional {
+            margin-top: 40px;
+            font-size: 11px;
+            color: #8a99ad;
+            text-align: center;
+            letter-spacing: 0.5px;
+            padding-bottom: 20px;
+            width: 100%;
+            line-height: 1.6;
+        }
+
+        #alerta-protecao {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(3, 24, 66, 0.98);
+            z-index: 999999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .alerta-caixa {
+            background-color: #02112e;
+            border: 2px solid #ffca28;
+            padding: 40px;
+            border-radius: 8px;
+            max-width: 400px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+        }
+
+        .alerta-caixa h2 {
+            color: #ffca28;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .alerta-caixa p {
+            color: #ffffff;
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-fechar-alerta {
+            background-color: #ffca28;
+            color: #031842;
+            border: none;
+            padding: 10px 25px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================
+           ESTILOS DA MINI-AULA ESTRUTURADA
+           ========================================== */
+        .aula-tag-topo {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #ffca28;
+            background: rgba(255, 202, 40, 0.12);
+            border: 1px solid rgba(255, 202, 40, 0.35);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .aula-secao-titulo {
+            color: #ffca28;
+            font-size: 1.02rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin: 22px 0 10px 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.25);
+        }
+
+        .aula-card-destaque {
+            background: rgba(2, 17, 46, 0.82);
+            border: 1px solid #0b2c6e;
+            border-left: 4px solid #ffca28;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin: 12px 0 16px 0;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .aula-grid-preambulo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .aula-mini-card {
+            background: rgba(2, 17, 46, 0.78);
+            border: 1px solid #0b2c6e;
+            border-radius: 8px;
+            padding: 13px 15px;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+        }
+
+        .aula-mini-card strong.card-label {
+            display: block;
+            color: #ffca28;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 5px;
+        }
+
+        .aula-tabela-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 12px 0 16px 0;
+            border-radius: 8px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .aula-tabela {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(2, 17, 46, 0.85);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .aula-tabela th {
+            background: rgba(255, 202, 40, 0.14);
+            color: #ffca28;
+            text-align: left;
+            padding: 10px 12px;
+            font-weight: 800;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.3);
+        }
+
+        .aula-tabela td {
+            padding: 10px 12px;
+            color: #e2e8f0;
+            border-bottom: 1px solid rgba(11, 44, 110, 0.8);
+            vertical-align: top;
+        }
+
+        .aula-tabela tr:last-child td {
+            border-bottom: none;
+        }
+
+        .aula-radar {
+            background: rgba(46, 204, 113, 0.08);
+            border: 1px solid rgba(46, 204, 113, 0.35);
+            border-left: 4px solid #2ecc71;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-top: 18px;
+            font-size: 0.93rem;
+            line-height: 1.58;
+            color: #e2e8f0;
+        }
+
+        .aula-radar-titulo {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .aula-radar ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .aula-radar li {
+            margin-bottom: 6px;
+        }
+
+        .aula-radar li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            .aula-grid-preambulo {
+                grid-template-columns: 1fr;
+            }
+            .aula-tabela {
+                font-size: 0.84rem;
+            }
+            .aula-tabela th, .aula-tabela td {
+                padding: 8px 9px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="topo-marca">
+            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">LÍNGUA PORTUGUESA • MORFOLOGIA II</span></div>
+            <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
+        </div>
+
+        <!-- ESPAÇO 1: MINI-AULA ESTRUTURADA -->
+        <div class="mini-aula-bloco" style="line-height: 1.65;">
+            <div class="conteudo-aula">
+                <span class="aula-tag-topo">Resumo de Aula • Carreiras Policiais</span>
+                <h2 style="color: #ffca28; font-size: 1.38rem; margin-top: 0; margin-bottom: 12px; font-weight: 800;">
+                    MORFOLOGIA II: VERBOS, ADVÉRBIOS, PREPOSIÇÕES E CONJUNÇÕES
+                </h2>
+
+                <div class="aula-card-destaque">
+                    <strong style="color: #ffca28;">O que as bancas cobram nesta aula:</strong> enquanto a Morfologia I concentra as classes nominais, a Morfologia II reúne as palavras que indicam ação ou estado (<strong>verbos</strong>), circunstância (<strong>advérbios</strong>) e ligação entre termos ou orações (<strong>preposições</strong> e <strong>conjunções</strong>). Em provas policiais, a cobrança recai sobre conjugação de verbos derivados, correlação de tempos, emprego de particípios, valor das preposições e substituição de conjunções sem alteração de sentido.
+                </div>
+
+                <h3 class="aula-secao-titulo">1. As 4 Classes na Prática</h3>
+                <div class="aula-grid-preambulo">
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Verbos • Irregulares e Derivados</strong>
+                        Derivados acompanham o verbo primitivo: <strong>intervir, convir</strong> e <strong>advir</strong> seguem <em>vir</em> (<em>interveio, quando convier</em>); <strong>manter, deter, reter</strong> e <strong>obter</strong> seguem <em>ter</em> (<em>manteve, se obtiverem</em>); <strong>prever</strong> e <strong>rever</strong> seguem <em>ver</em> (<em>previu, se revirem</em>), mas <strong>prover</strong> é regular no pretérito perfeito (<em>proveu, proveram</em>). <strong>Reaver</strong> segue <em>haver</em> apenas nas formas com <strong>v</strong> (<em>reouve, reaverá</em>). <strong>Requerer</strong> faz <em>eu requeiro, ele requereu</em>. Em <em>mediar, ansiar, remediar, incendiar</em> e <em>odiar</em>, usa-se <strong>-ei-</strong> nas formas rizotônicas (<em>medeia, incendeiam</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Verbos • Tempos, Modos e Correlação</strong>
+                        O <strong>pretérito perfeito</strong> indica fato encerrado (<em>notificou</em>); o <strong>imperfeito</strong> indica ação contínua ou habitual no passado (<em>patrulhavam</em>); o <strong>mais-que-perfeito</strong> marca um passado anterior a outro passado (<em>havia apagado = apagara</em>). Na correlação verbal, o <strong>imperfeito do subjuntivo</strong> combina com o <strong>futuro do pretérito</strong> (<em>se chegasse, evitaria</em>), o <strong>mais-que-perfeito do subjuntivo</strong> com o <strong>futuro do pretérito composto</strong> (<em>se tivesse chegado, teria evitado</em>) e o <strong>futuro do subjuntivo</strong> com o <strong>futuro do presente</strong> (<em>quando chegar, faremos</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Verbos • Vozes e Particípios</strong>
+                        Na <strong>voz passiva analítica</strong> (<em>foram apreendidos</em>), o auxiliar <em>ser</em> conserva o tempo verbal da ativa; na <strong>passiva sintética</strong> (<em>apreenderam-se os documentos</em>), há verbo transitivo direto + <em>se</em> (com verbo transitivo indireto, o <em>se</em> indetermina o sujeito e não forma passiva). Nos verbos abundantes, emprega-se o particípio <strong>regular</strong> com <em>ter/haver</em> (<em>tinha aceitado, havia acendido</em>) e o <strong>irregular</strong> com <em>ser/estar</em> (<em>foi aceito, estava aceso</em>). Atenção: <em>chegar, trazer</em> e <em>abrir</em> têm forma única (<em>chegado, trazido, aberto</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Advérbios • Invariabilidade e Emprego</strong>
+                        Advérbios não flexionam em gênero nem em número: <strong>menos</strong> (nunca "menas"), <strong>bastante</strong> antes de adjetivo (<em>bastante seguros</em>) e <strong>caro</strong> ligado a verbo (<em>saíram caro</em>). Antes de particípio, a norma culta pede <strong>mais bem</strong> e <strong>mais mal</strong> (<em>salas mais bem iluminadas</em>, e não "melhor iluminadas"). Em dois advérbios terminados em <em>-mente</em> coordenados, o sufixo permanece apenas no último (<em>calma e firmemente</em>). Diferencie <strong>onde</strong> (lugar fixo) de <strong>aonde</strong> (movimento ou destino).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Preposições • Sentido e Contração</strong>
+                        As preposições estabelecem relações como <strong>causa</strong> (<em>morreu de asfixia</em>), <strong>instrumento</strong> (<em>feriu-se com a lâmina</em>), <strong>modo</strong> (<em>saiu às pressas</em>), <strong>finalidade</strong> (<em>correu para escapar</em>) e <strong>matéria</strong> (<em>grade de ferro</em>). Não se contrai preposição com artigo quando o substantivo seguinte é <strong>sujeito de infinitivo</strong> (<em>antes de o juiz decidir</em>, <em>apesar de o réu insistir</em>). Diferencie <strong>sob</strong> (subordinação) de <strong>sobre</strong> (assunto), <strong>a fim de</strong> (finalidade) de <strong>afim</strong> (semelhante) e <strong>há cerca de</strong> (tempo passado) de <strong>acerca de</strong> (assunto).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Conjunções • Coordenação e Subordinação</strong>
+                        <strong>Pois</strong> antes do verbo é explicativo (<em>porque</em>); depois do verbo e entre vírgulas, é conclusivo (<em>portanto</em>). O <strong>e</strong> assume valor adversativo quando liga fatos opostos (<em>mas</em>). Nas subordinadas, <strong>conquanto</strong> e <strong>posto que</strong> indicam concessão (<em>embora</em>); <strong>porquanto</strong> indica causa (<em>visto que</em>); <strong>contanto que</strong> indica condição (<em>desde que</em>); <strong>à medida que</strong> indica proporção, enquanto <strong>na medida em que</strong> indica causa; <strong>tão... que</strong> marca consequência.
+                    </div>
+                </div>
+
+                <h3 class="aula-secao-titulo">2. Quadro Comparativo de Regras em Prova</h3>
+                <div class="aula-tabela-wrap">
+                    <table class="aula-tabela">
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Tópico</th>
+                                <th style="width: 44%;">Forma Correta na Norma Padrão</th>
+                                <th style="width: 32%;">Erro Frequente em Prova</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Derivados de ter, vir, ver e haver</strong></td>
+                                <td><strong>Se convier</strong> (<em>convir</em>), <strong>se retiverem</strong> (<em>reter</em>), <strong>reouve / reaverá</strong> (<em>reaver</em>), <strong>proveu</strong> (<em>prover</em>), <strong>requereu</strong> (<em>requerer</em>), <strong>medeia</strong> (<em>mediar</em>).</td>
+                                <td>Usar <em>se convir</em>, <em>se reterem</em>, <em>reaveu</em>, <em>proviu</em>, <em>requiseu</em> ou <em>media</em>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Particípios e auxiliares</strong></td>
+                                <td>Com <em>ter/haver</em>: <strong>tinha aceitado</strong>, <strong>havia elegido</strong>, <strong>tinha trazido</strong>, <strong>havia chegado</strong>. Com <em>ser/estar</em>: <strong>foi eleito</strong>, <strong>foi aceito</strong>, <strong>estava aberto</strong>.</td>
+                                <td>Escrever <em>tinha chego</em>, <em>tinha trago</em>, <em>havia abrido</em> ou <em>foi elegido / prendido</em>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Advérbios e particípio</strong></td>
+                                <td><strong>Menos ocorrências</strong>, <strong>bastante alertas</strong>, <strong>saíram caro</strong>, <strong>mais bem equipados</strong>, <strong>clara e objetivamente</strong>.</td>
+                                <td>Escrever <em>menas ocorrências</em>, <em>bastantes alertas</em>, <em>saíram caras</em> ou <em>melhor equipados</em>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Contração antes de sujeito</strong></td>
+                                <td><strong>Antes de o juiz decidir</strong>, <strong>apesar de o réu negar</strong>, <strong>o fato de o laudo atrasar</strong>.</td>
+                                <td>Contrair preposição e artigo do sujeito do infinitivo (<em>antes do juiz decidir</em>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Conectivos parecidos</strong></td>
+                                <td><strong>Conquanto</strong> = embora (concessão); <strong>contanto que</strong> = desde que (condição); <strong>porquanto</strong> = porque (causa); <strong>à medida que</strong> = proporção; <strong>na medida em que</strong> = causa.</td>
+                                <td>Trocar <em>conquanto</em> por <em>enquanto</em> ou <em>contanto que</em>; usar <em>na medida em que</em> com valor proporcional.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="aula-radar">
+                    <div class="aula-radar-titulo">🎯 Radar de Prova • 4 Pontos Essenciais de Morfologia II</div>
+                    <ul>
+                        <li><strong>Posição da conjunção "pois":</strong> antes do verbo, introduz explicação ou causa (<em>fechem o perímetro, pois há risco de fuga</em>); deslocada após o verbo e entre vírgulas, equivale a <em>portanto</em> (<em>cabe, pois, instaurar o inquérito</em>).</li>
+                        <li><strong>Sujeito de infinitivo não contrai:</strong> sempre que o substantivo após <em>de</em> ou <em>em</em> for o sujeito do verbo no infinitivo, mantenha preposição e artigo separados (<em>antes de o oficial assinar</em>).</li>
+                        <li><strong>Atenção ao "se" e ao "como":</strong> quando <em>se</em> introduz o complemento de um verbo (<em>apurou se a câmera funcionava</em>), é <strong>conjunção integrante</strong>, e não condicional. Já <em>como</em> no início do período indicando motivo (<em>como faltou luz, a audiência foi adiada</em>) tem valor <strong>causal</strong>.</li>
+                        <li><strong>"Mal" como conjunção temporal:</strong> no início da oração, quando equivale a <em>logo que / assim que</em> (<em>mal o alarme disparou, o vigilante trancou o portão</em>), <strong>mal</strong> atua como <strong>conjunção temporal</strong>, e não advérbio de modo.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- O motor injetará dinamicamente todos os blocos de questões aqui -->
+        <div id="simulador-container"></div>
+
+        <!-- Rodapé Institucional -->
+        <footer class="footer-institucional">
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
+        </footer>
+    </div>
+
+    <!-- TELA DE ALERTA PROFISSIONAL HTML -->
+    <div id="alerta-protecao">
+        <div class="alerta-caixa">
+            <h2>⚠️ Ação Bloqueada</h2>
+            <p>O conteúdo deste simulador é exclusivo e protegido por direitos autorais.</p>
+            <button class="btn-fechar-alerta" onclick="fecharAlerta()">Entendido</button>
+        </div>
+    </div>
+
+    <!-- SCRIPTS DO SISTEMA -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-init.js"></script>
+    <script src="motor-simulador.js"></script>
+    <script>
+        const QUESTOES = [
+            {
+                        "numero": 1,
+                        "enunciado": "Assinale a alternativa em que todas as formas verbais estão conjugadas conforme a norma padrão da língua portuguesa:",
+                        "alternativas": [
+                                    "Quando o sargento intervir na discussão, a equipe manterá o isolamento e reaverá os celulares furtados na praça.",
+                                    "Se os agentes detiverem o suspeito na barreira, a chefia proverá o setor de viaturas; o perito requereu o laudo.",
+                                    "Caso o comandante propor a nova escala, os guardas se conterão no pátio e o escrivão reaveu os autos extraviados.",
+                                    "Assim que o inspetor ver a gravação da câmera, a corregedoria interviu no caso e o delegado proviu o cargo vago.",
+                                    "Se a guarnição manter o cerco durante a madrugada, o suspeito não se absterá de falar e o perito requiseu a prova."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p><strong>Correta (B):</strong> <em>detiverem</em> segue <em>ter</em> no futuro do subjuntivo, <em>proverá</em> é regular no futuro do presente e <em>requereu</em> é o pretérito perfeito correto de <em>requerer</em>.</p><p><strong>Erros:</strong> (A) usa <em>intervir</em> (correto: <em>intervier</em>); (C) erra <em>caso propor</em> (<em>proponha</em>) e <em>reaveu</em> (<em>reouve</em>); (D) erra <em>ver</em> (<em>vir</em>), <em>interviu</em> (<em>interveio</em>) e <em>proviu</em> (<em>proveu</em>); (E) erra <em>manter</em> (<em>mantiver</em>) e <em>requiseu</em> (<em>requereu</em>).</p>"
+            },
+            {
+                        "numero": 2,
+                        "enunciado": "Leia o trecho de um relatório de diligência: \"Quando a viatura chegou ao galpão, os suspeitos já haviam rompido o cadeado; se o vigia acionasse o botão de pânico mais cedo, a equipe impediria a fuga.\" Quanto aos tempos, modos e à correlação verbal, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "\"Haviam rompido\" indica ação simultânea à chegada da viatura e pode ser trocado por \"rompiam\" sem alterar o sentido temporal.",
+                                    "\"Acionasse\" está no futuro do subjuntivo e exige a troca de \"impediria\" por \"impedirá\" para ajustar a correlação dos tempos.",
+                                    "\"Chegou\" expressa ação habitual no passado, razão pela qual se equivale semanticamente à forma \"chegava\" nesse contexto.",
+                                    "\"Haviam rompido\" marca passado anterior a \"chegou\", e \"acionasse\" combina com \"impediria\" na correlação verbal normativa.",
+                                    "\"Impediria\" indica fato concluído no passado, podendo ser substituído por \"impediu\" sem prejuízo da hipótese formulada."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p><strong>Correta (D):</strong> <em>haviam rompido</em> é pretérito mais-que-perfeito composto (passado anterior a <em>chegou</em>), e <em>acionasse</em> (imperfeito do subjuntivo) correlaciona-se corretamente com <em>impediria</em> (futuro do pretérito).</p><p><strong>Erros:</strong> (A) confunde anterioridade com simultaneidade; (B) chama <em>acionasse</em> de futuro do subjuntivo; (C) atribui valor habitual ao pretérito perfeito <em>chegou</em>; (E) trata <em>impediria</em> como fato concluído.</p>"
+            },
+            {
+                        "numero": 3,
+                        "enunciado": "Analise as frases a seguir quanto às vozes verbais e à função da partícula \"se\":<br><br>I. \"Os peritos recolheram os estojos de munição no corredor.\"<br>II. \"Recolheram-se os estojos de munição no corredor.\"<br>III. \"Precisa-se de testemunhas presenciais para o inquérito.\"<br><br>Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "I está na voz ativa; II está na voz passiva sintética com sujeito paciente; III tem sujeito indeterminado e não admite passiva.",
+                                    "I está na voz ativa; II e III estão na voz passiva sintética, pois ambas trazem o pronome \"se\" ligado a verbos na terceira pessoa.",
+                                    "Ao passar I para a passiva analítica, obtém-se \"Os estojos de munição são recolhidos\", mantendo o tempo verbal original do relato.",
+                                    "Em II, o termo \"os estojos de munição\" atua como objeto direto do verbo, motivo pelo qual o verbo deveria ficar no singular.",
+                                    "Em III, \"de testemunhas presenciais\" funciona como sujeito paciente, o que torna obrigatória a flexão \"Precisam-se\" na norma."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p><strong>Correta (A):</strong> I tem sujeito agente (voz ativa); II tem verbo transitivo direto + <em>se</em> apassivador com sujeito paciente (<em>os estojos</em>); III tem verbo transitivo indireto + <em>se</em> indeterminador do sujeito, sem voz passiva.</p><p><strong>Erros:</strong> (B) classifica III como passiva sintética; (C) muda o tempo verbal para o presente (correto: <em>foram recolhidos</em>); (D) chama o sujeito paciente de objeto direto; (E) flexiona verbo com objeto indireto.</p>"
+            },
+            {
+                        "numero": 4,
+                        "enunciado": "Assinale a alternativa em que todos os particípios estão empregados conforme a norma padrão da língua portuguesa:",
+                        "alternativas": [
+                                    "O escrivão tinha entregue o mandado ao oficial, mas o suspeito já havia sido prendido pela patrulha no bairro vizinho.",
+                                    "A equipe havia pagado a taxa do guincho antes de o veículo ser guinchado, e o relatório já estava escrevido na mesa.",
+                                    "O delegado tinha prendido o infrator em flagrante, porém o processo acabou sendo extinguido por decisão do magistrado.",
+                                    "Os agentes haviam ganho o elogio funcional no mês passado, e a ocorrência foi imediatamente imprimida no sistema local.",
+                                    "O perito havia entregado o laudo no prazo, o suspeito foi preso na rodovia e o foco de incêndio já estava extinto."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p><strong>Correta (E):</strong> com <em>haver</em> usa-se o particípio regular (<em>havia entregado</em>); com <em>ser</em> e <em>estar</em> empregam-se os particípios irregulares (<em>foi preso</em>, <em>estava extinto</em>).</p><p><strong>Erros:</strong> (A) usa <em>tinha entregue</em> e <em>havia sido prendido</em> (correto: <em>preso</em>); (B) usa <em>escrevido</em> (<em>escrito</em>); (C) usa <em>sendo extinguido</em> (<em>extinto</em>); (D) usa <em>haviam ganho</em> e <em>foi imprimida</em> (<em>impressa</em>).</p>"
+            },
+            {
+                        "numero": 5,
+                        "enunciado": "Quanto ao emprego e à invariabilidade dos advérbios na norma culta da língua portuguesa, assinale a alternativa inteiramente correta:",
+                        "alternativas": [
+                                    "A delegacia registrou menas ocorrências neste plantão, porque os agentes estavam bastantes atentos às câmeras da avenida.",
+                                    "Os coletes novos custaram baratos para o município, mas as equipes parecem melhor preparadas para o patrulhamento noturno.",
+                                    "As viaturas estão mais bem revisadas neste semestre, e o perito analisou a cena do crime calma e metodicamente no local.",
+                                    "O suspeito não revelou aonde morava atualmente, embora tenha caminhado rápida e silenciosamente até o portão dos fundos.",
+                                    "As testemunhas ficaram bastantes nervosas na oitiva, pois os advogados foram melhor informados sobre o teor do despacho."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p><strong>Correta (C):</strong> antes de particípio usa-se <em>mais bem</em> (<em>mais bem revisadas</em>), e em advérbios coordenados em <em>-mente</em> o sufixo vai apenas no último (<em>calma e metodicamente</em>).</p><p><strong>Erros:</strong> (A) erra <em>menas</em> (<em>menos</em>) e <em>bastantes atentos</em> (<em>bastante</em>); (B) erra <em>custaram baratos</em> (<em>barato</em>) e <em>melhor preparadas</em>; (D) usa <em>aonde</em> com verbo estático (<em>onde morava</em>); (E) erra <em>bastantes nervosas</em> e <em>melhor informados</em>.</p>"
+            },
+            {
+                        "numero": 6,
+                        "enunciado": "Leia o trecho de um boletim de ocorrência: \"O invasor forçou a porta com uma alavanca, fugiu em silêncio e deixou junto ao muro uma caixa de madeira para esconder as ferramentas.\" Os valores semânticos das preposições \"com\", \"em\", \"de\" e \"para\", nessa ordem, são:",
+                        "alternativas": [
+                                    "instrumento, modo, matéria e finalidade.",
+                                    "companhia, lugar, origem e consequência.",
+                                    "instrumento, tempo, posse e conformidade.",
+                                    "modo, instrumento, matéria e destinação.",
+                                    "meio, lugar, causa e direção geográfica."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p><strong>Correta (A):</strong> <em>com uma alavanca</em> indica instrumento, <em>em silêncio</em> expressa modo, <em>de madeira</em> especifica matéria e <em>para esconder</em> marca finalidade.</p><p><strong>Erros:</strong> (B) troca os quatro valores por companhia, lugar, origem e consequência; (C) erra modo, matéria e finalidade; (D) inverte instrumento com modo e troca finalidade; (E) classifica <em>em</em> como lugar e <em>de</em> como causa.</p>"
+            },
+            {
+                        "numero": 7,
+                        "enunciado": "Assinale a alternativa inteiramente correta quanto à contração de preposições e ao emprego de \"sob\", \"sobre\", \"a fim de\", \"afim\", \"acerca de\" e \"há cerca de\":",
+                        "alternativas": [
+                                    "Antes do delegado encerrar a oitiva, o escrivão juntou documentos afim de esclarecer dúvidas sobre o horário do furto.",
+                                    "Apesar do suspeito negar a autoria, a guarnição colheu provas há cerca de o trajeto seguido pela motocicleta na fuga.",
+                                    "O fato da viatura chegar atrasada impediu o flagrante, embora a equipe atuasse sobre o comando direto do capitão.",
+                                    "Antes de o delegado assinar o termo, o perito falou acerca do laudo, a fim de afastar dúvidas sobre a perícia feita.",
+                                    "O agente redigiu a nota acerca de duas horas, sob o argumento de que o suspeito tinha perfil afim ao de outro caso."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p><strong>Correta (D):</strong> não se contrai preposição com o artigo do sujeito do infinitivo (<em>antes de o delegado assinar</em>); <em>acerca do</em> indica assunto, <em>a fim de</em> marca finalidade e <em>sobre</em> indica tema.</p><p><strong>Erros:</strong> (A) contrai <em>antes do delegado</em> e usa <em>afim de</em>; (B) contrai <em>apesar do suspeito</em> e usa <em>há cerca de</em> por <em>acerca de</em>; (C) contrai <em>da viatura</em> e usa <em>sobre o comando</em> (<em>sob</em>); (E) usa <em>acerca de</em> para tempo passado (<em>há cerca de</em>).</p>"
+            },
+            {
+                        "numero": 8,
+                        "enunciado": "Leia dois trechos de relatórios policiais:<br><br>Trecho I: \"A equipe cercou o quarteirão, e o suspeito conseguiu escapar pelo telhado.\"<br>Trecho II: \"O prazo legal venceu ontem; deve-se, pois, arquivar o expediente.\"<br><br>Quanto ao valor das conjunções \"e\" e \"pois\" nos trechos, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "No Trecho I, \"e\" tem valor aditivo puro; no Trecho II, \"pois\" é explicativo por vir deslocado depois da locução verbal.",
+                                    "No Trecho I, \"e\" tem valor adversativo equivalente a \"mas\"; no Trecho II, \"pois\" é conclusivo equivalente a \"portanto\".",
+                                    "No Trecho I, \"e\" indica conclusão lógica; no Trecho II, \"pois\" introduz causa e pode ser trocado por \"porque\" sem ajuste.",
+                                    "No Trecho I, \"e\" exprime alternância entre fatos; no Trecho II, \"pois\" atua como advérbio de modo ligado ao verbo \"arquivar\".",
+                                    "Em ambos os trechos, as conjunções estabelecem relação de subordinação causal, ligando orações dependentes entre si."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p><strong>Correta (B):</strong> no Trecho I, <em>e</em> liga fatos contrastantes com valor adversativo (= <em>mas</em>); no Trecho II, <em>pois</em> vem deslocado após a locução verbal e entre vírgulas, assumindo valor conclusivo (= <em>portanto</em>).</p><p><strong>Erros:</strong> (A) nega o valor adversativo de <em>e</em> e chama <em>pois</em> posposto de explicativo; (C) atribui conclusão a <em>e</em> e causa a <em>pois</em>; (D) chama <em>e</em> de alternativo e <em>pois</em> de advérbio; (E) classifica conjunções coordenativas como subordinativas causais.</p>"
+            },
+            {
+                        "numero": 9,
+                        "enunciado": "Leia o trecho de um despacho correcional: \"Conquanto o servidor tenha apresentado defesa prévia, a comissão manteve a sindicância, porquanto surgiram novas provas; à medida que os depoimentos avançam, o caso fica mais claro.\" Quanto ao valor dos conectivos citados, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "\"Conquanto\" indica condição equivalente a \"contanto que\", \"porquanto\" indica concessão e \"à medida que\" indica causa.",
+                                    "\"Conquanto\" indica tempo equivalente a \"enquanto\", \"porquanto\" indica consequência e \"à medida que\" indica finalidade.",
+                                    "\"Conquanto\" indica causa equivalente a \"visto que\", \"porquanto\" indica proporção e \"à medida que\" equivale a \"na medida em que\".",
+                                    "\"Conquanto\" indica conclusão equivalente a \"portanto\", \"porquanto\" indica oposição e \"à medida que\" indica conformidade.",
+                                    "\"Conquanto\" indica concessão equivalente a \"embora\", \"porquanto\" indica causa e \"à medida que\" indica proporção."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p><strong>Correta (E):</strong> <em>conquanto</em> introduz concessão (= <em>embora</em>), <em>porquanto</em> introduz causa (= <em>porque / visto que</em>) e <em>à medida que</em> expressa proporção gradual.</p><p><strong>Erros:</strong> (A) confunde <em>conquanto</em> com condição (<em>contanto que</em>) e erra os demais; (B) confunde <em>conquanto</em> com <em>enquanto</em>; (C) troca concessão por causa e iguala <em>à medida que</em> a <em>na medida em que</em>; (D) atribui conclusão, oposição e conformidade aos conectivos.</p>"
+            },
+            {
+                        "numero": 10,
+                        "enunciado": "Analise as frases a seguir quanto à classe e ao valor dos termos \"se\", \"como\" e \"mal\":<br><br>I. \"O delegado perguntou se o vigia reconheceu o invasor.\"<br>II. \"Como a pista estava molhada, a viatura reduziu a velocidade.\"<br>III. \"Mal o portão abriu, os agentes entraram no pátio.\"<br><br>Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Em I, \"se\" é conjunção condicional; em II, \"como\" é conjunção comparativa; em III, \"mal\" é advérbio de modo.",
+                                    "Em I, \"se\" é pronome apassivador; em II, \"como\" é conjunção conformativa; em III, \"mal\" é substantivo masculino.",
+                                    "Em I, \"se\" é conjunção integrante; em II, \"como\" é conjunção causal; em III, \"mal\" é conjunção temporal.",
+                                    "Em I, \"se\" é conjunção integrante; em II, \"como\" é conjunção concessiva; em III, \"mal\" é advérbio de intensidade.",
+                                    "Em I, \"se\" é índice de indeterminação; em II, \"como\" é conjunção causal; em III, \"mal\" é adjetivo invariável."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p><strong>Correta (C):</strong> em I, <em>se</em> introduz complemento verbal (= <em>perguntou isso</em>), sendo conjunção integrante; em II, <em>como</em> anteposto indica motivo (causal); em III, <em>mal</em> equivale a <em>logo que</em> (temporal).</p><p><strong>Erros:</strong> (A) chama <em>se</em> de condicional, <em>como</em> de comparativa e <em>mal</em> de advérbio; (B) classifica <em>se</em> como apassivador e <em>mal</em> como substantivo; (D) erra <em>como</em> (concessiva) e <em>mal</em>; (E) trata <em>se</em> como indeterminador e <em>mal</em> como adjetivo.</p>"
+            },
+            {
+                        "numero": 11,
+                        "enunciado": "Assinale a alternativa em que todas as formas verbais dos verbos terminados em \"-iar\" e dos verbos defectivos respeitam a norma padrão:",
+                        "alternativas": [
+                                    "O inspetor remedia o conflito no pátio, os guardas se precavem durante a ronda e o comando manteve o plano no bairro.",
+                                    "Os agentes anseiam por reforço no turno, o perito se precavê na abordagem e a diretoria reaveu o aparelho extraviado.",
+                                    "Os chefes odeiam atrasos no plantão, a equipe se precavém contra emboscadas e o órgão aboliu a antiga ficha manual.",
+                                    "O oficial intermedia o acordo no setor, os soldados precaveram-se na saída e a secretaria reaverá os bens recolhidos.",
+                                    "A tropa anseia por novas viaturas, a equipe se precaveu na abordagem e o delegado odeia falhas na escala do plantão."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p><strong>Correta (E):</strong> <em>ansiar</em> e <em>odiar</em> recebem <em>-ei-</em> nas formas rizotônicas (<em>anseia, odeia</em>), e <em>precaver-se</em> conjuga-se normalmente no pretérito perfeito (<em>precaveu</em>).</p><p><strong>Erros:</strong> (A) erra <em>remedia</em> (<em>remedeia</em>) e <em>precavem</em> (forma inexistente no presente); (B) erra <em>precavê</em> e <em>reaveu</em> (<em>reouve</em>); (C) usa <em>precavém</em> (forma inexistente); (D) grafa <em>intermedia</em> (<em>intermedeia</em>).</p>"
+            },
+            {
+                        "numero": 12,
+                        "enunciado": "Em uma instrução operacional, um instrutor precisa redigir ordens no modo imperativo mantendo rigorosa uniformidade de tratamento conforme a norma padrão. Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Verifique o perímetro com atenção, mantenha o rádio ligado e não libere a passagem sem autorização superior.",
+                                    "Vem imediatamente ao posto de comando, traga o boletim assinado e não deixes a viatura aberta no estacionamento.",
+                                    "Faze o registro completo da ocorrência, entrega as chaves ao plantonista e não saia da sala antes da chamada.",
+                                    "Põe o colete antes do embarque, confira o carregador na bancada e não esqueças de lacrar o envelope da prova.",
+                                    "Ouça as orientações do sargento, segue o protocolo do setor e não te afastes da linha de contenção na avenida."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p><strong>Correta (A):</strong> todas as formas verbais mantêm uniformidade na 3ª pessoa do singular, correspondente a <em>você</em> (<em>verifique, mantenha, não libere</em>).</p><p><strong>Erros:</strong> (B) mistura <em>tu</em> (<em>vem, não deixes</em>) com <em>você</em> (<em>traga</em>); (C) mistura <em>tu</em> (<em>faze, entrega</em>) com <em>você</em> (<em>não saia</em>); (D) mistura <em>tu</em> (<em>põe, não esqueças</em>) com <em>você</em> (<em>confira</em>); (E) mistura <em>você</em> (<em>ouça</em>) com <em>tu</em> (<em>segue, não te afastes</em>).</p>"
+            },
+            {
+                        "numero": 13,
+                        "enunciado": "Assinale a alternativa que apresenta emprego correto da correlação verbal e do futuro do subjuntivo na norma padrão da língua portuguesa:",
+                        "alternativas": [
+                                    "Se a patrulha ver o veículo suspeito na rodovia, comunicará a central e acionará o bloqueio do trecho norte.",
+                                    "Caso o escrivão tivesse revisado os autos ontem, o corregedor evitará o arquivamento do procedimento interno.",
+                                    "Se o inspetor vir o foragido no terminal e vier logo ao posto, a equipe organizará a abordagem ainda hoje.",
+                                    "Quando o perito pôr o lacre na caixa de provas, o delegado enviaria o ofício ao juízo competente da comarca.",
+                                    "Se os agentes trouxerem a gravação original na audiência, o promotor teria pedido a prisão preventiva do réu."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p><strong>Correta (C):</strong> no futuro do subjuntivo, <em>ver</em> faz <em>vir</em> e <em>vir</em> faz <em>vier</em>, combinando com o futuro do presente <em>organizará</em>.</p><p><strong>Erros:</strong> (A) usa <em>ver</em> no lugar de <em>vir</em>; (B) quebra a correlação entre <em>tivesse revisado</em> e <em>evitará</em> (correto: <em>teria evitado</em>); (D) usa <em>pôr</em> (<em>puser</em>) e quebra a correlação com <em>enviaria</em>; (E) combina futuro do subjuntivo (<em>trouxerem</em>) com <em>teria pedido</em> (<em>pedirá</em>).</p>"
+            },
+            {
+                        "numero": 14,
+                        "enunciado": "Quanto ao emprego dos verbos impessoais e de seus auxiliares em locuções verbais na norma culta da língua portuguesa, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Devem haver câmeras ativas no estacionamento do mercado, pois faziam três dias que o alarme disparava à noite.",
+                                    "Houveram divergências entre os relatos das testemunhas, embora possam existir outros registros no posto fiscal.",
+                                    "Fazem dois meses que a corregedoria abriu o processo, mas ainda podem haver novos depoimentos nesta semana.",
+                                    "Deve haver indícios suficientes no local, embora possam existir falhas no relato colhido há duas horas.",
+                                    "Hão de haver provas técnicas no laudo pericial, visto que faziam poucas horas desde o arrombamento do cofre."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p><strong>Correta (D):</strong> <em>haver</em> no sentido de existir é impessoal e mantém o auxiliar no singular (<em>deve haver</em>), enquanto <em>existir</em> é pessoal e vai ao plural (<em>possam existir falhas</em>); <em>há duas horas</em> marca tempo decorrido.</p><p><strong>Erros:</strong> (A), (C) e (E) flexionam auxiliares de <em>haver</em> (<em>devem/podem/hão de haver</em>) e o verbo <em>fazer</em> indicando tempo (<em>faziam/fazem</em>); (B) flexiona <em>houveram</em>.</p>"
+            },
+            {
+                        "numero": 15,
+                        "enunciado": "Leia o período na voz ativa: \"A equipe de inteligência havia interceptado as mensagens criptografadas antes da operação.\" Assinale a alternativa que apresenta a transposição correta para a voz passiva analítica, mantendo o tempo e o modo verbais originais:",
+                        "alternativas": [
+                                    "As mensagens criptografadas foram interceptadas pela equipe de inteligência antes da operação.",
+                                    "As mensagens criptografadas haviam sido interceptadas pela equipe de inteligência antes da operação.",
+                                    "As mensagens criptografadas tinham sido interceptando pela equipe de inteligência antes da operação.",
+                                    "As mensagens criptografadas eram interceptadas pela equipe de inteligência antes da operação.",
+                                    "As mensagens criptografadas haveriam de ser interceptadas pela equipe de inteligência antes da operação."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p><strong>Correta (B):</strong> na ativa, <em>havia interceptado</em> está no pretérito mais-que-perfeito composto; na passiva analítica, o auxiliar <em>ser</em> assume esse mesmo tempo, formando <em>haviam sido interceptadas</em> em concordância com <em>mensagens</em>.</p><p><strong>Erros:</strong> (A) altera para o pretérito perfeito; (C) emprega gerúndio em vez de particípio; (D) muda para o imperfeito; (E) muda para o futuro do pretérito.</p>"
+            },
+            {
+                        "numero": 16,
+                        "enunciado": "Analise as frases a seguir quanto à classe gramatical e à flexão dos termos \"só\", \"bastante\", \"barato\" e \"mais mal\":<br><br>I. As agentes permaneceram sós na sala de custódia até a chegada da escolta.<br>II. O setor recebeu bastante denúncias anônimas durante o feriado prolongado.<br>III. Os equipamentos de proteção custaram baratos na licitação do último trimestre.<br>IV. Os arquivos mais mal conservados foram encaminhados ao setor de restauração.<br><br>Está correto apenas o que consta em:",
+                        "alternativas": [
+                                    "I e II.",
+                                    "II e III.",
+                                    "I, III e IV.",
+                                    "II e IV.",
+                                    "I e IV."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p><strong>Correta (E):</strong> I está certa (<em>sós</em> = sozinhas, adjetivo variável) e IV está certa (antes de particípio, a norma exige <em>mais mal</em>, e não <em>pior</em>).</p><p><strong>Erros:</strong> II erra <em>bastante denúncias</em> (antes de substantivo varia: <em>bastantes</em>) e III erra <em>custaram baratos</em> (ligado ao verbo <em>custar</em>, o advérbio é invariável: <em>custaram barato</em>), eliminando (A), (B), (C) e (D).</p>"
+            },
+            {
+                        "numero": 17,
+                        "enunciado": "Assinale a alternativa em que todas as preposições e locuções prepositivas estão empregadas conforme a norma padrão:",
+                        "alternativas": [
+                                    "Ao invés de chamar o perito de plantão, o servidor fotografou o local com o celular e depôs sob o corregedor.",
+                                    "Em vez de adiar a diligência, a equipe entrou no galpão mediante mandado e o investigado depôs perante o juiz.",
+                                    "O suspeito foi identificado através de um ofício assinado, ao invés de receber intimação enviada pelo correio.",
+                                    "Mediante a falta de viaturas no turno, o inspetor lavrou o auto perante a mesa e atuou sob o tema da portaria.",
+                                    "Em vez de avançar pela avenida, a patrulha recuou perante o muro e obteve o vídeo mediante ao pedido verbal."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p><strong>Correta (B):</strong> <em>em vez de</em> marca substituição, <em>mediante</em> significa por meio de (sem preposição <em>a</em> depois) e <em>perante</em> é usado diante de autoridade (<em>perante o juiz</em>).</p><p><strong>Erros:</strong> (A) usa <em>ao invés de</em> sem oposição e <em>sob o corregedor</em> (<em>perante</em>); (C) usa <em>através de</em> por <em>por meio de</em> e <em>ao invés de</em> sem contraste; (D) erra <em>mediante a falta</em>, <em>perante a mesa</em> e <em>sob o tema</em>; (E) erra <em>perante o muro</em> e <em>mediante ao</em>.</p>"
+            },
+            {
+                        "numero": 18,
+                        "enunciado": "Leia o trecho de um parecer administrativo: \"Posto que o laudo tenha apontado divergências na assinatura, o processo seguirá adiante, contanto que o órgão junte o documento original a fim de que o juiz forme convicção.\" Os conectivos \"posto que\", \"contanto que\" e \"a fim de que\" podem ser substituídos, mantendo o sentido original, respectivamente por:",
+                        "alternativas": [
+                                    "visto que, embora e de modo que.",
+                                    "visto que, desde que e para que.",
+                                    "embora, porquanto e de modo que.",
+                                    "ainda que, desde que e para que.",
+                                    "mesmo que, caso e visto que."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p><strong>Correta (D):</strong> <em>posto que</em> tem valor concessivo (= <em>ainda que / embora</em>), <em>contanto que</em> indica condição (= <em>desde que</em>) e <em>a fim de que</em> expressa finalidade (= <em>para que</em>).</p><p><strong>Erros:</strong> (A) e (B) trocam a concessão por causa (<em>visto que</em>), e (A) erra os outros dois termos; (C) substitui condição por causa (<em>porquanto</em>) e erra finalidade; (E) troca finalidade por causa (<em>visto que</em>).</p>"
+            },
+            {
+                        "numero": 19,
+                        "enunciado": "Leia o trecho de um relatório operacional: \"A chuva caiu tão forte que alagou o acesso ao batalhão; na medida em que o bueiro estava obstruído, o trânsito parou, conforme previra a defesa civil.\" Quanto às relações expressas por \"tão... que\", \"na medida em que\" e \"conforme\", assinale a alternativa correta:",
+                        "alternativas": [
+                                    "\"Tão... que\" indica consequência; \"na medida em que\" expressa causa; \"conforme\" marca conformidade.",
+                                    "\"Tão... que\" indica comparação; \"na medida em que\" expressa proporção; \"conforme\" marca condição.",
+                                    "\"Tão... que\" indica causa; \"na medida em que\" equivale a \"à medida que\"; \"conforme\" marca concessão.",
+                                    "\"Tão... que\" indica finalidade; \"na medida em que\" expressa tempo; \"conforme\" marca consequência.",
+                                    "\"Tão... que\" indica consequência; \"na medida em que\" expressa proporção; \"conforme\" marca causa."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p><strong>Correta (A):</strong> a estrutura correlata <em>tão... que</em> introduz consequência, <em>na medida em que</em> tem valor causal (= <em>porque / visto que</em>) e <em>conforme</em> indica conformidade.</p><p><strong>Erros:</strong> (B) erra todas as relações; (C) confunde consequência com causa, iguala <em>na medida em que</em> a <em>à medida que</em> e erra <em>conforme</em>; (D) erra os três conectivos; (E) confunde causa com proporção e erra <em>conforme</em>.</p>"
+            },
+            {
+                        "numero": 20,
+                        "enunciado": "Analise as frases a seguir quanto ao sentido das locuções conjuntivas \"desde que\" e \"sem que\" no contexto:<br><br>I. \"Desde que o novo sistema entrou no ar, os registros ficaram mais rápidos.\"<br>II. \"O suspeito responderá em liberdade, desde que compareça mensalmente ao juízo.\"<br>III. \"O invasor entrou no depósito sem que o sensor de presença disparasse.\"<br><br>Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Em I e II, \"desde que\" tem valor condicional; em III, \"sem que\" indica finalidade equivalente a \"para que não\".",
+                                    "Em I, \"desde que\" indica causa; em II, indica concessão; em III, \"sem que\" indica consequência lógica do fato.",
+                                    "Em I, \"desde que\" tem valor temporal; em II, tem valor condicional; em III, \"sem que\" indica modo ou concessão.",
+                                    "Em I, \"desde que\" tem valor temporal; em II, tem valor proporcional; em III, \"sem que\" indica causa anterior.",
+                                    "Em I, \"desde que\" indica condição; em II, indica tempo futuro; em III, \"sem que\" introduz oração coordenada."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p><strong>Correta (C):</strong> em I, <em>desde que</em> marca ponto de partida no tempo (temporal); em II, estabelece requisito (condicional); em III, <em>sem que</em> indica modo ou concessão (o invasor entrou embora o sensor não disparasse).</p><p><strong>Erros:</strong> (A) classifica I como condicional e III como finalidade; (B) erra os três valores; (D) chama II de proporcional e III de causa; (E) inverte I e II e chama III de coordenada.</p>"
+            }
+];
+
+        iniciarAula({
+            premium: false,
+            prefixoTitulo: "Língua Portuguesa • Morfologia II (Verbos, Advérbios, Preposições e Conjunções)",
+            questoes: QUESTOES
+        });
+    </script>
+
+</body>
+
+</html>
