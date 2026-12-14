@@ -144,10 +144,10 @@ window.MM_MODULOS = {
                 },
                 {
                     titulo: 'Morfologia II: Verbos, Advérbios, Preposições e Conjunções',
-                    arquivo: 'javascript:void(0);',
+                    arquivo: 'portugues-morfologia-2.html',
                     premium: false,
-                    icone: '\u23F3',
-                    acao: 'EM BREVE'
+                    icone: '\uD83D\uDCDD',
+                    acao: 'INICIAR \u25B6'
                 },
                 {
                     titulo: 'Sintaxe I: Termos da Oração (Sujeito, Predicado e Complementos)',
