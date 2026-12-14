@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método Missão • Língua Portuguesa: Sintaxe I (Termos da Oração)</title>
+
+    <style>
+        /* ==========================================
+           1. PROTOCOLO RED TEAM - PROTEÇÃO CSS
+           ========================================== */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        body,
+        .questao-bloco,
+        .opcao,
+        .questao-texto-bloco,
+        .feedback-box,
+        .mini-aula-bloco {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /* ==========================================
+           2. ESTILOS GERAIS E MARCA D'ÁGUA
+           ========================================== */
+        body {
+            background-color: #02112e;
+            color: #ffffff;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.05)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .topo-marca {
+            border-bottom: 2px solid #ffca28;
+            padding-bottom: 18px;
+            margin-bottom: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .marca-sequencial {
+            font-size: 1.65rem;
+            font-weight: 900;
+        }
+
+        .ouro {
+            color: #ffca28;
+        }
+
+        .subtitulo {
+            font-size: 1.15rem;
+            color: #a5b1c2;
+            margin-left: 12px;
+            border-left: 2px solid #415a77;
+            padding-left: 12px;
+        }
+
+        .btn-voltar-topo {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.05);
+            color: #e2e8f0;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .btn-voltar-topo:hover {
+            border-color: #ffca28;
+            color: #ffca28;
+        }
+
+        .questao-bloco,
+        .mini-aula-bloco {
+            background-color: #031842;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border: 1px solid #0b2c6e;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .questao-bloco::before,
+        .mini-aula-bloco::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='200'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' transform='rotate(-25 225 100)' fill='rgba(255,202,40,0.10)' font-family='Segoe UI, sans-serif' font-weight='800' font-size='14px'%3EMÉTODO MISSÃO • METODOMISSAO.COM%3C/text%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .conteudo-aula,
+        .questao-texto-bloco,
+        .opcoes-container,
+        .btn-verificar,
+        .feedback-box {
+            position: relative;
+            z-index: 1;
+        }
+
+        .questao-texto-bloco {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .questao-titulo-inline {
+            color: #ffca28;
+            font-weight: 700;
+        }
+
+        .opcoes-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .opcao {
+            display: flex;
+            align-items: center;
+            padding: 14px 18px;
+            border-radius: 8px;
+            background-color: #02112e;
+            border: 1px solid #0b2c6e;
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+        .opcao input {
+            margin-right: 15px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .opcao.riscada {
+            text-decoration: line-through;
+            opacity: 0.4;
+            background-color: #010a1b !important;
+            border-color: #0b2c6e !important;
+        }
+
+        .btn-tesoura {
+            background: transparent;
+            border: 1px solid #0b2c6e;
+            color: #ffca28;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .btn-tesoura:hover {
+            background-color: #0b2c6e;
+        }
+
+        .btn-verificar {
+            background-color: #ffca28;
+            color: #02112e;
+            border: none;
+            padding: 12px 24px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .feedback-box {
+            display: none;
+            background-color: #02112e;
+            border-left: 5px solid #2ecc71;
+            padding: 25px;
+            margin-top: 25px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .feedback-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .feedback-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .gabarito-letra {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+
+        .status-alerta {
+            font-size: 1.1rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .status-acertou {
+            color: #2ecc71;
+        }
+
+        .status-errou {
+            color: #ff4d4d;
+        }
+
+        .travado {
+            pointer-events: none;
+            opacity: 0.85;
+        }
+
+        .assinatura-suave {
+            display: block;
+            text-align: right;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.12);
+            margin-top: -10px;
+            margin-bottom: 20px;
+            padding-right: 5px;
+            pointer-events: none;
+        }
+
+        .footer-institucional {
+            margin-top: 40px;
+            font-size: 11px;
+            color: #8a99ad;
+            text-align: center;
+            letter-spacing: 0.5px;
+            padding-bottom: 20px;
+            width: 100%;
+            line-height: 1.6;
+        }
+
+        #alerta-protecao {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(3, 24, 66, 0.98);
+            z-index: 999999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .alerta-caixa {
+            background-color: #02112e;
+            border: 2px solid #ffca28;
+            padding: 40px;
+            border-radius: 8px;
+            max-width: 400px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+        }
+
+        .alerta-caixa h2 {
+            color: #ffca28;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .alerta-caixa p {
+            color: #ffffff;
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-fechar-alerta {
+            background-color: #ffca28;
+            color: #031842;
+            border: none;
+            padding: 10px 25px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================
+           ESTILOS DA MINI-AULA ESTRUTURADA
+           ========================================== */
+        .aula-tag-topo {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.9px;
+            text-transform: uppercase;
+            color: #ffca28;
+            background: rgba(255, 202, 40, 0.12);
+            border: 1px solid rgba(255, 202, 40, 0.35);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .aula-secao-titulo {
+            color: #ffca28;
+            font-size: 1.02rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin: 22px 0 10px 0;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.25);
+        }
+
+        .aula-card-destaque {
+            background: rgba(2, 17, 46, 0.82);
+            border: 1px solid #0b2c6e;
+            border-left: 4px solid #ffca28;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin: 12px 0 16px 0;
+            color: #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .aula-grid-preambulo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .aula-mini-card {
+            background: rgba(2, 17, 46, 0.78);
+            border: 1px solid #0b2c6e;
+            border-radius: 8px;
+            padding: 13px 15px;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            color: #e2e8f0;
+        }
+
+        .aula-mini-card strong.card-label {
+            display: block;
+            color: #ffca28;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 5px;
+        }
+
+        .aula-tabela-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 12px 0 16px 0;
+            border-radius: 8px;
+            border: 1px solid #0b2c6e;
+        }
+
+        .aula-tabela {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(2, 17, 46, 0.85);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .aula-tabela th {
+            background: rgba(255, 202, 40, 0.14);
+            color: #ffca28;
+            text-align: left;
+            padding: 10px 12px;
+            font-weight: 800;
+            border-bottom: 1px solid rgba(255, 202, 40, 0.3);
+        }
+
+        .aula-tabela td {
+            padding: 10px 12px;
+            color: #e2e8f0;
+            border-bottom: 1px solid rgba(11, 44, 110, 0.8);
+            vertical-align: top;
+        }
+
+        .aula-tabela tr:last-child td {
+            border-bottom: none;
+        }
+
+        .aula-radar {
+            background: rgba(46, 204, 113, 0.08);
+            border: 1px solid rgba(46, 204, 113, 0.35);
+            border-left: 4px solid #2ecc71;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-top: 18px;
+            font-size: 0.93rem;
+            line-height: 1.58;
+            color: #e2e8f0;
+        }
+
+        .aula-radar-titulo {
+            color: #2ecc71;
+            font-weight: 800;
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .aula-radar ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .aula-radar li {
+            margin-bottom: 6px;
+        }
+
+        .aula-radar li:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 600px) {
+            .aula-grid-preambulo {
+                grid-template-columns: 1fr;
+            }
+            .aula-tabela {
+                font-size: 0.84rem;
+            }
+            .aula-tabela th, .aula-tabela td {
+                padding: 8px 9px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="topo-marca">
+            <div class="marca-sequencial">MÉTODO <span class="ouro">MISSÃO</span> <span class="subtitulo">LÍNGUA PORTUGUESA • SINTAXE I</span></div>
+            <a href="index.html" class="btn-voltar-topo">◀ Voltar ao Início</a>
+        </div>
+
+        <!-- ESPAÇO 1: MINI-AULA ESTRUTURADA -->
+        <div class="mini-aula-bloco" style="line-height: 1.65;">
+            <div class="conteudo-aula">
+                <span class="aula-tag-topo">Resumo de Aula • Carreiras Policiais</span>
+                <h2 style="color: #ffca28; font-size: 1.38rem; margin-top: 0; margin-bottom: 12px; font-weight: 800;">
+                    SINTAXE I: TERMOS DA ORAÇÃO (SUJEITO, PREDICADO E COMPLEMENTOS)
+                </h2>
+
+                <div class="aula-card-destaque">
+                    <strong style="color: #ffca28;">O que as bancas cobram nesta aula:</strong> a análise sintática do período simples organiza os termos em <strong>essenciais</strong> (sujeito e predicado), <strong>integrantes</strong> (complementos verbais, complemento nominal e agente da passiva) e <strong>acessórios</strong> (adjunto adnominal, adjunto adverbial e aposto), além do <strong>vocativo</strong>. Nas provas, o foco recai sobre sujeito posposto ou indeterminado, distinção entre complemento nominal e adjunto adnominal, predicativo do objeto e função sintática dos pronomes oblíquos.
+                </div>
+
+                <h3 class="aula-secao-titulo">1. Os Termos da Oração na Prática</h3>
+                <div class="aula-grid-preambulo">
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Sujeito • Tipos e Impessoalidade</strong>
+                        O <strong>sujeito</strong> é o termo com o qual o verbo concorda, e não necessariamente o agente da ação. Pode ser <strong>simples</strong> (<em>O prazo terminou ontem</em>), <strong>composto</strong> (<em>A chuva e o vento atrasaram o voo</em>), <strong>oculto</strong> (<em>Revisamos o contrato</em>) ou <strong>indeterminado</strong> (3ª pessoa do plural sem referente prévio, como <em>Bateram à porta</em>, ou verbo intransitivo, transitivo indireto ou de ligação + <em>se</em> na 3ª pessoa do singular, como <em>Precisa-se de técnicos</em>). Em <strong>orações sem sujeito</strong>, há verbos impessoais: <em>haver</em> no sentido de existir (<em>Há vagas disponíveis</em>), <em>fazer</em> em tempo decorrido ou clima (<em>Faz dois anos</em>) e fenômenos da natureza (<em>Choveu na madrugada</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Predicado e Predicativos</strong>
+                        O <strong>predicado verbal</strong> tem como núcleo um verbo significativo que exprime ação ou acontecimento (<em>O médico examinou o paciente</em>). O <strong>predicado nominal</strong> liga o sujeito a uma qualidade ou estado por meio de verbo de ligação (<em>ser, estar, parecer, permanecer, ficar, tornar-se, andar</em>), tendo como núcleo o <strong>predicativo do sujeito</strong> (<em>O relatório permanece incompleto</em>). Já o <strong>predicado verbo-nominal</strong> combina dois núcleos simultâneos: um verbo significativo e um predicativo, que qualifica o sujeito (<em>Os atletas chegaram cansados</em>) ou o objeto (<em>O júri considerou a proposta inviável</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Predicação e Complementos Verbais</strong>
+                        O verbo <strong>intransitivo</strong> possui sentido completo (<em>A encomenda chegou cedo</em>; <em>cedo</em> é adjunto adverbial). O <strong>transitivo direto</strong> pede <strong>objeto direto</strong> sem preposição obrigatória (<em>A editora publicou o livro</em>), admitindo forma preposicionada (<em>Cumprimentou a todos</em>) ou pleonástica (<em>Esse texto, já o li</em>). O <strong>transitivo indireto</strong> exige <strong>objeto indireto</strong> preposicionado (<em>O aluno obedeceu às regras</em>), e o <strong>bitransitivo</strong> pede ambos (<em>A gerente entregou a chave ao porteiro</em>). Os pronomes <em>o, a, os, as</em> exercem função de <strong>objeto direto</strong>; <em>lhe, lhes</em> exercem função de <strong>objeto indireto</strong>.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Complemento Nominal vs. Adjunto Adnominal</strong>
+                        O <strong>complemento nominal</strong> vem sempre preposicionado e completa o sentido de <strong>adjetivo</strong> (<em>fiel aos amigos</em>), de <strong>advérbio</strong> (<em>longe da cidade</em>) ou de <strong>substantivo abstrato</strong> indicando o <strong>alvo</strong> da ação (<em>a entrega do documento</em>: o documento é entregue). O <strong>adjunto adnominal</strong> determina ou caracteriza um substantivo concreto ou abstrato; quando ligado a substantivo abstrato com preposição <em>de</em>, indica o <strong>agente</strong> ou a <strong>posse</strong> (<em>a decisão do diretor</em>: o diretor decide; <em>a capa do caderno</em>: posse). Termo preposicionado ligado a adjetivo ou advérbio é sempre complemento nominal.
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Adjunto Adverbial e Agente da Passiva</strong>
+                        O <strong>adjunto adverbial</strong> modifica verbo, adjetivo ou outro advérbio, acrescentando circunstância de tempo (<em>amanhã</em>), lugar (<em>na praça</em>), modo (<em>com calma</em>), causa (<em>por descuido</em>), meio (<em>de trem</em>), finalidade (<em>para estudar</em>) ou intensidade (<em>muito claro</em>). O <strong>agente da passiva</strong> ocorre apenas na <strong>voz passiva analítica</strong> e indica quem pratica a ação recebida pelo sujeito paciente, geralmente introduzido pelas preposições <em>por</em> ou <em>de</em> (<em>A ponte foi projetada pelo engenheiro</em>; <em>A sala ficou cercada de curiosos</em>).
+                    </div>
+                    <div class="aula-mini-card">
+                        <strong class="card-label">Aposto e Vocativo</strong>
+                        O <strong>aposto</strong> explica, resume, enumera ou especifica um termo de valor substantivo: <strong>explicativo</strong> (<em>Curitiba, capital do Paraná, registrou frio intenso</em>), <strong>enumerativo</strong> (<em>Comprou três itens: café, açúcar e leite</em>), <strong>resumitivo</strong> (<em>Livros, cadernos, canetas, tudo sumiu da mesa</em>) e <strong>especificativo</strong>, sem vírgula, individualizando nome genérico (<em>a Avenida Paulista</em>, <em>o rio São Francisco</em>). O <strong>vocativo</strong> serve para chamar ou interpelar o interlocutor; não integra o sujeito nem o predicado e fica sempre isolado por vírgula (<em>Senhores, a sessão vai começar</em>; <em>Espere um instante, Marina</em>).
+                    </div>
+                </div>
+
+                <h3 class="aula-secao-titulo">2. Quadro Comparativo de Regras em Prova</h3>
+                <div class="aula-tabela-wrap">
+                    <table class="aula-tabela">
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Tópico</th>
+                                <th style="width: 44%;">Análise Correta na Norma Padrão</th>
+                                <th style="width: 32%;">Erro Frequente em Prova</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Sujeito paciente vs. Indeterminado</strong></td>
+                                <td><strong>Alugam-se salas comerciais</strong> (VTD + <em>se</em> apassivador: <em>salas comerciais</em> é sujeito paciente). <strong>Confia-se em bons profissionais</strong> (VTI + <em>se</em> indeterminador: verbo no singular).</td>
+                                <td>Tratar termo preposicionado como sujeito e pluralizar o verbo (<em>Precisam-se de técnicos</em>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Complemento Nominal vs. Adjunto Adnominal</strong></td>
+                                <td><strong>A leitura do texto</strong> (CN: o texto é lido, paciente). <strong>A leitura do aluno</strong> (AA: o aluno lê, agente). <strong>Útil ao projeto</strong> (CN: completa adjetivo).</td>
+                                <td>Classificar termo ligado a substantivo concreto (<em>mesa de vidro</em>) ou ao agente como complemento nominal.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pronomes como OD e OI</strong></td>
+                                <td><strong>Conheci o projeto</strong> equivale a <strong>Conheci-o</strong> (OD). <strong>Obedeci ao regulamento</strong> equivale a <strong>Obedeci-lhe</strong> (OI).</td>
+                                <td>Usar <em>lhe</em> como objeto direto (<em>Encontrei-lhe ontem</em>) ou <em>o</em> como objeto indireto.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Predicativo do Objeto vs. Adjunto Adnominal</strong></td>
+                                <td><strong>Encontrei a porta aberta</strong> (PO: estado momentâneo; fica fora do pronome em <em>Encontrei-a aberta</em>). <strong>Comprei uma casa espaçosa</strong> (AA: acompanha o núcleo em <em>Comprei-a</em>).</td>
+                                <td>Classificar característica transitória atribuída ao objeto (<em>achou o filme longo</em>) como adjunto adnominal.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Aposto vs. Vocativo</strong></td>
+                                <td><strong>Aposto:</strong> <em>Brasília, sede do governo, recebeu o evento</em> (explica o termo anterior). <strong>Vocativo:</strong> <em>Colegas, revisem o texto</em> (chama o interlocutor).</td>
+                                <td>Confundir vocativo isolado por vírgula com sujeito ou com aposto explicativo.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="aula-radar">
+                    <div class="aula-radar-titulo">🎯 Radar de Prova • 4 Pontos Essenciais de Sintaxe I</div>
+                    <ul>
+                        <li><strong>Sujeito posposto ao verbo:</strong> em frases como <em>Faltam três páginas no livro</em> ou <em>Aconteceram mudanças importantes</em>, o termo após o verbo é o <strong>sujeito</strong>, e não objeto direto. Coloque a frase na ordem direta para conferir (<em>Três páginas faltam no livro</em>).</li>
+                        <li><strong>Teste do pronome (PO vs. AA):</strong> substitua o substantivo por <em>o, a, os, as</em>. Se o adjetivo ficar de fora (<em>Julgou a prova difícil</em> equivale a <em>Julgou-a difícil</em>), é <strong>predicativo do objeto</strong>; se for absorvido junto com o substantivo (<em>Leu o texto difícil</em> equivale a <em>Leu-o</em>), é <strong>adjunto adnominal</strong>.</li>
+                        <li><strong>Pronome "lhe" com valor de posse:</strong> quando <em>lhe</em> equivale a <em>seu, sua, dele</em> ou <em>dela</em> (<em>O médico examinou-lhe o pulso</em> = <em>examinou o seu pulso</em>), ele atua como <strong>adjunto adnominal</strong>, e não como objeto indireto.</li>
+                        <li><strong>Verbo de ligação depende do contexto:</strong> verbos como <em>andar, virar</em> e <em>ficar</em> só funcionam como verbos de ligação quando indicam estado ligado a um predicativo (<em>Ele anda preocupado</em>). Se indicarem ação ou lugar (<em>Ele anda depressa</em>; <em>Ele ficou em casa</em>), são <strong>intransitivos</strong> e formam predicado verbal.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- O motor injetará dinamicamente todos os blocos de questões aqui -->
+        <div id="simulador-container"></div>
+
+        <!-- Rodapé Institucional -->
+        <footer class="footer-institucional">
+            &copy; 2026 Método Missão. Conteúdo 100% inédito protegido pela Lei nº 9.610/98.
+        </footer>
+    </div>
+
+    <!-- TELA DE ALERTA PROFISSIONAL HTML -->
+    <div id="alerta-protecao">
+        <div class="alerta-caixa">
+            <h2>⚠️ Ação Bloqueada</h2>
+            <p>O conteúdo deste simulador é exclusivo e protegido por direitos autorais.</p>
+            <button class="btn-fechar-alerta" onclick="fecharAlerta()">Entendido</button>
+        </div>
+    </div>
+
+    <!-- SCRIPTS DO SISTEMA -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-init.js"></script>
+    <script src="motor-simulador.js"></script>
+    <script>
+        const QUESTOES = [
+            {
+                        "numero": 1,
+                        "enunciado": "Assinale a alternativa em que a classificação do sujeito da oração citada está correta conforme a norma gramatical:",
+                        "alternativas": [
+                                    "Em \"Faltam ainda dois capítulos para concluir a revisão\", o sujeito é indeterminado por vir posposto ao verbo.",
+                                    "Em \"Havia muitos interessados na palestra de abertura\", o termo \"muitos interessados\" atua como sujeito simples.",
+                                    "Em \"Bateram no vidro da janela durante a madrugada\", o sujeito é indeterminado por não haver referente prévio.",
+                                    "Em \"Faz quase dez anos desde a reforma do teatro\", o termo \"quase dez anos\" exerce a função de sujeito composto.",
+                                    "Em \"Chegaram cedo à reunião a diretora e o contador\", o sujeito é oculto porque o verbo inicia o período inteiro."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p><strong>Correta (C):</strong> o verbo na 3ª pessoa do plural (<em>Bateram</em>) sem referente anterior no contexto caracteriza sujeito indeterminado.</p><p><strong>Erros:</strong> (A) <em>dois capítulos</em> é sujeito simples posposto; (B) <em>haver</em> no sentido de existir é impessoal e <em>muitos interessados</em> é objeto direto; (D) <em>fazer</em> indicando tempo não tem sujeito; (E) <em>a diretora e o contador</em> formam sujeito composto posposto.</p>"
+            },
+            {
+                        "numero": 2,
+                        "enunciado": "Analise as orações a seguir quanto à função da partícula \"se\" e à classificação do sujeito:<br><br>I. \"Reformaram-se as salas do segundo andar durante as férias.\"<br>II. \"Trata-se de questões urgentes para o orçamento anual.\"<br>III. \"Vive-se com tranquilidade naquela cidade do interior.\"<br><br>Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Em I, há sujeito paciente com pronome apassivador; em II e III, o sujeito é indeterminado e o verbo fica no singular.",
+                                    "Em I e II, o pronome \"se\" atua como apassivador, exigindo que ambos os verbos concordem com os termos seguintes.",
+                                    "Em I, II e III, o sujeito é indeterminado, porque o agente da ação não foi mencionado de forma expressa nas frases.",
+                                    "Em II, o termo \"de questões urgentes\" é sujeito paciente, o que autoriza a flexão do verbo no plural na norma culta.",
+                                    "Em III, o verbo é transitivo direto com sujeito oculto, e a expressão \"com tranquilidade\" atua como objeto direto."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p><strong>Correta (A):</strong> em I, verbo transitivo direto + <em>se</em> apassivador torna <em>as salas do segundo andar</em> sujeito paciente; em II (VTI) e III (VI), o <em>se</em> indetermina o sujeito e mantém o verbo no singular.</p><p><strong>Erros:</strong> (B) e (D) tratam o objeto indireto de II como sujeito paciente; (C) nega o sujeito paciente de I; (E) classifica verbo intransitivo e adjunto adverbial como VTD e objeto direto.</p>"
+            },
+            {
+                        "numero": 3,
+                        "enunciado": "Assinale a alternativa que apresenta uma oração com predicado verbo-nominal:",
+                        "alternativas": [
+                                    "Os engenheiros concluíram a vistoria técnica do edifício antes do horário previsto.",
+                                    "A nova versão do sistema permaneceu instável durante toda a manhã de segunda-feira.",
+                                    "Os convidados assistiram ao concerto beneficente na sala principal do conservatório.",
+                                    "O coordenador encaminhou o memorando oficial ao setor financeiro da universidade.",
+                                    "Os jurados consideraram o projeto vencedor após a análise final do regulamento."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p><strong>Correta (E):</strong> o predicado reúne dois núcleos simultâneos: o verbo transitivo direto (<em>consideraram</em>) e o predicativo do objeto (<em>vencedor</em>), formando predicado verbo-nominal.</p><p><strong>Erros:</strong> (A), (C) e (D) trazem apenas verbos significativos sem predicativo, sendo predicados verbais; (B) combina verbo de ligação (<em>permaneceu</em>) e predicativo do sujeito (<em>instável</em>), sendo predicado nominal.</p>"
+            },
+            {
+                        "numero": 4,
+                        "enunciado": "Observe o emprego dos verbos nas orações a seguir:<br><br>I. \"O diretor anda apreensivo com os resultados do trimestre.\"<br>II. \"O diretor anda apressadamente pelos corredores do prédio.\"<br>III. \"A família ficou em casa durante o feriado prolongado.\"<br><br>Quanto à predicação verbal e ao tipo de predicado, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Em I, II e III, os verbos atuam como verbos de ligação, formando predicados nominais em todas as ocorrências.",
+                                    "Em I, o verbo é de ligação com predicado nominal; em II e III, os verbos são intransitivos.",
+                                    "Em I e II, o verbo \"andar\" é intransitivo com predicado verbal; em III, \"ficar\" é de ligação com predicado nominal.",
+                                    "Em I, o predicado é verbo-nominal; em II, \"pelos corredores\" é objeto indireto; em III, \"em casa\" é predicativo.",
+                                    "Em I e III, os verbos são de ligação com predicativo do sujeito; em II, o verbo é transitivo direto com adjunto."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p><strong>Correta (B):</strong> em I, <em>andar</em> indica estado ligado ao predicativo <em>apreensivo</em> (verbo de ligação e predicado nominal); em II (ação) e III (permanência em lugar), os verbos são intransitivos com predicado verbal.</p><p><strong>Erros:</strong> (A) chama todos de verbos de ligação; (C) inverte I e III; (D) erra os três itens; (E) classifica <em>ficar em casa</em> como ligação e <em>andar</em> como transitivo direto.</p>"
+            },
+            {
+                        "numero": 5,
+                        "enunciado": "Assinale a alternativa em que a predicação verbal e o termo citado estão classificados corretamente:",
+                        "alternativas": [
+                                    "Em \"O trem partiu da estação central ao amanhecer\", \"da estação central\" é objeto indireto de verbo transitivo.",
+                                    "Em \"A comissão assistiu à apresentação dos candidatos\", \"à apresentação\" exerce função de objeto direto preposicionado.",
+                                    "Em \"O palestrante agradeceu o convite aos organizadores\", o verbo é transitivo indireto com dois objetos indiretos.",
+                                    "Em \"A biblioteca doou livros antigos às escolas rurais\", o verbo é bitransitivo com objeto direto e objeto indireto.",
+                                    "Em \"Aquele filme antigo, os estudantes já o viram\", o pronome \"o\" atua como sujeito simples da segunda oração."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p><strong>Correta (D):</strong> o verbo <em>doar</em> exige dois complementos (bitransitivo): <em>livros antigos</em> (objeto direto) e <em>às escolas rurais</em> (objeto indireto).</p><p><strong>Erros:</strong> (A) <em>partir</em> é intransitivo e <em>da estação central</em> é adjunto adverbial; (B) <em>à apresentação</em> é objeto indireto; (C) <em>agradecer</em> é bitransitivo com OD e OI; (E) <em>o</em> é objeto direto pleonástico.</p>"
+            },
+            {
+                        "numero": 6,
+                        "enunciado": "Analise a função sintática dos pronomes oblíquos \"o\", \"lhe\" e \"lhe\" nas frases a seguir:<br><br>I. \"O secretário recebeu o ofício e arquivou-o na pasta correta.\"<br>II. \"Os colegas ofereceram-lhe apoio durante a recuperação.\"<br>III. \"O vento forte levou-lhe o chapéu no meio da travessia.\"<br><br>Esses pronomes exercem, respectivamente, as funções de:",
+                        "alternativas": [
+                                    "objeto direto, objeto indireto e adjunto adnominal.",
+                                    "objeto indireto, objeto direto e complemento nominal.",
+                                    "objeto direto, adjunto adnominal e complemento nominal.",
+                                    "sujeito paciente, objeto indireto e complemento nominal.",
+                                    "objeto direto, objeto indireto e complemento nominal."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p><strong>Correta (A):</strong> em I, <em>o</em> completa verbo transitivo direto (objeto direto); em II, <em>lhe</em> completa <em>oferecer</em> com preposição implícita (objeto indireto); em III, <em>lhe</em> equivale a <em>seu</em> (adjunto adnominal possessivo).</p><p><strong>Erros:</strong> (B) inverte OD e OI e erra III; (C) inverte II e erra III; (D) chama <em>o</em> de sujeito e erra III; (E) trata <em>lhe</em> possessivo como complemento nominal.</p>"
+            },
+            {
+                        "numero": 7,
+                        "enunciado": "Assinale a alternativa em que a expressão entre aspas exerce a função sintática de complemento nominal:",
+                        "alternativas": [
+                                    "A decisão \"do conselho\" surpreendeu os moradores do bairro na assembleia de ontem.",
+                                    "O caderno \"de capa dura\" ficou esquecido sobre a bancada da sala de leitura.",
+                                    "A apresentação \"dos músicos\" encantou o público presente no auditório municipal.",
+                                    "A construção \"da ponte\" reduziu o tempo de viagem entre as duas cidades vizinhas.",
+                                    "A mesa \"de madeira antiga\" foi restaurada por um artesão especializado no centro."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p><strong>Correta (D):</strong> <em>da ponte</em> liga-se ao substantivo abstrato <em>construção</em> com sentido paciente (a ponte é construída), exercendo função de complemento nominal.</p><p><strong>Erros:</strong> (A) e (C) trazem termos com valor agente ligados a substantivos abstratos (adjuntos adnominais); (B) e (E) ligam-se a substantivos concretos (<em>caderno</em> e <em>mesa</em>), sendo sempre adjuntos adnominais.</p>"
+            },
+            {
+                        "numero": 8,
+                        "enunciado": "Em qual alternativa o adjetivo entre aspas exerce a função sintática de predicativo do objeto, e não de adjunto adnominal?",
+                        "alternativas": [
+                                    "A editora lançou um dicionário \"atualizado\" para atender os estudantes do ensino médio.",
+                                    "O técnico encontrou a válvula \"danificada\" durante a inspeção preventiva da caldeira.",
+                                    "O arquiteto apresentou uma planta \"detalhada\" na última reunião com os investidores.",
+                                    "A equipe contratou um consultor \"experiente\" para revisar os processos da companhia.",
+                                    "O restaurante serviu um prato \"típico\" aos visitantes estrangeiros no jantar de gala."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p><strong>Correta (B):</strong> <em>danificada</em> exprime estado transitório atribuído ao objeto <em>a válvula</em>; no teste do pronome, fica fora dele (<em>encontrou-a danificada</em>), confirmando predicativo do objeto.</p><p><strong>Erros:</strong> (A), (C), (D) e (E) trazem características incorporadas ao núcleo do objeto (<em>lançou-o</em>, <em>apresentou-a</em>, <em>contratou-o</em>, <em>serviu-o</em>), funcionando como adjuntos adnominais.</p>"
+            },
+            {
+                        "numero": 9,
+                        "enunciado": "Assinale a alternativa em que a expressão entre aspas exerce a função sintática de agente da passiva:",
+                        "alternativas": [
+                                    "O motorista desviou o ônibus \"por prudência\" ao notar o óleo espalhado na pista.",
+                                    "O candidato foi eliminado do certame \"por atraso\" na entrega dos títulos exigidos.",
+                                    "A encomenda seguiu \"de caminhão\" até o centro de distribuição da região sudeste.",
+                                    "O relatório anual chegou \"pelo correio\" na manhã seguinte ao fechamento do balanço.",
+                                    "O monumento histórico foi restaurado \"por especialistas\" em conservação patrimonial."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p><strong>Correta (E):</strong> a oração está na voz passiva analítica (<em>foi restaurado</em>) e <em>por especialistas</em> indica quem pratica a ação recebida pelo sujeito paciente, sendo agente da passiva.</p><p><strong>Erros:</strong> (A) e (B) indicam adjunto adverbial de causa (em B, <em>por atraso</em> expressa o motivo, não o executor); (C) e (D) ocorrem na voz ativa e indicam adjunto adverbial de meio.</p>"
+            },
+            {
+                        "numero": 10,
+                        "enunciado": "Analise as frases a seguir quanto à distinção entre aposto e vocativo:<br><br>I. \"Recife, capital de Pernambuco, sediou o congresso de engenharia.\"<br>II. \"Estudantes, confiram o local de prova com antecedência.\"<br>III. \"O rio Amazonas atravessa grande parte da região norte.\"<br><br>Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Em I, \"capital de Pernambuco\" é vocativo; em II, \"Estudantes\" é sujeito simples; em III, \"Amazonas\" é predicativo.",
+                                    "Em I, \"capital de Pernambuco\" é aposto explicativo; em II, \"Estudantes\" é aposto; em III, \"Amazonas\" é vocativo.",
+                                    "Em I, \"capital de Pernambuco\" é aposto; em II, \"Estudantes\" é vocativo; em III, \"Amazonas\" é especificativo.",
+                                    "Em I, \"capital de Pernambuco\" é adjunto adverbial; em II, \"Estudantes\" é vocativo; em III, \"Amazonas\" é objeto direto.",
+                                    "Em I e II, os termos isolados por vírgula são apostos explicativos; em III, \"Amazonas\" atua como adjunto adnominal."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p><strong>Correta (C):</strong> em I, <em>capital de Pernambuco</em> explica o nome anterior (aposto explicativo); em II, <em>Estudantes</em> interpela o interlocutor (vocativo); em III, <em>Amazonas</em> individualiza <em>rio</em> (aposto especificativo).</p><p><strong>Erros:</strong> (A) chama I de vocativo e II de sujeito; (B) troca II e III; (D) chama I de adjunto adverbial e III de OD; (E) trata o vocativo de II como aposto e erra III.</p>"
+            },
+            {
+                        "numero": 11,
+                        "enunciado": "Assinale a alternativa em que a expressão entre aspas exerce a função sintática de sujeito da oração:",
+                        "alternativas": [
+                                    "Ainda há \"muitas dúvidas\" sobre o cronograma das obras previstas para o segundo semestre.",
+                                    "Faltou \"energia elétrica\" durante toda a noite nos bairros próximos à avenida central.",
+                                    "Faz \"três semanas\" que os técnicos concluíram a manutenção preventiva dos geradores.",
+                                    "Os organizadores divulgaram \"as novas regras\" do festival cultural na página oficial.",
+                                    "Precisa-se \"de novos técnicos\" para concluir a manutenção da rede elétrica do bairro."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p><strong>Correta (B):</strong> o verbo <em>faltar</em> concorda com o termo posposto <em>energia elétrica</em>, que exerce a função de sujeito simples (<em>Energia elétrica faltou</em>).</p><p><strong>Erros:</strong> (A) e (C) trazem verbos impessoais (<em>haver</em> e <em>fazer</em>) com objetos diretos; (D) traz objeto direto de <em>divulgaram</em>; (E) traz objeto indireto de verbo transitivo indireto com sujeito indeterminado.</p>"
+            },
+            {
+                        "numero": 12,
+                        "enunciado": "Analise as orações a seguir quanto à presença e à classificação do objeto direto preposicionado e do objeto direto pleonástico:<br><br>I. \"O pianista executou a peça com precisão, mas o público aplaudiu a todos.\"<br>II. \"Aquela promessa antiga, o empresário nunca a cumpriu.\"<br>III. \"O estudante dedicou o trabalho ao orientador da pesquisa.\"<br><br>Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Em I, \"a todos\" é objeto indireto; em II, \"a\" é sujeito oculto; em III, \"ao orientador\" é complemento nominal.",
+                                    "Em I e III, os termos preposicionados são objetos diretos preposicionados; em II, \"a\" é adjunto adnominal.",
+                                    "Em I, \"a todos\" é adjunto adverbial; em II, \"Aquela promessa antiga\" é vocativo; em III, há objeto pleonástico.",
+                                    "Em I, \"a todos\" é objeto indireto; em II, \"a\" é objeto direto pleonástico; em III, \"ao orientador\" é objeto direto.",
+                                    "Em I, \"a todos\" é objeto direto preposicionado; em II, \"a\" é pleonástico; em III, há objeto indireto."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p><strong>Correta (E):</strong> em I, <em>aplaudir</em> é transitivo direto e <em>a todos</em> é objeto direto preposicionado; em II, <em>a</em> retoma o objeto antecipado (pleonástico); em III, <em>ao orientador</em> é objeto indireto de <em>dedicar</em>.</p><p><strong>Erros:</strong> (A) e (D) chamam <em>a todos</em> de objeto indireto e erram III; (B) erra II e III; (C) classifica <em>a todos</em> como adjunto adverbial e II como vocativo.</p>"
+            },
+            {
+                        "numero": 13,
+                        "enunciado": "Assinale a alternativa em que a expressão entre aspas exerce a função sintática de complemento nominal ligado a adjetivo ou advérbio:",
+                        "alternativas": [
+                                    "O relatório ficou pronto \"no prazo previsto\" pela coordenação do curso de inverno.",
+                                    "A loja anunciou descontos \"em todos os setores\" durante a semana de liquidação anual.",
+                                    "O resultado da votação foi favorável \"à proposta\" apresentada pelos representantes.",
+                                    "Os pesquisadores retornaram \"do laboratório\" com as amostras colhidas na coleta.",
+                                    "O documento original permaneceu arquivado \"na gaveta\" principal da secretaria."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p><strong>Correta (C):</strong> a expressão <em>à proposta</em> vem preposicionada e completa o sentido do adjetivo <em>favorável</em>, exercendo a função de complemento nominal.</p><p><strong>Erros:</strong> (A) indica circunstância de tempo (adjunto adverbial temporal); (B), (D) e (E) indicam circunstância de lugar ligada aos verbos <em>anunciou</em>, <em>retornaram</em> e <em>permaneceu arquivado</em> (adjuntos adverbiais de lugar).</p>"
+            },
+            {
+                        "numero": 14,
+                        "enunciado": "Em qual alternativa a oração apresenta predicativo do sujeito dentro de um predicado verbo-nominal?",
+                        "alternativas": [
+                                    "Os passageiros desembarcaram aliviados após o pouso tranquilo no aeroporto.",
+                                    "O público permaneceu em silêncio absoluto durante a execução da sinfonia.",
+                                    "A diretoria nomeou o analista chefe do departamento na última assembleia.",
+                                    "Os moradores consideraram a medida insuficiente para resolver o problema.",
+                                    "A temperatura caiu rapidamente nas primeiras horas da manhã de domingo."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p><strong>Correta (A):</strong> o predicado reúne o verbo significativo intransitivo (<em>desembarcaram</em>) e o predicativo do sujeito (<em>aliviados</em>), caracterizando predicado verbo-nominal.</p><p><strong>Erros:</strong> (B) traz verbo de ligação (predicado nominal); (C) e (D) trazem predicado verbo-nominal com predicativo do objeto (<em>chefe</em> e <em>insuficiente</em>), não do sujeito; (E) tem predicado verbal.</p>"
+            },
+            {
+                        "numero": 15,
+                        "enunciado": "Analise a função sintática das expressões \"da mãe\" e \"à música\" nas duas frases a seguir:<br><br>Frase I: \"O amor da mãe protegeu a criança durante a tempestade.\"<br>Frase II: \"O amor à música aproximou os integrantes do grupo.\"<br><br>Assinale a alternativa correta:",
+                        "alternativas": [
+                                    "Em I e II, as expressões exercem função de complemento nominal, pois ambas se ligam a substantivo abstrato.",
+                                    "Em I e II, as expressões exercem função de adjunto adnominal, pois indicam características do substantivo.",
+                                    "Em I, \"da mãe\" é complemento nominal com valor paciente; em II, \"à música\" é adjunto adnominal com valor agente.",
+                                    "Em I, \"da mãe\" é adjunto adnominal com valor agente; em II, \"à música\" é complemento nominal com valor paciente.",
+                                    "Em I, \"da mãe\" é objeto indireto; em II, \"à música\" é adjunto adverbial de finalidade ligado ao verbo."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p><strong>Correta (D):</strong> em I, <em>da mãe</em> indica quem sente o amor (agente ligado a substantivo abstrato), sendo adjunto adnominal; em II, <em>à música</em> indica o alvo do sentimento (paciente), sendo complemento nominal.</p><p><strong>Erros:</strong> (A) e (B) igualam funções distintas; (C) inverte agente e paciente; (E) classifica termos ligados a substantivo como complemento verbal e adjunto adverbial.</p>"
+            },
+            {
+                        "numero": 16,
+                        "enunciado": "Assinale a alternativa em que a expressão entre aspas exerce a função sintática de adjunto adverbial de causa:",
+                        "alternativas": [
+                                    "Os turistas caminharam \"pela orla\" durante o fim de tarde ensolarado.",
+                                    "A cerimônia foi suspensa \"devido à chuva\" que atingiu o parque municipal.",
+                                    "O artesão esculpiu a peça \"com um formão\" herdado do avô marceneiro.",
+                                    "Os voluntários viajaram \"de ônibus\" até a comunidade ribeirinha vizinha.",
+                                    "O palestrante falou \"com serenidade\" ao responder às perguntas da plateia."
+                        ],
+                        "correta": "B",
+                        "explicacao": "<p><strong>Correta (B):</strong> a expressão <em>devido à chuva</em> indica o motivo pelo qual a cerimônia foi suspensa, exercendo a função de adjunto adverbial de causa.</p><p><strong>Erros:</strong> (A) indica lugar (<em>pela orla</em>); (C) indica instrumento (<em>com um formão</em>); (D) indica meio de transporte (<em>de ônibus</em>); (E) indica modo (<em>com serenidade</em>).</p>"
+            },
+            {
+                        "numero": 17,
+                        "enunciado": "Assinale a alternativa em que o termo entre aspas exerce a função sintática de aposto resumitivo:",
+                        "alternativas": [
+                                    "O museu exibiu três coleções raras: \"moedas, selos e mapas\" do século XIX.",
+                                    "Machado de Assis, \"autor de Dom Casmurro\", fundou a Academia Brasileira.",
+                                    "A escritora dedicou o romance ao irmão, \"seu primeiro leitor\" na juventude.",
+                                    "A rua \"Gonçalves Dias\" recebeu nova iluminação pública na semana passada.",
+                                    "Atrasos, falhas e imprevistos, \"nada\" impediu a estreia do espetáculo."
+                        ],
+                        "correta": "E",
+                        "explicacao": "<p><strong>Correta (E):</strong> o pronome indefinido <em>nada</em> condensa a enumeração anterior (<em>Atrasos, falhas e imprevistos</em>) em um único termo, caracterizando aposto resumitivo.</p><p><strong>Erros:</strong> (A) apresenta aposto enumerativo; (B) e (C) apresentam apostos explicativos isolados por vírgulas; (D) traz <em>Gonçalves Dias</em> como aposto especificativo.</p>"
+            },
+            {
+                        "numero": 18,
+                        "enunciado": "Observe o emprego da palavra \"se\" nas orações a seguir:<br><br>I. \"Venderam-se todos os ingressos do recital em poucas horas.\"<br>II. \"Obedece-se rigorosamente ao regulamento interno do hospital.\"<br>III. \"Acreditou-se na versão apresentada pelo representante comercial.\"<br><br>Quanto à classificação sintática do \"se\" em I, II e III, assinale a alternativa correta:",
+                        "alternativas": [
+                                    "pronome apassivador, pronome apassivador e índice de indeterminação.",
+                                    "índice de indeterminação, pronome apassivador e pronome apassivador.",
+                                    "pronome apassivador, índice de indeterminação e índice de indeterminação.",
+                                    "pronome apassivador, pronome apassivador e pronome apassivador.",
+                                    "índice de indeterminação, índice de indeterminação e índice de indeterminação."
+                        ],
+                        "correta": "C",
+                        "explicacao": "<p><strong>Correta (C):</strong> em I, <em>vender</em> é transitivo direto, logo <em>se</em> é pronome apassivador; em II (<em>obedecer a</em>) e III (<em>acreditar em</em>), os verbos são transitivos indiretos e <em>se</em> é índice de indeterminação.</p><p><strong>Erros:</strong> (A), (B) e (D) classificam <em>se</em> junto a verbos transitivos indiretos como apassivador; (E) classifica <em>se</em> junto a verbo transitivo direto em I como índice de indeterminação.</p>"
+            },
+            {
+                        "numero": 19,
+                        "enunciado": "Assinale a alternativa em que o verbo da oração é transitivo direto e indireto, acompanhado de objeto direto e objeto indireto:",
+                        "alternativas": [
+                                    "A secretaria enviou o comunicado oficial aos professores da rede estadual.",
+                                    "Os moradores participaram da consulta pública realizada na câmara municipal.",
+                                    "O jornalista entrevistou o pesquisador brasileiro após a premiação internacional.",
+                                    "A equipe técnica chegou ao auditório antes da abertura oficial do seminário.",
+                                    "O resultado do exame pareceu satisfatório aos médicos responsáveis pelo caso."
+                        ],
+                        "correta": "A",
+                        "explicacao": "<p><strong>Correta (A):</strong> o verbo <em>enviar</em> é bitransitivo, acompanhado do objeto direto <em>o comunicado oficial</em> e do objeto indireto <em>aos professores da rede estadual</em>.</p><p><strong>Erros:</strong> (B) traz verbo transitivo indireto (<em>participaram da consulta</em>); (C) traz transitivo direto (<em>entrevistou o pesquisador</em>); (D) traz intransitivo (<em>chegou</em>); (E) traz verbo de ligação (<em>pareceu</em>).</p>"
+            },
+            {
+                        "numero": 20,
+                        "enunciado": "Assinale a alternativa em que o termo entre aspas exerce a função sintática de vocativo:",
+                        "alternativas": [
+                                    "\"Os alunos\" organizaram a feira de ciências ontem no pátio coberto da escola.",
+                                    "A coordenadora, \"profissional experiente\", conduziu a reunião com objetividade.",
+                                    "O prêmio principal foi entregue \"a Beatriz\", destaque da olimpíada regional.",
+                                    "Atenção, \"passageiros\", o embarque para o voo noturno será iniciado agora.",
+                                    "\"A cidade de Ouro Preto\" preserva um importante conjunto arquitetônico barroco."
+                        ],
+                        "correta": "D",
+                        "explicacao": "<p><strong>Correta (D):</strong> o termo <em>passageiros</em>, isolado por vírgulas, serve para chamar o interlocutor a quem se dirige o aviso, exercendo a função de vocativo.</p><p><strong>Erros:</strong> (A) e (E) destacam o sujeito simples das orações; (B) destaca um aposto explicativo de <em>coordenadora</em>; (C) destaca o objeto indireto do verbo <em>entregar</em> na voz passiva.</p>"
+            }
+];
+
+        iniciarAula({
+            premium: true,
+            prefixoTitulo: "Língua Portuguesa • Sintaxe I (Termos da Oração: Sujeito, Predicado e Complementos)",
+            questoes: QUESTOES
+        });
+    </script>
+
+</body>
+
+</html>

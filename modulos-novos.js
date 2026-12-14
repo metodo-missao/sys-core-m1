@@ -151,10 +151,10 @@ window.MM_MODULOS = {
                 },
                 {
                     titulo: 'Sintaxe I: Termos da Oração (Sujeito, Predicado e Complementos)',
-                    arquivo: 'javascript:void(0);',
-                    premium: false,
-                    icone: '\u23F3',
-                    acao: 'EM BREVE'
+                    arquivo: 'portugues-sintaxe-1.html',
+                    premium: true,
+                    icone: '\uD83D\uDD12',
+                    acao: 'VER PLANO PREMIUM \uD83D\uDC51'
                 },
                 {
                     titulo: 'Sintaxe II: Período Composto (Coordenação e Subordinação)',
