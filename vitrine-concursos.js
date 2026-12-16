@@ -146,7 +146,7 @@
                     status: "Pós-Edital",
                     classeStatus: "status-pos",
                     detalhesHtml: "Banca: <strong>FURB</strong> • Prova: <strong>28/02/2027</strong>",
-                    textoAcao: "Ver Raio-X e 5 Blocos do Simulado →",
+                    textoAcao: "Acessar 1º Simulado Gratuito →",
                     liberado: true,
                     corBordaMenu: "var(--cor-ouro)",
                     tituloMenu: "1º Simulado Pós-Edital GM Balneário Camboriú (Banca FURB) | 5 Blocos • 50 Questões<span style=\"display:block;margin-top:6px;font-size:11.5px;font-weight:600;color:#cbd5e1;text-transform:none;letter-spacing:0.2px;line-height:1.45;text-shadow:none;\">Prova: 28/02/2027 • 10,00 pontos (mínimo 6,00) • <strong style=\"color:#ffffff;\">100% do Anexo II mapeado</strong></span>",
@@ -167,8 +167,9 @@
                                 disciplina: "Língua Portuguesa",
                                 peso: "10 questões (Q01 a Q10) • 0,10 cada • 1,00 pt",
                                 topicos: "Compreensão, análise e interpretação de textos; gêneros textuais (função e uso social) e tipos textuais; funções e figuras de linguagem; coesão textual e sentidos construídos no texto; ortografia, pontuação, acentuação gráfica e uso dos porquês; estrutura e formação de palavras (derivação e composição); as 10 classes gramaticais e emprego dos tempos verbais; colocação pronominal, regência nominal e verbal, crase e concordância; análise sintática do período simples e composto (coordenação, subordinação e valores semânticos); sentido denotativo e conotativo e significação das palavras (sinônimos, antônimos, hipônimos e hiperônimos).",
-                                simulado: "Bloco 1 do 1º Simulado Gratuito (Q01 a Q10) • Em breve",
-                                liberado: false
+                                simulado: "Liberado agora • Bloco 1 do 1º Simulado Gratuito (Q01 a Q10)",
+                                arquivo: "simulado-gmbc-bloco1-portugues.html",
+                                liberado: true
                             },
                             {
                                 bloco: "basicas",
@@ -238,7 +239,8 @@
                     blocos: [
                         {
                             titulo: "Bloco 1: Língua Portuguesa (Q01 a Q10 • 0,10 cada • 1,00 pt)",
-                            emBreve: true
+                            arquivo: "simulado-gmbc-bloco1-portugues.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
                             titulo: "Bloco 2: Conhecimentos Gerais (Q11 a Q15 • 0,15 cada • 0,75 pt)",
