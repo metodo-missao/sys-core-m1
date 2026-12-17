@@ -217,8 +217,9 @@
                                 disciplina: "Direito Penal",
                                 peso: "05 questões (Q36 a Q40) • 0,25 cada • 1,25 pt",
                                 topicos: "Aplicação da lei penal; crime e imputabilidade penal; crimes contra a pessoa, contra a honra, contra o patrimônio, contra a Administração Pública e contra o Estado Democrático de Direito.",
-                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q36 a Q40) • Em breve",
-                                liberado: false
+                                simulado: "Liberado agora • Bloco 5 do 1º Simulado Gratuito (Q36 a Q40)",
+                                arquivo: "simulado-gmbc-bloco5.html",
+                                liberado: true
                             },
                             {
                                 bloco: "especificas",
@@ -226,8 +227,9 @@
                                 disciplina: "Direito Processual Penal",
                                 peso: "04 questões (Q41 a Q44) • 0,25 cada • 1,00 pt",
                                 topicos: "Inquérito policial; prisão em flagrante; e busca pessoal (requisitos e limites legais).",
-                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q41 a Q44) • Em breve",
-                                liberado: false
+                                simulado: "Liberado agora • Bloco 5 do 1º Simulado Gratuito (Q41 a Q44)",
+                                arquivo: "simulado-gmbc-bloco5.html",
+                                liberado: true
                             },
                             {
                                 bloco: "especificas",
@@ -235,8 +237,9 @@
                                 disciplina: "Atuação da Guarda Municipal, Direitos Humanos e Ética",
                                 peso: "06 questões (Q45 a Q50) • 0,25 cada • 1,50 pt",
                                 topicos: "Competências e atribuições das Guardas Municipais; proteção de bens, serviços e instalações municipais; segurança pública e prevenção da violência; patrulhamento preventivo e comunitário; direitos humanos e cidadania; uso proporcional da força; procedimentos de abordagem e mediação de conflitos; atuação integrada com os órgãos de segurança pública; conhecimentos pertinentes à área de atuação; relações humanas no trabalho e ética profissional no serviço público.",
-                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q45 a Q50) • Em breve",
-                                liberado: false
+                                simulado: "Liberado agora • Bloco 5 do 1º Simulado Gratuito (Q45 a Q50)",
+                                arquivo: "simulado-gmbc-bloco5.html",
+                                liberado: true
                             }
                         ]
                     },
@@ -263,7 +266,8 @@
                         },
                         {
                             titulo: "Bloco 5: Conhecimentos Específicos II • Penal, PP e Atuação GM (Q36 a Q50 • 0,25 cada • 3,75 pts)",
-                            emBreve: true
+                            arquivo: "simulado-gmbc-bloco5.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
                             separador: true,
