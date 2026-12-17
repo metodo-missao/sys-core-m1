@@ -197,8 +197,9 @@
                                 disciplina: "Direito Administrativo",
                                 peso: "05 questões (Q26 a Q30) • 0,25 cada • 1,25 pt",
                                 topicos: "Estado, Governo e Administração Pública (conceitos e princípios); atos administrativos (conceito, requisitos, atributos, espécies, anulação e revogação); poderes da Administração Pública; serviços públicos; bens públicos; processo administrativo disciplinar (PAD); e improbidade administrativa.",
-                                simulado: "Bloco 4 do 1º Simulado Gratuito (Q26 a Q30) • Em breve",
-                                liberado: false
+                                simulado: "Liberado agora • Bloco 4 do 1º Simulado Gratuito (Q26 a Q30)",
+                                arquivo: "simulado-gmbc-bloco4.html",
+                                liberado: true
                             },
                             {
                                 bloco: "especificas",
@@ -206,8 +207,9 @@
                                 disciplina: "Direito Constitucional",
                                 peso: "05 questões (Q31 a Q35) • 0,25 cada • 1,25 pt",
                                 topicos: "Princípios fundamentais; direitos e garantias fundamentais; organização do Estado; Administração Pública na Constituição; Poderes Legislativo e Executivo; e segurança pública (art. 144 da Constituição Federal).",
-                                simulado: "Bloco 4 do 1º Simulado Gratuito (Q31 a Q35) • Em breve",
-                                liberado: false
+                                simulado: "Liberado agora • Bloco 4 do 1º Simulado Gratuito (Q31 a Q35)",
+                                arquivo: "simulado-gmbc-bloco4.html",
+                                liberado: true
                             },
                             {
                                 bloco: "especificas",
@@ -256,7 +258,8 @@
                         },
                         {
                             titulo: "Bloco 4: Conhecimentos Específicos I • Adm. e Const. (Q26 a Q35 • 0,25 cada • 2,50 pts)",
-                            emBreve: true
+                            arquivo: "simulado-gmbc-bloco4.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
                             titulo: "Bloco 5: Conhecimentos Específicos II • Penal, PP e Atuação GM (Q36 a Q50 • 0,25 cada • 3,75 pts)",
