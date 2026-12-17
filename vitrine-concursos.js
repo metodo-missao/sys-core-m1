@@ -187,8 +187,9 @@
                                 disciplina: "Legislação Municipal e Federal",
                                 peso: "10 questões (Q16 a Q25) • 0,20 cada • 2,00 pts",
                                 topicos: "Lei Orgânica do Município de Balneário Camboriú (03/04/1990 e alterações); Lei Municipal nº 3.029/2009 (Secretaria de Segurança e Defesa Social) e Estatuto da Guarda Municipal (Anexo C, redação da LC Municipal nº 104/2024); Estatuto Geral das Guardas Municipais (Lei Federal nº 13.022/2014); Estatuto da Criança e do Adolescente (Lei Federal nº 8.069/1990); Estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003); e Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei Federal nº 13.146/2015).",
-                                simulado: "Bloco 3 do 1º Simulado Gratuito (Q16 a Q25) • Em breve",
-                                liberado: false
+                                simulado: "Liberado agora • Bloco 3 do 1º Simulado Gratuito (Q16 a Q25)",
+                                arquivo: "simulado-gmbc-bloco3.html",
+                                liberado: true
                             },
                             {
                                 bloco: "especificas",
@@ -250,7 +251,8 @@
                         },
                         {
                             titulo: "Bloco 3: Legislação Municipal e Federal (Q16 a Q25 • 0,20 cada • 2,00 pts)",
-                            emBreve: true
+                            arquivo: "simulado-gmbc-bloco3.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
                             titulo: "Bloco 4: Conhecimentos Específicos I • Adm. e Const. (Q26 a Q35 • 0,25 cada • 2,50 pts)",
