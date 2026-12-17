@@ -177,8 +177,9 @@
                                 disciplina: "Conhecimentos Gerais",
                                 peso: "05 questões (Q11 a Q15) • 0,15 cada • 0,75 pt",
                                 topicos: "Aspectos históricos, geográficos, sociais, culturais, políticos e econômicos do Brasil, de Santa Catarina e de Balneário Camboriú; formação territorial, população, identidade regional, patrimônio histórico-cultural, desenvolvimento urbano, atividades produtivas, meio ambiente, sustentabilidade e qualidade de vida; organização político-administrativa, cidadania, direitos sociais, participação social, políticas públicas e serviços públicos; atualidades locais, regionais, nacionais e internacionais (sociedade, economia, educação, saúde, segurança, ciência, tecnologia, inovação, cultura, comunicação, mídias digitais e mundo do trabalho).",
-                                simulado: "Bloco 2 do 1º Simulado Gratuito (Q11 a Q15) • Em breve",
-                                liberado: false
+                                simulado: "Liberado agora • Bloco 2 do 1º Simulado Gratuito (Q11 a Q15)",
+                                arquivo: "simulado-gmbc-bloco2.html",
+                                liberado: true
                             },
                             {
                                 bloco: "basicas",
@@ -244,7 +245,8 @@
                         },
                         {
                             titulo: "Bloco 2: Conhecimentos Gerais (Q11 a Q15 • 0,15 cada • 0,75 pt)",
-                            emBreve: true
+                            arquivo: "simulado-gmbc-bloco2.html",
+                            cor: "var(--cor-sucesso)"
                         },
                         {
                             titulo: "Bloco 3: Legislação Municipal e Federal (Q16 a Q25 • 0,20 cada • 2,00 pts)",
