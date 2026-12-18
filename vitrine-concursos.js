@@ -245,6 +245,18 @@
                     },
                     blocos: [
                         {
+                            titulo: "1º Simulado Completo (50 Questões • Modo Prova • Pesos das matérias conforme Edital 2026)",
+                            arquivo: "simulado-gmbc-completo.html",
+                            cor: "var(--cor-ouro)"
+                        },
+                        {
+                            separador: true,
+                            titulo: "OU RESOLVA POR BLOCOS SEPARADOS (MESMAS 50 QUESTÕES)",
+                            icone: "fa-solid fa-layer-group",
+                            corTexto: "#94a3b8",
+                            corBorda: "rgba(148,163,184,0.32)"
+                        },
+                        {
                             titulo: "Bloco 1: Língua Portuguesa (Q01 a Q10 • 0,10 cada • 1,00 pt)",
                             arquivo: "simulado-gmbc-bloco1-portugues.html",
                             cor: "var(--cor-sucesso)"
@@ -1168,11 +1180,14 @@
                             c.blocos.forEach(function (b) {
                                 if (b.separador) {
                                     const divSep = document.createElement("div");
+                                    const corSep = b.corTexto || "#ffcc00";
+                                    const bordaSep = b.corBorda || "rgba(255,204,0,0.35)";
+                                    const iconeSep = b.icone || "fa-solid fa-crown";
                                     divSep.style.cssText =
-                                        "margin:14px 0 4px;padding-top:12px;border-top:1px dashed rgba(255,204,0,0.35);" +
+                                        "margin:14px 0 4px;padding-top:12px;border-top:1px dashed " + bordaSep + ";" +
                                         "font-size:11.5px;font-weight:800;letter-spacing:0.8px;text-transform:uppercase;" +
-                                        "color:#ffcc00;text-align:left;";
-                                    divSep.innerHTML = '<i class="fa-solid fa-crown fa-fw" style="margin-right: 6px;"></i>' + b.titulo;
+                                        "color:" + corSep + ";text-align:left;";
+                                    divSep.innerHTML = '<i class="' + iconeSep + ' fa-fw" style="margin-right: 6px;"></i>' + b.titulo;
                                     lista.appendChild(divSep);
                                     return;
                                 }
