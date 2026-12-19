@@ -53,26 +53,26 @@
                         },
                         {
                             separador: true,
-                            titulo: "Série Pós-Edital Premium • Mais 5 Simulados Inéditos até a Prova (Padrão Vunesp)"
+                            titulo: "Série Pós-Edital Premium • Mais 5 Simulados Inéditos até a Prova (Padrão Vunesp • Liberação às sextas)"
                         },
                         {
-                            titulo: "2º Simulado Completo GM Campinas (50 Questões • Vunesp)",
+                            titulo: "2º Simulado Completo GM Campinas (50 Questões • Vunesp • Liberação: sex 22/01/2027)",
                             premium: true
                         },
                         {
-                            titulo: "3º Simulado Completo GM Campinas (50 Questões • Vunesp)",
+                            titulo: "3º Simulado Completo GM Campinas (50 Questões • Vunesp • Liberação: sex 05/02/2027)",
                             premium: true
                         },
                         {
-                            titulo: "4º Simulado Completo GM Campinas (50 Questões • Vunesp)",
+                            titulo: "4º Simulado Completo GM Campinas (50 Questões • Vunesp • Liberação: sex 19/02/2027)",
                             premium: true
                         },
                         {
-                            titulo: "5º Simulado Completo GM Campinas (50 Questões • Vunesp)",
+                            titulo: "5º Simulado Completo GM Campinas (50 Questões • Vunesp • Liberação: sex 05/03/2027)",
                             premium: true
                         },
                         {
-                            titulo: "6º Simulado Completo GM Campinas • Revisão Final (50 Questões)",
+                            titulo: "6º Simulado Completo GM Campinas • Revisão Final (50 Questões • Liberação: sex 12/03/2027)",
                             premium: true
                         }
                     ]
@@ -283,26 +283,26 @@
                         },
                         {
                             separador: true,
-                            titulo: "Série Pós-Edital Premium • Mais 5 Simulados Inéditos até a Prova (Padrão FURB)"
+                            titulo: "Série Pós-Edital Premium • Mais 5 Simulados Inéditos até a Prova (Padrão FURB • Liberação às sextas)"
                         },
                         {
-                            titulo: "2º Simulado Completo GM Balneário Camboriú (50 Questões • FURB)",
+                            titulo: "2º Simulado Completo GM Balneário Camboriú (50 Questões • FURB • Liberação: sex 15/01/2027)",
                             premium: true
                         },
                         {
-                            titulo: "3º Simulado Completo GM Balneário Camboriú (50 Questões • FURB)",
+                            titulo: "3º Simulado Completo GM Balneário Camboriú (50 Questões • FURB • Liberação: sex 22/01/2027)",
                             premium: true
                         },
                         {
-                            titulo: "4º Simulado Completo GM Balneário Camboriú (50 Questões • FURB)",
+                            titulo: "4º Simulado Completo GM Balneário Camboriú (50 Questões • FURB • Liberação: sex 29/01/2027)",
                             premium: true
                         },
                         {
-                            titulo: "5º Simulado Completo GM Balneário Camboriú (50 Questões • FURB)",
+                            titulo: "5º Simulado Completo GM Balneário Camboriú (50 Questões • FURB • Liberação: sex 05/02/2027)",
                             premium: true
                         },
                         {
-                            titulo: "6º Simulado Completo GM Balneário Camboriú • Revisão Final (50 Questões)",
+                            titulo: "6º Simulado Completo GM Balneário Camboriú • Revisão Final (50 Questões • Liberação: sex 19/02/2027)",
                             premium: true
                         }
                     ]
