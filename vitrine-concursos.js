@@ -509,11 +509,11 @@
                     titulo: "PCMG • CARREIRAS POLICIAIS (MG)",
                     status: "Pré-Edital",
                     classeStatus: "status-pre",
-                    detalhesHtml: "Concurso autorizado • <strong>Mini Simulados em 2 Blocos</strong>",
-                    textoAcao: "Acessar 1º Mini Simulado Gratuito →",
+                    detalhesHtml: "Banca ref.: <strong>FGV</strong> • <strong>70 Questões (5 Blocos)</strong>",
+                    textoAcao: "Acessar 1º Simulado Gratuito →",
                     liberado: true,
                     corBordaMenu: "var(--cor-ouro)",
-                    tituloMenu: "1º Mini Simulado Gratuito PCMG (Pré-Edital) | 2 Blocos • 40 Questões",
+                    tituloMenu: "1º Simulado Pré-Edital PCMG (Padrão FGV) | 5 Blocos • 70 Questões<span style=\"display:block;margin-top:6px;font-size:11.5px;font-weight:600;color:#cbd5e1;text-transform:none;letter-spacing:0.2px;line-height:1.45;text-shadow:none;\">Base: Edital nº 4/2024 (Investigador I) • 70 pontos (mínimo 35) • <strong style=\"color:#ffffff;\">100% do Anexo I mapeado</strong></span>",
                     fundo: "img/fundos/pcmg.jpg",
                     altFundo: "Polícia Civil de Minas Gerais",
                     classeFundo: "",
@@ -522,151 +522,162 @@
                     classeBrasao: "ajuste-pmpr",
                     mapeamentoAnalitico: {
                         titulo: "Raio-X Analítico do Edital PCMG (Padrão FGV)",
-                        subtitulo: "Veja o mapeamento das 12 disciplinas e em qual simulado cada conteúdo é treinado",
-                        rodape: "Base analítica: Edital nº 4/2024 (banca FGV, Investigador de Polícia I, 70 questões objetivas).",
+                        subtitulo: "Confira a distribuição oficial das 70 questões (70 pontos) e onde cada item do Anexo I entra no simulado",
+                        rodape: "Base analítica: Edital nº 4/2024 (PCMG, banca FGV, Investigador de Polícia I). Prova objetiva com 70 questões de 5 alternativas (1,00 ponto cada), nota máxima 70 pontos e corte mínimo de 50% (35 pontos).",
                         materias: [
                             {
                                 bloco: "basicas",
-                                modulo: "Módulo I • Básicas",
+                                modulo: "Bloco 1 • Língua Portuguesa",
                                 disciplina: "Língua Portuguesa",
-                                peso: "10 questões • 14,3% da prova",
-                                topicos: "Interpretação e compreensão de textos, coesão e coerência, Redação Oficial (pronomes de tratamento, ofício, memorando, relatório e parecer), semântica, pontuação e sintaxe.",
-                                simulado: "4º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                peso: "10 questões (Q01 a Q10) • 1,00 pt cada • 10 pts",
+                                topicos: "Interpretação e compreensão de textos; identificação de tipos textuais (narrativo, descritivo e dissertativo); coerência e coesão; recursos de construção textual (fonológicos, morfológicos, sintáticos e semânticos); gêneros da Redação Oficial (princípios gerais, pronomes de tratamento e estrutura de ofício, memorando, requerimento, relatório e parecer); conhecimentos gramaticais conforme padrão formal; leitura e produção de texto, intertextualidade, tipos de discurso e vozes discursivas (citação, paródia, alusão, paráfrase e epígrafe); semântica (sinonímia, antonímia, homonímia, paronímia, polissemia, denotação, conotação e figuras de linguagem); pontuação e efeitos de sentido; sintaxe (oração, período, termos, coordenação, subordinação, concordância e regência verbal e nominal).",
+                                simulado: "Bloco 1 do 1º Simulado Gratuito (Q01 a Q10) • Em breve",
                                 liberado: false
                             },
                             {
                                 bloco: "basicas",
-                                modulo: "Módulo I • Básicas",
+                                modulo: "Bloco 2 • RLM e Informática",
                                 disciplina: "Raciocínio Lógico-Matemático",
-                                peso: "06 questões • 8,6% da prova",
-                                topicos: "Proposições, conectivos e equivalências lógicas, conjuntos, porcentagem e juros, proporcionalidade, contagem e probabilidade, geometria básica, estatística (média, moda, mediana e desvio padrão) e plano cartesiano.",
-                                simulado: "4º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                peso: "06 questões (Q11 a Q16) • 1,00 pt cada • 06 pts",
+                                topicos: "Lógica: proposições, conectivos, equivalências lógicas, quantificadores e predicados; conjuntos, operações e diagramas; números inteiros, racionais e reais, operações, porcentagem e juros; proporcionalidade direta e inversa; medidas de comprimento, área, volume, massa e tempo; estrutura lógica de relações arbitrárias, dedução de informações e avaliação de condições; raciocínio verbal, matemático e sequencial, orientação espacial e temporal, formação de conceitos e discriminação de elementos; dados em gráficos e tabelas; problemas aritméticos, geométricos e matriciais; contagem e noções de probabilidade; geometria básica (ângulos, triângulos, polígonos, distâncias, perímetro e área); noções de estatística (média, moda, mediana e desvio padrão); plano cartesiano (coordenadas e distância); problemas de lógica e raciocínio.",
+                                simulado: "Bloco 2 do 1º Simulado Gratuito (Q11 a Q16) • Em breve",
                                 liberado: false
                             },
                             {
                                 bloco: "basicas",
-                                modulo: "Módulo I • Básicas",
+                                modulo: "Bloco 2 • RLM e Informática",
                                 disciplina: "Informática Básica",
-                                peso: "08 questões • 11,4% da prova",
-                                topicos: "Windows 10 e Linux, redes TCP/IP (IPv4/IPv6, DNS, DHCP, switches e SNMP), Chrome, Outlook, Microsoft Office 2016 e LibreOffice 7.1.6, segurança digital e LGPD, criptografia PGP, ICP-Brasil e software livre (BSD e GPL).",
-                                simulado: "4º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                peso: "08 questões (Q17 a Q24) • 1,00 pt cada • 08 pts",
+                                topicos: "Equipamentos, arquitetura básica, periféricos, mídias de armazenamento e sistemas Windows 10 e Linux; manipulação de arquivos, diretórios, rotas, atalhos e permissões; redes de computadores (TCP/IP, IPv4, IPv6, redes com e sem fio, topologias, protocolos, máscaras, gateway, DNS, DHCP, hubs, repetidores, bridges, switches, SNMP, contas, grupos e compartilhamento); internet e intranet (URL, domínios, Google Chrome 93.x ou superior, protocolos de aplicação, cookies, privacidade, segurança, proxy e Marco Civil da Internet); correio eletrônico, webmail, Microsoft Outlook 2016, backup e criptografia PGP; Microsoft Office 2016 e LibreOffice 7.1.6 (Word/Writer, Excel/Calc e PowerPoint/Impress); segurança digital (vírus, cavalos de Troia, malwares, worms, spyware, phishing, pharming, ransomwares, spam, backup, ataques cibernéticos e LGPD); certificação digital, chaves públicas e privadas e ICP-Brasil; software livre (licenças BSD, GPLv2, GPLv3 e GNU FSDG).",
+                                simulado: "Bloco 2 do 1º Simulado Gratuito (Q17 a Q24) • Em breve",
                                 liberado: false
                             },
                             {
                                 bloco: "basicas",
-                                modulo: "Módulo I • Básicas",
+                                modulo: "Bloco 3 • Lei Orgânica, Adm. e Const.",
                                 disciplina: "Lei Orgânica da PCMG",
-                                peso: "06 questões • 8,6% da prova",
-                                topicos: "Lei Estadual nº 5.406/1969 (Livro V, Título XVII: Regime Disciplinar completo) e LC Estadual nº 129/2013 (estrutura orgânica, prerrogativas, direitos, remoção, licenças, aposentadoria, carreiras, estágio probatório e Anexos I a III).",
-                                simulado: "Liberado agora • 1º Mini Simulado • Bloco 1 (Q01 a Q20)",
-                                arquivo: "simulado-pcmg-bloco1.html",
-                                liberado: true
-                            },
-                            {
-                                bloco: "especificas",
-                                modulo: "Módulo II • Específicas",
-                                disciplina: "Direito Administrativo",
-                                peso: "06 questões • 8,6% da prova",
-                                topicos: "Princípios da Administração Pública, Administração direta e indireta, agentes públicos, Lei nº 8.429/1992 (Improbidade Administrativa), poderes administrativos, atos (requisitos, atributos, revogação e anulação), serviços públicos e responsabilidade civil do Estado.",
-                                simulado: "2º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                peso: "06 questões (Q25 a Q30) • 1,00 pt cada • 06 pts",
+                                topicos: "Lei Estadual nº 5.406/1969 (Livro V, Título XVII: Regime Disciplinar, transgressões, classificação, causas e circunstâncias no julgamento, penalidades, competência, prisão administrativa e suspensão preventiva, procedimento administrativo, sindicância, comissões processantes permanentes, atos e termos, abandono de cargo ou função e revisão); Lei Complementar Estadual nº 129/2013 (disposições gerais e competência; estrutura orgânica, Chefia, Chefia Adjunta, Conselho Superior, Corregedoria-Geral, Gabinete, Acadepol e Superintendências; Estatuto dos Policiais Civis: prerrogativas, direitos, indenizações e gratificações, remoção, regime de trabalho, licenças, afastamentos, disponibilidades, aposentadoria, proventos e pensão especial; carreiras policiais civis, ingresso, estágio probatório, desenvolvimento, adicional de desempenho e Anexos I a III).",
+                                simulado: "Bloco 3 do 1º Simulado Gratuito (Q25 a Q30) • Em breve",
                                 liberado: false
                             },
                             {
                                 bloco: "especificas",
-                                modulo: "Módulo II • Específicas",
-                                disciplina: "Direito Constitucional",
-                                peso: "06 questões • 8,6% da prova",
-                                topicos: "Princípios fundamentais, direitos e garantias fundamentais (individuais, coletivos e sociais), organização do Estado, funções essenciais à Justiça e Defesa do Estado e das Instituições Democráticas.",
-                                simulado: "2º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                modulo: "Bloco 3 • Lei Orgânica, Adm. e Const.",
+                                disciplina: "Noções de Direito Administrativo",
+                                peso: "06 questões (Q31 a Q36) • 1,00 pt cada • 06 pts",
+                                topicos: "Administração Pública (conceito, princípios e Administração pública direta e indireta); agentes públicos (conceito, classificação, cargo público, emprego público e função pública, direitos, deveres e responsabilidade administrativa, civil e penal); Lei nº 8.429/1992 e alterações (Lei de Improbidade Administrativa); poderes da Administração Pública (hierárquico, disciplinar, regulamentar e de polícia); fatos e atos administrativos (conceito, requisitos, atributos, classificação, revogação e anulação); serviços públicos (conceito e princípios); responsabilidade civil do Estado; e regime jurídico administrativo.",
+                                simulado: "Bloco 3 do 1º Simulado Gratuito (Q31 a Q36) • Em breve",
                                 liberado: false
                             },
                             {
                                 bloco: "especificas",
-                                modulo: "Módulo II • Específicas",
-                                disciplina: "Direito Penal",
-                                peso: "05 questões • 7,1% da prova",
-                                topicos: "Princípios penais constitucionais, tempo e lugar do crime, contagem de prazo, fato típico, erro, ilicitude, culpabilidade, concurso de pessoas e de crimes, penas, extinção da punibilidade e crimes em espécie (pessoa, patrimônio, dignidade sexual e Administração Pública).",
-                                simulado: "Liberado agora • 1º Mini Simulado • Bloco 2 (Q21 a Q30)",
-                                arquivo: "simulado-pcmg-bloco2.html",
-                                liberado: true
+                                modulo: "Bloco 3 • Lei Orgânica, Adm. e Const.",
+                                disciplina: "Noções de Direito Constitucional",
+                                peso: "06 questões (Q37 a Q42) • 1,00 pt cada • 06 pts",
+                                topicos: "Conceito de Direito Constitucional; Princípios Fundamentais; Direitos e Garantias Fundamentais (direitos individuais, direitos coletivos e direitos sociais); O Estado (conceito, elementos que compõem o Estado, finalidade do Estado e organização do Estado); Funções essenciais à Justiça; e Da Defesa do Estado e das Instituições Democráticas.",
+                                simulado: "Bloco 3 do 1º Simulado Gratuito (Q37 a Q42) • Em breve",
+                                liberado: false
                             },
                             {
                                 bloco: "especificas",
-                                modulo: "Módulo II • Específicas",
-                                disciplina: "Direito Processual Penal",
-                                peso: "05 questões • 7,1% da prova",
-                                topicos: "Direitos e garantias processuais penais, Inquérito Policial (arts. 4º a 23 do CPP), Ação Penal (arts. 24 a 62 do CPP), teoria geral da prova, cadeia de custódia, reconhecimento, busca e apreensão, prisão em flagrante, prisão preventiva e medidas cautelares.",
-                                simulado: "Liberado agora • 1º Mini Simulado • Bloco 2 (Q31 a Q40)",
-                                arquivo: "simulado-pcmg-bloco2.html",
-                                liberado: true
+                                modulo: "Bloco 4 • Penal, PP e Extravagante",
+                                disciplina: "Noções de Direito Penal",
+                                peso: "05 questões (Q43 a Q47) • 1,00 pt cada • 05 pts",
+                                topicos: "Princípios penais constitucionais; tempo e lugar do crime; contagem de prazo; conceito de crime e seus elementos; concurso de pessoas (autoria e participação); ação penal (classificação e condições); e crimes em espécie (crimes contra a pessoa, crimes contra o patrimônio, crimes contra a dignidade sexual e crimes contra a Administração Pública).",
+                                simulado: "Bloco 4 do 1º Simulado Gratuito (Q43 a Q47) • Em breve",
+                                liberado: false
                             },
                             {
                                 bloco: "especificas",
-                                modulo: "Módulo II • Específicas",
+                                modulo: "Bloco 4 • Penal, PP e Extravagante",
+                                disciplina: "Noções de Direito Processual Penal",
+                                peso: "05 questões (Q48 a Q52) • 1,00 pt cada • 05 pts",
+                                topicos: "Direitos e garantias processuais penais; investigação criminal policial e Inquérito Policial (arts. 4º a 23 do CPP); Ação Penal (arts. 24 a 62 do CPP); prisão cautelar e prisão em flagrante (tipos e espécies de flagrante); e teoria geral da prova penal e cadeia de custódia.",
+                                simulado: "Bloco 4 do 1º Simulado Gratuito (Q48 a Q52) • Em breve",
+                                liberado: false
+                            },
+                            {
+                                bloco: "especificas",
+                                modulo: "Bloco 4 • Penal, PP e Extravagante",
                                 disciplina: "Legislação Penal e Processual Extravagante",
-                                peso: "04 questões • 5,7% da prova",
-                                topicos: "11 leis fechadas do edital: LEP (7.210/84), Hediondos (8.072/90), Ordem Econômica e Tributária (8.137/90), Interceptação Telefônica (9.296/96), CTB (9.503/97), Estatuto do Desarmamento (10.826/03), Maria da Penha (11.340/06), Drogas (11.343/06), Crime Organizado (12.850/13), Abuso de Autoridade (13.869/19) e Pacote Anticrime (13.964/19).",
-                                simulado: "3º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                peso: "04 questões (Q53 a Q56) • 1,00 pt cada • 04 pts",
+                                topicos: "Aplicação da lei penal, crimes, penas, extinção da punibilidade e crimes em espécie; inquérito policial, provas, busca e apreensão, prisões e medidas cautelares; e 11 leis especiais: Execução Penal (Lei nº 7.210/1984), Crimes Hediondos (Lei nº 8.072/1990), Ordem Econômica e Tributária (Lei nº 8.137/1990), Interceptação Telefônica (Lei nº 9.296/1996), CTB (Lei nº 9.503/1997), Estatuto do Desarmamento (Lei nº 10.826/2003), Lei Maria da Penha (Lei nº 11.340/2006), Lei de Drogas (Lei nº 11.343/2006), Crime Organizado (Lei nº 12.850/2013), Abuso de Autoridade (Lei nº 13.869/2019) e Pacote Anticrime (Lei nº 13.964/2019).",
+                                simulado: "Bloco 4 do 1º Simulado Gratuito (Q53 a Q56) • Em breve",
                                 liberado: false
                             },
                             {
                                 bloco: "especificas",
-                                modulo: "Módulo II • Específicas",
+                                modulo: "Bloco 5 • DH, Med. Legal e Crim.",
                                 disciplina: "Noções de Direitos Humanos",
-                                peso: "04 questões • 5,7% da prova",
-                                topicos: "Teoria geral e evolução histórica, sistemas global (ONU) e interamericano (OEA), tratados internacionais na CF/88 (EC nº 45/2004), grupos vulneráveis, Política Nacional de Direitos Humanos, Agenda 2030 (ODS) e segurança pública.",
-                                simulado: "3º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                peso: "04 questões (Q57 a Q60) • 1,00 pt cada • 04 pts",
+                                topicos: "Teoria Geral dos Direitos Humanos; processo histórico de construção e afirmação; estrutura normativa do sistema global e do sistema interamericano; Constituição Federal de 1988 e Tratados Internacionais de Proteção dos Direitos Humanos; democracia, cidadania e Direitos Humanos; minorias e grupos vulneráveis (mulheres, idosos, crianças e adolescentes, povos indígenas e comunidades tradicionais, pessoa com deficiência, LGBTQIA+ e refugiados); Política Nacional de Direitos Humanos; educação e cultura em Direitos Humanos; Agenda 2030 e Objetivos de Desenvolvimento Sustentável; e segurança pública e Direitos Humanos.",
+                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q57 a Q60) • Em breve",
                                 liberado: false
                             },
                             {
                                 bloco: "especificas",
-                                modulo: "Módulo II • Específicas",
+                                modulo: "Bloco 5 • DH, Med. Legal e Crim.",
                                 disciplina: "Noções de Medicina Legal",
-                                peso: "05 questões • 7,1% da prova",
-                                topicos: "Perícias, documentos médico-legais, antropologia forense e identificação, traumatologia (energias mecânicas, químicas, físicas e asfixias em espécie), tanatologia e cronotanatognose, sexologia e psicopatologia médico-legal.",
-                                simulado: "5º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                peso: "05 questões (Q61 a Q65) • 1,00 pt cada • 05 pts",
+                                topicos: "Perícias e peritos, documentos médico-legais, quesitos oficiais, ética e legislação pericial; antropologia médico-legal (identidade, identificação e identificação judiciária); traumatologia (lesões corporais, energias mecânicas, químicas, físicas, físico-químicas e asfixias em espécie, biodinâmicas e mistas); tanatologia (tanatognose, cronotanatognose, fenômenos cadavéricos, necropsia, exumação, causa mortis, morte natural e violenta e direitos sobre o cadáver); sexologia médico-legal (crimes sexuais e perícias, gravidez, parto, puerpério, aborto, infanticídio, reprodução assistida e transtornos da sexualidade); e psicopatologia médico-legal (imputabilidade penal, capacidade civil, distúrbios psíquicos, simulação, dissimulação, supersimulação, embriaguez, alcoolismo e toxicofilias).",
+                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q61 a Q65) • Em breve",
                                 liberado: false
                             },
                             {
                                 bloco: "especificas",
-                                modulo: "Módulo II • Específicas",
+                                modulo: "Bloco 5 • DH, Med. Legal e Crim.",
                                 disciplina: "Noções de Criminologia",
-                                peso: "05 questões • 7,1% da prova",
-                                topicos: "Conceito, objeto, método e funções da Criminologia, escolas clássica e positivista, teorias sociológicas (anomia, subculturas, Labeling Approach e criminologia crítica), modelos de prevenção, justiça consensual e criminologia do reconhecimento.",
-                                simulado: "3º Mini Simulado PCMG (Série Pré-Edital Premium)",
+                                peso: "05 questões (Q66 a Q70) • 1,00 pt cada • 05 pts",
+                                topicos: "Criminologia como ciência empírica e interdisciplinar (conceito, objeto, método, sistema e funções); fundamentos históricos e filosóficos (precursores, Iluminismo, primeiras escolas sociológicas, Escola Clássica e Criminologia Positivista); Moderna Criminologia científica (Biologia, Psicologia e Sociologia Criminal); Teoria Estrutural-Funcionalista do desvio e da anomia; Teoria das Subculturas Criminais; Labeling Approach e criminologia crítica; sistema penal, reprodução da realidade social, cárcere e marginalidade social; modelo consensual de Justiça Criminal; criminologia do reconhecimento e dignidade humana; invisibilidade, reconhecimento, genealogia do imaginário punitivo moderno e policiamento e segurança pública no século XXI.",
+                                simulado: "Bloco 5 do 1º Simulado Gratuito (Q66 a Q70) • Em breve",
                                 liberado: false
                             }
                         ]
                     },
                     blocos: [
                         {
-                            titulo: "Bloco 1: Lei Orgânica da PCMG • LC 129/13 e Lei 5.406/69 (Q01 a Q20)",
-                            arquivo: "simulado-pcmg-bloco1.html",
-                            cor: "var(--cor-sucesso)"
+                            titulo: "Bloco 1: Língua Portuguesa (Q01 a Q10 • 10 pts)",
+                            emBreve: true
                         },
                         {
-                            titulo: "Bloco 2: Direito Penal e Direito Processual Penal (Q21 a Q40)",
-                            arquivo: "simulado-pcmg-bloco2.html",
-                            cor: "var(--cor-sucesso)"
+                            titulo: "Bloco 2: Raciocínio Lógico e Informática Básica (Q11 a Q24 • 14 pts)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Bloco 3: Lei Orgânica PCMG, Direito Adm. e Constitucional (Q25 a Q42 • 18 pts)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Bloco 4: Direito Penal, Processual Penal e Leg. Extravagante (Q43 a Q56 • 14 pts)",
+                            emBreve: true
+                        },
+                        {
+                            titulo: "Bloco 5: Direitos Humanos, Medicina Legal e Criminologia (Q57 a Q70 • 14 pts)",
+                            emBreve: true
                         },
                         {
                             separador: true,
-                            titulo: "Série Pré-Edital Premium • Próximos Mini Simulados Inéditos PCMG"
+                            titulo: "Série Pré-Edital Premium • Mais 5 Simulados Completos Inéditos (Padrão FGV)"
                         },
                         {
-                            titulo: "2º Mini Simulado PCMG: Direito Constitucional + Direito Administrativo (40 Questões)",
+                            titulo: "2º Simulado Completo PCMG (70 Questões • Padrão FGV)",
                             premium: true
                         },
                         {
-                            titulo: "3º Mini Simulado PCMG: Criminologia + Direitos Humanos + Leg. Extravagante (40 Questões)",
+                            titulo: "3º Simulado Completo PCMG (70 Questões • Padrão FGV)",
                             premium: true
                         },
                         {
-                            titulo: "4º Mini Simulado PCMG: Língua Portuguesa + Raciocínio Lógico/Informática (40 Questões)",
+                            titulo: "4º Simulado Completo PCMG (70 Questões • Padrão FGV)",
                             premium: true
                         },
                         {
-                            titulo: "5º Mini Simulado PCMG: Medicina Legal + Revisão Estratégica FGV (40 Questões)",
+                            titulo: "5º Simulado Completo PCMG (70 Questões • Padrão FGV)",
+                            premium: true
+                        },
+                        {
+                            titulo: "6º Simulado Completo PCMG • Revisão Final (70 Questões)",
                             premium: true
                         }
                     ]
