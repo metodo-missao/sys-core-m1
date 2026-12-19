@@ -53,26 +53,32 @@
                         },
                         {
                             separador: true,
-                            titulo: "Série Pós-Edital Premium • Mais 5 Simulados Inéditos até a Prova (Padrão Vunesp • Liberação às sextas)"
+                            titulo: "Série Pós-Edital Premium • Cronograma de Treino até a Prova (Padrão Vunesp)",
+                            subtitulo: "Cada caderno entra no ar na sexta-feira para já estar pronto no fim de semana, ideal para você treinar no domingo como no dia da prova."
                         },
                         {
-                            titulo: "2º Simulado Completo GM Campinas (50 Questões • Vunesp • Liberação: sex 22/01/2027)",
+                            titulo: "2º Simulado Completo GM Campinas (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 22/01 • Treino sugerido: domingo, 24/01",
                             premium: true
                         },
                         {
-                            titulo: "3º Simulado Completo GM Campinas (50 Questões • Vunesp • Liberação: sex 05/02/2027)",
+                            titulo: "3º Simulado Completo GM Campinas (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 05/02 • Treino sugerido: domingo, 07/02",
                             premium: true
                         },
                         {
-                            titulo: "4º Simulado Completo GM Campinas (50 Questões • Vunesp • Liberação: sex 19/02/2027)",
+                            titulo: "4º Simulado Completo GM Campinas (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 19/02 • Treino sugerido: domingo, 21/02",
                             premium: true
                         },
                         {
-                            titulo: "5º Simulado Completo GM Campinas (50 Questões • Vunesp • Liberação: sex 05/03/2027)",
+                            titulo: "5º Simulado Completo GM Campinas (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 05/03 • Treino sugerido: domingo, 07/03",
                             premium: true
                         },
                         {
-                            titulo: "6º Simulado Completo GM Campinas • Revisão Final (50 Questões • Liberação: sex 12/03/2027)",
+                            titulo: "6º Simulado Completo GM Campinas • Revisão Final (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 12/03 • Treino sugerido: domingo, 14/03",
                             premium: true
                         }
                     ]
@@ -283,26 +289,32 @@
                         },
                         {
                             separador: true,
-                            titulo: "Série Pós-Edital Premium • Mais 5 Simulados Inéditos até a Prova (Padrão FURB • Liberação às sextas)"
+                            titulo: "Série Pós-Edital Premium • Cronograma de Treino até a Prova (Padrão FURB)",
+                            subtitulo: "Cada caderno entra no ar na sexta-feira para já estar pronto no fim de semana, ideal para você treinar no domingo como no dia da prova."
                         },
                         {
-                            titulo: "2º Simulado Completo GM Balneário Camboriú (50 Questões • FURB • Liberação: sex 15/01/2027)",
+                            titulo: "2º Simulado Completo GM Balneário Camboriú (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 15/01 • Treino sugerido: domingo, 17/01",
                             premium: true
                         },
                         {
-                            titulo: "3º Simulado Completo GM Balneário Camboriú (50 Questões • FURB • Liberação: sex 22/01/2027)",
+                            titulo: "3º Simulado Completo GM Balneário Camboriú (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 22/01 • Treino sugerido: domingo, 24/01",
                             premium: true
                         },
                         {
-                            titulo: "4º Simulado Completo GM Balneário Camboriú (50 Questões • FURB • Liberação: sex 29/01/2027)",
+                            titulo: "4º Simulado Completo GM Balneário Camboriú (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 29/01 • Treino sugerido: domingo, 31/01",
                             premium: true
                         },
                         {
-                            titulo: "5º Simulado Completo GM Balneário Camboriú (50 Questões • FURB • Liberação: sex 05/02/2027)",
+                            titulo: "5º Simulado Completo GM Balneário Camboriú (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 05/02 • Treino sugerido: domingo, 07/02",
                             premium: true
                         },
                         {
-                            titulo: "6º Simulado Completo GM Balneário Camboriú • Revisão Final (50 Questões • Liberação: sex 19/02/2027)",
+                            titulo: "6º Simulado Completo GM Balneário Camboriú • Revisão Final (50 Questões)",
+                            subtitulo: "Liberação: sexta-feira, 19/02 • Treino sugerido: domingo, 21/02",
                             premium: true
                         }
                     ]
@@ -1194,17 +1206,23 @@
                                     const corSep = b.corTexto || "#ffcc00";
                                     const bordaSep = b.corBorda || "rgba(255,204,0,0.35)";
                                     const iconeSep = b.icone || "fa-solid fa-crown";
+                                    const subSepHtml = b.subtitulo
+                                        ? '<span style="display:block;margin-top:5px;font-size:11.5px;font-weight:500;letter-spacing:0.15px;text-transform:none;color:#cbd5e1;line-height:1.45;">' + b.subtitulo + '</span>'
+                                        : "";
                                     divSep.style.cssText =
                                         "margin:14px 0 4px;padding-top:12px;border-top:1px dashed " + bordaSep + ";" +
                                         "font-size:11.5px;font-weight:800;letter-spacing:0.8px;text-transform:uppercase;" +
                                         "color:" + corSep + ";text-align:left;";
-                                    divSep.innerHTML = '<i class="' + iconeSep + ' fa-fw" style="margin-right: 6px;"></i>' + b.titulo;
+                                    divSep.innerHTML = '<i class="' + iconeSep + ' fa-fw" style="margin-right: 6px;"></i>' + b.titulo + subSepHtml;
                                     lista.appendChild(divSep);
                                     return;
                                 }
 
                                 const a = document.createElement("a");
                                 a.className = "aula-item";
+                                const subItemHtml = b.subtitulo
+                                    ? '<span style="display:block;margin-top:4px;padding-left:24px;font-size:11.5px;font-weight:600;color:#cbd5e1;line-height:1.4;">' + b.subtitulo + '</span>'
+                                    : "";
 
                                 if (b.emBreve) {
                                     a.href = "javascript:void(0);";
@@ -1212,7 +1230,7 @@
                                     a.style.opacity = "0.65";
                                     a.style.cursor = "default";
                                     a.innerHTML =
-                                        '<span><i class="fa-regular fa-clock fa-fw" style="margin-right: 8px; color: var(--cor-ouro);"></i>' + b.titulo + '</span>' +
+                                        '<span><i class="fa-regular fa-clock fa-fw" style="margin-right: 8px; color: var(--cor-ouro);"></i>' + b.titulo + subItemHtml + '</span>' +
                                         '<span class="seta-iniciar">EM BREVE</span>';
                                 } else if (b.premium) {
                                     a.href = "acesso-premium.html";
@@ -1221,14 +1239,14 @@
                                     a.style.backgroundColor = "#041d4d";
                                     a.style.opacity = "0.85";
                                     a.innerHTML =
-                                        '<span><i class="fa-solid fa-lock fa-fw" style="margin-right: 8px; color: #ffcc00;"></i>' + b.titulo + '</span>' +
+                                        '<span><i class="fa-solid fa-lock fa-fw" style="margin-right: 8px; color: #ffcc00;"></i>' + b.titulo + subItemHtml + '</span>' +
                                         '<span class="seta-iniciar" style="color: #ffcc00;">VER PLANO PREMIUM <i class="fa-solid fa-crown" style="margin-left: 4px;"></i></span>';
                                 } else {
                                     const corItem = b.cor || "var(--cor-sucesso)";
                                     a.href = b.arquivo || "javascript:void(0);";
                                     a.style.borderLeft = "4px solid " + corItem;
                                     a.innerHTML =
-                                        '<span><i class="fa-solid fa-file-lines fa-fw" style="margin-right: 8px; color: ' + corItem + ';"></i>' + b.titulo + '</span>' +
+                                        '<span><i class="fa-solid fa-file-lines fa-fw" style="margin-right: 8px; color: ' + corItem + ';"></i>' + b.titulo + subItemHtml + '</span>' +
                                         '<span class="seta-iniciar" style="color: ' + corItem + ';">INICIAR AGORA <i class="fa-solid fa-play" style="margin-left: 4px;"></i></span>';
                                 }
 
