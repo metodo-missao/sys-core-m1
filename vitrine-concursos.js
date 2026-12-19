@@ -362,8 +362,8 @@
                     altBrasao: "Brasão Oficial da Polícia Militar do Paraná",
                     classeBrasao: "ajuste-pmpr",
                     mapeamentoAnalitico: {
-                        titulo: "Raio-X Analítico do Edital PMPR (Questões Inéditas • Padrão FGV)",
-                        subtitulo: "Veja o conteúdo cobrado em cada disciplina e acesse os blocos de 20 questões inéditas no estilo FGV",
+                        titulo: "Raio-X Analítico do Último Edital PMPR 2025 (Questões Inéditas • Padrão FGV)",
+                        subtitulo: "Veja o conteúdo cobrado em cada disciplina conforme o último edital (2025) e acesse os blocos de 20 questões inéditas no estilo FGV",
                         rodape: "Material Pré-Edital (novo edital ainda não publicado): questões 100% inéditas e autorais elaboradas no padrão da nova banca contratada (FGV), com base no conteúdo programático do último concurso (Edital nº 01 - Soldado PMPR-2025, banca IBFC).",
                         materias: [
                             {
@@ -533,8 +533,8 @@
                     altBrasao: "Brasão Oficial da Polícia Civil de Minas Gerais",
                     classeBrasao: "ajuste-pmpr",
                     mapeamentoAnalitico: {
-                        titulo: "Raio-X Analítico do Edital PCMG (Padrão FGV)",
-                        subtitulo: "Confira a distribuição oficial das 70 questões (70 pontos) e onde cada item do Anexo I entra no simulado",
+                        titulo: "Raio-X Analítico do Último Edital PCMG 2024 (Padrão FGV)",
+                        subtitulo: "Confira a distribuição das 70 questões (70 pontos) conforme o último edital (2024) e onde cada item do Anexo I entra no simulado",
                         rodape: "Base analítica: Edital nº 4/2024 (PCMG, banca FGV, Investigador de Polícia I). Prova objetiva com 70 questões de 5 alternativas (1,00 ponto cada), nota máxima 70 pontos e corte mínimo de 50% (35 pontos).",
                         materias: [
                             {
