@@ -649,6 +649,31 @@
                     },
                     blocos: [
                         {
+                            separador: true,
+                            titulo: "Mini Simulado Bônus Liberado Agora • 40 Questões Inéditas (Padrão FGV)",
+                            subtitulo: "Comece a treinar hoje nestas 40 questões inéditas enquanto o 1º Simulado Completo de 70 questões está em produção.",
+                            icone: "fa-solid fa-bolt",
+                            corTexto: "var(--cor-sucesso)",
+                            corBorda: "rgba(34,197,94,0.4)"
+                        },
+                        {
+                            titulo: "Bônus • Bloco 1: Lei Orgânica da PCMG • LC 129/13 e Lei 5.406/69 (Q01 a Q20)",
+                            arquivo: "simulado-pcmg-bloco1.html",
+                            cor: "var(--cor-sucesso)"
+                        },
+                        {
+                            titulo: "Bônus • Bloco 2: Direito Penal e Direito Processual Penal (Q21 a Q40)",
+                            arquivo: "simulado-pcmg-bloco2.html",
+                            cor: "var(--cor-sucesso)"
+                        },
+                        {
+                            separador: true,
+                            titulo: "1º Simulado Completo Gratuito PCMG (70 Questões • Em Produção)",
+                            icone: "fa-solid fa-layer-group",
+                            corTexto: "#94a3b8",
+                            corBorda: "rgba(148,163,184,0.32)"
+                        },
+                        {
                             titulo: "Bloco 1: Língua Portuguesa (Q01 a Q10 • 10 pts)",
                             emBreve: true
                         },
